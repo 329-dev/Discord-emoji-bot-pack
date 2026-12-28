@@ -45,5 +45,3 @@ Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
 Le icone provengono da [Lucide](https://lucide.dev) (licenza ISC, con alcune icone derivate da Feather sotto licenza MIT). Il testo completo è in [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
 
 Le sagome piene di una parte degli animali provengono da [Game-icons.net](https://game-icons.net), sotto licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (autori: Lorc, Delapouite e collaboratori); sono state ricolorate e messe su uno sfondo. Alcune icone di economia e animali provengono da [Tabler Icons](https://tabler.io/icons), licenza MIT, testo in [LICENSE-TABLER.md](LICENSE-TABLER.md).
-
-La licenza di Lucide non copre `moderazione/ban.png`, che ha un’origine diversa.
