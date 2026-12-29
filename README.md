@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-1220 emoji (1209 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 55 categorie.
+1378 emoji (1363 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 66 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -30,7 +30,7 @@
 | `numeri_lettere` | 36 | `num_1`, `letter_a` |
 | `barre` | 33 | `bar_start_full`, `bar_mid_empty` |
 | `stati` | 5 | `status_online`, `status_dnd` |
-| `animate` | 11 | `loading_anim`, `success_anim` |
+| `animate` | 15 | `loading_anim`, `success_anim` |
 | `rarita` | 6 | `rare`, `legendary` |
 | `classifica` | 3 | `top_1`, `top_2` |
 | `ruoli_staff` | 68 | `role_owner`, `role_admin` |
@@ -63,6 +63,24 @@
 | `scienza` | 11 | `math`, `atom_model` |
 | `media` | 12 | `record`, `screen_share` |
 | `server_discord` | 18 | `channel_text`, `slash_command` |
+| `verdure` | 15 | `tomato`, `corn` |
+| `tavolo` | 11 | `chess_king`, `darts` |
+| `inventario` | 16 | `armor`, `scroll` |
+| `magia` | 11 | `fireball`, `portal` |
+| `bandiere` | 20 | `flag_it`, `flag_gb` |
+| `emozioni` | 15 | `mood_happy`, `mood_sad` |
+| `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
+| `livelli_numeri` | 5 | `level_5`, `level_100` |
+| `stati_ticket` | 12 | `state_pending`, `state_resolved` |
+| `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
+| `orologi` | 12 | `clock_1`, `clock_12` |
+| `bandiere` | 20 | `flag_it`, `flag_gb` |
+| `emozioni` | 15 | `mood_happy`, `mood_sad` |
+| `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
+| `livelli_numeri` | 5 | `level_5`, `level_100` |
+| `stati_ticket` | 12 | `state_pending`, `state_resolved` |
+| `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
+| `orologi` | 12 | `clock_1`, `clock_12` |
 
 ## Come usarle
 

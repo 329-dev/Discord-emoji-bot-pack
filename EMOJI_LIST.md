@@ -12,11 +12,19 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## animate
 
-`bell_anim`, `coins_anim`, `confetti_anim`, `crown_anim`, `dice_anim`, `error_anim`, `gift_anim`, `heart_anim`, `loading_anim`, `slots_anim`, `success_anim`
+`arrows_anim`, `bell_anim`, `coins_anim`, `confetti_anim`, `crown_anim`, `dice_anim`, `error_anim`, `fire_anim`, `gift_anim`, `heart_anim`, `loading_anim`, `online_anim`, `slots_anim`, `star_anim`, `success_anim`
 
 ## attrezzi
 
 `axe_diamond`, `axe_gold`, `axe_iron`, `axe_wood`, `pickaxe_diamond`, `pickaxe_gold`, `pickaxe_iron`, `pickaxe_wood`, `rod_diamond`, `rod_gold`, `rod_iron`, `rod_wood`, `shovel_diamond`, `shovel_gold`, `shovel_iron`, `shovel_wood`, `sword_diamond`, `sword_gold`, `sword_iron`, `sword_wood`
+
+## bandiere
+
+`flag_at`, `flag_be`, `flag_ch`, `flag_de`, `flag_dk`, `flag_es`, `flag_fi`, `flag_fr`, `flag_gb`, `flag_gr`, `flag_ie`, `flag_it`, `flag_jp`, `flag_nl`, `flag_no`, `flag_pl`, `flag_ro`, `flag_ru`, `flag_se`, `flag_ua`
+
+## banner
+
+`banner_event_1`, `banner_event_2`, `banner_event_3`, `banner_help_1`, `banner_help_2`, `banner_help_3`, `banner_info_1`, `banner_info_2`, `banner_mod_1`, `banner_mod_2`, `banner_new_1`, `banner_new_2`, `banner_staff_1`, `banner_staff_2`, `banner_staff_3`, `banner_top_1`, `banner_top_2`, `banner_vip_1`, `banner_vip_2`
 
 ## barre
 
@@ -58,6 +66,10 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 `auction`, `axe`, `balance`, `balloon`, `bank`, `beg`, `bid`, `bills`, `bitcoin`, `blackjack`, `bonus`, `bottle`, `bow`, `box`, `bread`, `bucket`, `buy`, `candle`, `cards`, `cart_add`, `cash_out`, `chef`, `chop`, `coin`, `coinflip`, `company`, `cooking`, `craft`, `credit_card`, `crime`, `crystal_ball`, `cube`, `daily`, `debt`, `delivery`, `delivery_job`, `deposit`, `diamond`, `doctor`, `dollar`, `driver`, `euro`, `exchange`, `expense`, `factory`, `farm`, `fine`, `fish`, `fish_bone`, `fishing_rod`, `gamble`, `gem`, `gift_card`, `gift_money`, `gold`, `hammer`, `harvest`, `helmet`, `horseshoe`, `hunt`, `income`, `interest`, `inventory`, `invest`, `invoice`, `item`, `jackpot`, `job`, `leaderboard`, `loan`, `loss`, `lottery`, `lumber`, `magnet_item`, `market`, `medal`, `milk`, `mine`, `mining`, `money`, `monthly`, `motorbike`, `mushroom`, `pay`, `pickaxe`, `piggy`, `piggybank`, `pill`, `plant`, `police`, `portfolio`, `potion_item`, `pound`, `profit`, `receipt`, `reward`, `rings`, `rob`, `roulette`, `safe`, `sailboat`, `salary`, `scratch`, `seed`, `sell`, `shield_item`, `shoe`, `shop`, `shovel`, `slots`, `stock_shop`, `stocks`, `sword_item`, `tax`, `tractor`, `trade`, `transfer`, `use`, `vault`, `wallet_add`, `wand`, `weekly`, `wheel`, `withdraw`, `wood`, `work`, `yen`
 
+## emozioni
+
+`mood_angry`, `mood_confused`, `mood_crying`, `mood_happy`, `mood_in_love`, `mood_nervous`, `mood_sad`, `mood_sick`, `mood_silent`, `mood_sleepy`, `mood_surprised`, `mood_tongue`, `mood_unamused`, `mood_very_happy`, `mood_wink`
+
 ## fantasy
 
 `archer`, `assassin`, `barbarian`, `fairy`, `goblin`, `healer`, `knight`, `mage`, `mermaid`, `mimic`, `orc`, `phoenix`, `spellbook`, `troll`, `vampire`, `zombie`
@@ -86,6 +98,14 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 `countdown`, `drop`, `entries`, `event`, `giveaway`, `giveaway_end`, `giveaway_join`, `giveaway_leave`, `giveaway_list`, `giveaway_pause`, `giveaway_reroll`, `giveaway_start`, `participants`, `poll`, `prize`, `requirements`, `winner`
 
+## gradi
+
+`rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3`, `rank_diamond_1`, `rank_diamond_2`, `rank_diamond_3`, `rank_gold_1`, `rank_gold_2`, `rank_gold_3`, `rank_master_1`, `rank_master_2`, `rank_master_3`, `rank_platinum_1`, `rank_platinum_2`, `rank_platinum_3`, `rank_silver_1`, `rank_silver_2`, `rank_silver_3`
+
+## inventario
+
+`arrows`, `backpack_item`, `coin_bag`, `crossbow`, `dagger`, `gauntlet`, `greaves`, `health_potion`, `magic_potion`, `old_key`, `quiver`, `scroll`, `spear`, `torch`, `treasure_map`, `war_axe`
+
 ## inviti
 
 `invite`, `invite_bonus`, `invite_code`, `invite_create`, `invite_delete`, `invite_fake`, `invite_info`, `invite_join`, `invite_leave`, `invite_link`, `invite_reset`, `invite_reward`, `invite_share`, `invite_stats`, `invite_top`, `invited_by`, `invites`
@@ -94,9 +114,17 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 `achievement`, `badge`, `boost`, `level`, `level_up`, `premium`, `rank`, `streak`, `xp`
 
+## livelli_numeri
+
+`level_10`, `level_100`, `level_25`, `level_5`, `level_50`
+
 ## luoghi
 
 `beach`, `bridge`, `camping`, `church_building`, `city`, `desert`, `forest`, `fountain`, `island`, `lighthouse`, `museum`, `pyramid`, `stadium`, `volcano`, `windmill`
+
+## magia
+
+`curse`, `earth_power`, `fireball`, `healing`, `holy`, `ice_bolt`, `lightning_strike`, `poison`, `portal`, `water_power`, `wind_power`
 
 ## media
 
@@ -133,6 +161,10 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 ## oggetti
 
 `battery`, `bed`, `drum`, `glasses_3d`, `guitar`, `headphones`, `keyboard`, `lamp`, `laptop`, `magnet`, `monitor`, `mouse`, `plug`, `printer`, `scissors`, `shirt`, `smartphone`, `sofa`, `tv`, `watch_hand`
+
+## orologi
+
+`clock_1`, `clock_10`, `clock_11`, `clock_12`, `clock_2`, `clock_3`, `clock_4`, `clock_5`, `clock_6`, `clock_7`, `clock_8`, `clock_9`
 
 ## pesca
 
@@ -186,6 +218,10 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 `status_dnd`, `status_idle`, `status_offline`, `status_online`, `status_streaming`
 
+## stati_ticket
+
+`state_accepted`, `state_archived`, `state_duplicate`, `state_escalated`, `state_in_progress`, `state_invalid`, `state_on_hold`, `state_pending`, `state_rejected`, `state_resolved`, `state_reviewing`, `state_waiting`
+
 ## strumenti_musicali
 
 `drum_kit`, `electric_guitar`, `flute`, `harp`, `microphone`, `piano`, `saxophone`, `trumpet`, `vinyl`, `violin`
@@ -193,6 +229,10 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 ## studio
 
 `atom`, `brain`, `dna`, `graduate`, `library`, `microscope`, `notebook`, `ruler`, `school`, `telescope`
+
+## tavolo
+
+`billiard`, `chess_bishop`, `chess_king`, `chess_knight`, `chess_pawn`, `chess_queen`, `chess_rook`, `darts`, `domino`, `poker_hand`, `rolling_dice`
 
 ## tecnologia
 
@@ -213,6 +253,10 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 ## utility
 
 `ai`, `book`, `bookmark`, `calculator`, `cloud`, `cpu`, `filter`, `grid`, `maintenance`, `menu`, `more`, `palette`, `paperclip`, `pie`, `rain`, `remind`, `snow`, `sort`, `stats`, `stopwatch`, `timer`, `tools`, `translate`, `update`, `uptime`, `weather`
+
+## verdure
+
+`avocado`, `broccoli`, `coconut`, `corn`, `eggplant`, `garlic`, `olive`, `peach`, `peanut`, `pear`, `pineapple`, `potato`, `pumpkin`, `tomato`, `wheat_bundle`
 
 ## viaggi
 
