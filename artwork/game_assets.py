@@ -11,6 +11,55 @@ L = Image.Resampling.LANCZOS
 INK = '#18243b'
 WHITE = '#f5f8ff'
 
+# Each icon has its own color. State variants use nearby shades so that
+# related artwork remains recognizable.
+COLORS={
+ 'board_games':dict(cross='#a55ae1',circle='#20c997',disc_red='#e44b49',disc_yellow='#e8bd28',
+     empty='#647bb7',revealed='#97a8c0',bomb='#7959c9',flag='#e34d9b',
+     number_1='#328bdf',number_2='#49ad65',number_3='#e65d43',number_4='#8d54de',
+     number_5='#b06b39',number_6='#19a9ac',number_7='#59677f',number_8='#a681ba'),
+ 'slots':dict(cherry='#e64160',lemon='#e7c52b',bell='#e59a32',seven='#bd3f78',bar='#7951ba',diamond='#20aedd'),
+ 'hand_games':dict(rock='#6c84a8',paper='#a4cfe4',scissors='#e75380',heads='#dfa32e',tails='#d87833'),
+ 'virtual_pets':dict(egg='#8661d5',cracked_egg='#b66add',hungry='#e59236',sleeping='#517fdb',
+     happy='#e96083',adult='#39b58c'),
+ 'farming':dict(soil='#9a6241',seed='#d7a23e',sprout='#55b951',mature='#1caa83',dry='#c29b55'),
+ 'vitals':dict(heart_full='#e63c62',heart_half='#ec8644',heart_empty='#985c92',
+     mana_full='#329eea',mana_half='#26adac',mana_empty='#7974a9'),
+ 'hangman':dict(stage_0='#7287a5',stage_1='#708cc5',stage_2='#7c72d2',stage_3='#a266ca',
+     stage_4='#cb669f',stage_5='#dc796a',stage_6='#e59447'),
+ 'chests':{}
+}
+for rarity,closed,opened in [
+ ('common','#788da8','#91a9c2'),('uncommon','#38a366','#62c484'),
+ ('rare','#347ce0','#55a6ed'),('epic','#9250d8','#b977ed'),
+ ('legendary','#d59725','#efbb48'),('mythic','#d44791','#ef78ae')]:
+ COLORS['chests'][rarity+'_closed']=closed
+ COLORS['chests'][rarity+'_open']=opened
+
+def tint(image,color):
+    import colorsys
+    target=tuple(int(color[i:i+2],16)/255 for i in (1,3,5))
+    hue,ts,_=colorsys.rgb_to_hsv(*target)
+    out=Image.new('RGBA',image.size)
+    pixels=[]
+    for r,g,b,alpha in image.convert('RGBA').getdata():
+        if alpha==0:
+            pixels.append((r,g,b,alpha)); continue
+        r0,g0,b0=r/255,g/255,b/255
+        h,s,v=colorsys.rgb_to_hsv(r0,g0,b0)
+        # Keep outlines and the dark tile intact. Tint the illuminated artwork.
+        weight=max(0,min(1,(v-.34)/.16))
+        if not weight:
+            pixels.append((r,g,b,alpha)); continue
+        sat=max(.38, min(.90,ts*.55+s*.45))
+        sat*=max(.20,1-max(0,v-.82)*3.1)
+        nr,ng,nb=colorsys.hsv_to_rgb(hue,sat,v)
+        pixels.append((round(r+(nr*255-r)*weight),round(g+(ng*255-g)*weight),
+                       round(b+(nb*255-b)*weight),alpha))
+    out.putdata(pixels)
+    return out
+
+
 def rgb(c):
     if isinstance(c, tuple): return c
     c=c.lstrip('#')
@@ -339,8 +388,8 @@ def chest_pose(rarity,opening):
             a.star(x,y,r*opening,gem)
     return a.finish()
 
-def save_gif(frames,path):
-    frames=[f.convert('RGB') for f in frames]
+def save_gif(frames,path,color):
+    frames=[tint(f,color).convert('RGB') for f in frames]
     sample=Image.new('RGB',(SIZE*4,SIZE*3))
     for i in range(12): sample.paste(frames[i*len(frames)//12],((i%4)*SIZE,(i//4)*SIZE))
     palette=sample.quantize(colors=192)
@@ -385,15 +434,16 @@ def main():
     }
     for group,(names,render) in groups.items():
         folder=ROOT/group;folder.mkdir(exist_ok=True)
-        for name in names: render(name).save(folder/(name+'.png'),optimize=True)
+        for name in names: tint(render(name),COLORS[group][name]).save(folder/(name+'.png'),optimize=True)
     folder=ROOT/'chests';folder.mkdir(exist_ok=True)
     anim=ROOT/'animations';anim.mkdir(exist_ok=True)
     for rarity in RARITIES:
         for state in ('closed','open'):
-            chest(rarity,state=='open').save(folder/(rarity+'_'+state+'.png'),optimize=True)
-        save_gif([animated_chest(rarity,i/24) for i in range(24)],anim/('chest_'+rarity+'_open.gif'))
-    save_gif([hatch(i/24) for i in range(24)],anim/'pet_hatch.gif')
-    save_gif([plant(['soil','seed','sprout','mature','dry'][min(4,i//5)]) for i in range(25)],anim/'crop_growth.gif')
+            name=rarity+'_'+state
+            tint(chest(rarity,state=='open'),COLORS['chests'][name]).save(folder/(name+'.png'),optimize=True)
+        save_gif([animated_chest(rarity,i/24) for i in range(24)],anim/('chest_'+rarity+'_open.gif'),COLORS['chests'][rarity+'_open'])
+    save_gif([hatch(i/24) for i in range(24)],anim/'pet_hatch.gif',COLORS['virtual_pets']['cracked_egg'])
+    save_gif([plant(['soil','seed','sprout','mature','dry'][min(4,i//5)]) for i in range(25)],anim/'crop_growth.gif',COLORS['farming']['sprout'])
     print('Game artwork generated')
 
 if __name__=='__main__': main()
