@@ -1,125 +1,108 @@
 # Discord Bot Emoji Pack
 
-1509 emoji (1494 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 67 categorie.
+A collection of **1,508 icons** for Discord bots and servers, organized into **67 categories**. The pack includes 1,493 PNGs and 15 animated GIFs.
 
-![Anteprima di tutte le emoji](anteprima.png)
+![Emoji pack preview](anteprima.png)
 
-## Categorie
+## Browse categories
 
-| Cartella | Emoji | Esempi |
-|---|---|---|
-| `moderazione` | 41 | `ban`, `kick`, `mute`, `warn` |
-| `economia` | 127 | `balance`, `daily`, `shop`, `pay` |
-| `tickets` | 22 | `ticket`, `ticket_open`, `ticket_close` |
-| `categorie_ticket` | 94 | `bug_report`, `purchase`, `staff_application` |
-| `giveaway` | 17 | `giveaway`, `giveaway_reroll`, `winner` |
-| `inviti` | 17 | `invite`, `invite_top`, `invite_stats` |
-| `generali` | 63 | `user`, `bot`, `settings`, `success` |
-| `livelli` | 9 | `level`, `xp`, `rank` |
-| `musica` | 12 | `play`, `skip`, `queue` |
-| `sicurezza` | 15 | `captcha`, `backup`, `permissions` |
-| `giochi` | 17 | `game`, `sword`, `dice` |
-| `social` | 20 | `live`, `mention`, `thread` |
-| `utility` | 26 | `translate`, `calculator`, `maintenance` |
-| `cibo` | 18 | `pizza`, `coffee`, `cookie` |
-| `animali` | 68 | `cat`, `dog`, `bird` |
-| `natura` | 14 | `tree`, `flower`, `rainbow` |
-| `viaggi` | 14 | `car`, `plane`, `location` |
-| `studio` | 10 | `school`, `atom`, `brain` |
-| `oggetti` | 20 | `laptop`, `guitar`, `headphones` |
-| `numeri_lettere` | 36 | `num_1`, `letter_a` |
-| `barre` | 33 | `bar_start_full`, `bar_mid_empty` |
-| `stati` | 5 | `status_online`, `status_do_not_disturb` |
-| `animate` | 15 | `loading_animated`, `success_animated` |
-| `rarita` | 6 | `rare`, `legendary` |
-| `classifica` | 3 | `top_1`, `top_2` |
-| `ruoli_staff` | 68 | `role_owner`, `role_admin` |
-| `carte` | 53 | `card_ace_spades`, `card_back` |
-| `dadi` | 6 | `dice_1`, `dice_6` |
-| `piattaforme` | 10 | `platform_computer`, `platform_console` |
-| `zodiaco` | 12 | `aries`, `leo` |
-| `colori` | 14 | `color_red`, `color_blue` |
-| `meteo` | 13 | `sunny`, `storm` |
-| `feste` | 12 | `christmas`, `halloween` |
-| `pesca` | 12 | `salmon`, `treasure` |
-| `minerali` | 11 | `gold_ingot`, `ruby` |
-| `attrezzi` | 20 | `rod_wood`, `pickaxe_diamond` |
-| `sport` | 16 | `soccer`, `basketball` |
-| `spazio` | 12 | `planet`, `ufo` |
-| `fantasy` | 16 | `mage`, `vampire` |
-| `strumenti_musicali` | 10 | `piano`, `violin` |
-| `mestieri` | 14 | `farmer`, `pilot` |
-| `dolci_bevande` | 17 | `cupcake`, `sushi` |
-| `frecce` | 16 | `arrow_left`, `swap` |
-| `casa` | 14 | `chair`, `door` |
-| `abbigliamento` | 16 | `tshirt`, `cap` |
-| `gesti` | 11 | `thumbs_up`, `clap` |
-| `ufficio` | 13 | `stamp`, `inbox` |
-| `simboli` | 18 | `infinity`, `recycle` |
-| `trasporti` | 15 | `scooter`, `helicopter` |
-| `salute` | 12 | `hospital`, `first_aid` |
-| `luoghi` | 15 | `city`, `volcano` |
-| `tecnologia` | 15 | `api`, `robot` |
-| `scienza` | 11 | `math`, `atom_model` |
-| `media` | 12 | `record`, `screen_share` |
-| `server_discord` | 18 | `channel_text`, `slash_command` |
-| `verdure` | 15 | `tomato`, `corn` |
-| `tavolo` | 11 | `chess_king`, `darts` |
-| `inventario` | 16 | `armor`, `scroll` |
-| `magia` | 11 | `fireball`, `portal` |
-| `bandiere` | 31 | `flag_italy`, `flag_united_kingdom` |
-| `emozioni` | 15 | `mood_happy`, `mood_sad` |
-| `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
-| `livelli_numeri` | 5 | `level_5`, `level_100` |
-| `stati_ticket` | 12 | `state_pending`, `state_resolved` |
-| `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
-| `orologi` | 12 | `clock_1`, `clock_12` |
-| `bandiere` | 31 | `flag_italy`, `flag_united_kingdom` |
-| `emozioni` | 15 | `mood_happy`, `mood_sad` |
-| `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
-| `livelli_numeri` | 5 | `level_5`, `level_100` |
-| `stati_ticket` | 12 | `state_pending`, `state_resolved` |
-| `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
-| `orologi` | 12 | `clock_1`, `clock_12` |
-| `varianti_colore` | 120 | `success_green`, `error_red` |
+| Folder | Files | Examples |
+|---|---:|---|
+| [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
+| [animated](animated/) | 15 | `arrows_anim`, `bell_anim`, `coins_anim` |
+| [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
+| [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
+| [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
+| [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
+| [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
+| [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
+| [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
+| [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
+| [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
+| [discord_server](discord_server/) | 18 | `button`, `category`, `channel_forum` |
+| [economy](economy/) | 127 | `auction`, `axe`, `balance` |
+| [emotions](emotions/) | 15 | `mood_angry`, `mood_confused`, `mood_crying` |
+| [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
+| [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
+| [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
+| [food](food/) | 18 | `apple`, `banana`, `beer` |
+| [games](games/) | 17 | `battle`, `bomb`, `castle` |
+| [general](general/) | 63 | `announcement`, `back`, `bot` |
+| [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
+| [giveaway](giveaway/) | 17 | `countdown`, `drop`, `entries` |
+| [health](health/) | 12 | `bandage`, `first_aid`, `heartbeat` |
+| [holidays](holidays/) | 12 | `carnival`, `champagne`, `christmas` |
+| [home](home/) | 14 | `bathtub`, `chair`, `clock_alarm` |
+| [inventory](inventory/) | 16 | `arrows`, `backpack_item`, `coin_bag` |
+| [invites](invites/) | 17 | `invite`, `invite_bonus`, `invite_code` |
+| [leaderboard](leaderboard/) | 3 | `top_1`, `top_2`, `top_3` |
+| [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
+| [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
+| [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
+| [media](media/) | 12 | `brightness`, `crop`, `eject` |
+| [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
+| [moderation](moderation/) | 40 | `antiraid`, `antispam`, `appeal` |
+| [music](music/) | 12 | `music`, `pause`, `play` |
+| [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
+| [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
+| [numbers_letters](numbers_letters/) | 36 | `letter_a`, `letter_b`, `letter_c` |
+| [objects](objects/) | 20 | `battery`, `bed`, `drum` |
+| [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
+| [places](places/) | 15 | `beach`, `bridge`, `camping` |
+| [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
+| [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
+| [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
+| [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
+| [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
+| [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
+| [social](social/) | 20 | `angry`, `birthday`, `emoji` |
+| [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
+| [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
+| [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
+| [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
+| [study](study/) | 10 | `atom`, `brain`, `dna` |
+| [sweets_drinks](sweets_drinks/) | 17 | `cherry`, `chocolate`, `cocktail` |
+| [symbols](symbols/) | 18 | `ampersand`, `at_symbol`, `copyright_sign` |
+| [tabletop](tabletop/) | 11 | `billiard`, `chess_bishop`, `chess_king` |
+| [technology](technology/) | 15 | `antenna`, `api`, `barcode` |
+| [ticket_categories](ticket_categories/) | 94 | `account_issue`, `admin_application`, `affiliate` |
+| [ticket_statuses](ticket_statuses/) | 12 | `state_accepted`, `state_archived`, `state_duplicate` |
+| [tickets](tickets/) | 22 | `application`, `bug`, `partnership` |
+| [tools](tools/) | 20 | `axe_diamond`, `axe_gold`, `axe_iron` |
+| [transport](transport/) | 15 | `air_balloon`, `ambulance`, `fire_truck` |
+| [travel](travel/) | 14 | `anchor`, `bike`, `bus` |
+| [utility](utility/) | 26 | `ai`, `book`, `bookmark` |
+| [vegetables](vegetables/) | 15 | `avocado`, `broccoli`, `coconut` |
+| [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
+| [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
 
-## Come usarle
+See the complete [emoji index](EMOJI_LIST.md) for all filenames.
 
-**In un server:** Impostazioni server → Emoji → Carica emoji. Il numero di posti dipende dal livello di boost.
+## Use in Discord
 
-**In un bot:** apri il [Developer Portal](https://discord.com/developers/applications), scegli la tua applicazione, vai su **Emojis** e carica i file. Poi usale nei messaggi così:
+For a server, open **Server Settings → Emoji** and upload the images you want to use. Available slots depend on the server's boost level and other Discord limits.
 
-```
-<:ban:ID_EMOJI>
+For a bot, open the [Discord Developer Portal](https://discord.com/developers/applications), select your application and upload images in its **Emoji** section. Use the resulting emoji IDs in your messages.
+
+```text
+<:ban:EMOJI_ID>
+<a:loading_anim:EMOJI_ID>
 ```
 
-Per le GIF il formato è `<a:loading_animated:ID_EMOJI>`.
+Replace `EMOJI_ID` with the actual ID. The second format is for animated emoji.
 
-Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
+## Choose icons with AI
 
-## Scegliere le emoji con un’IA
+Share the [emoji index](EMOJI_LIST.md) and a version of your bot code with secrets removed. You can use this prompt.
 
-Con così tante emoji, puoi far scegliere a un assistente IA quelle adatte alle funzioni del tuo bot.
+> For each command, button, menu and message in my Discord bot, select a suitable emoji from the supplied index. Use only names that appear in the index. Return a table with the feature, filename and folder, followed by a deduplicated upload list. Flag features with no suitable match.
 
-1. Dai all’IA il codice del tuo bot e il file [EMOJI_LIST.md](EMOJI_LIST.md), oppure il link a questo repository se l’IA sa aprire i link.
-2. Scrivi questa richiesta:
+Upload the selected files and supply their Discord IDs when integrating them. Remove bot tokens, passwords, API keys and `.env` files before sharing code.
 
-```
-Questo è il codice del mio bot Discord.
-Leggi l'elenco delle emoji di questo pacchetto: https://github.com/329-dev/Discord-emoji-bot-pack (file EMOJI_LIST.md).
-Per ogni comando, pulsante, menu e messaggio del bot scegli l'emoji più adatta.
-Usa solo nomi presenti nell'elenco, senza inventarne. Se per una funzione non c'è un'emoji adatta, dimmelo.
-Rispondi con una tabella: funzione, nome emoji, cartella.
-Poi dammi un elenco senza doppioni delle emoji da caricare.
-```
+## Credits and licenses
 
-3. Carica nel Developer Portal solo le emoji scelte.
-4. Chiedi all’IA di inserirle nel codice, dandole gli ID che il portale ti mostra.
+Icons come from [Lucide](https://lucide.dev) under ISC, with some Feather-derived icons under MIT. See [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
 
-**Prima di condividere il codice**, togli il token del bot, le password e le chiavi API, compreso il file `.env`.
+Some filled silhouettes come from [Game-icons.net](https://game-icons.net) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), by Lorc, Delapouite and other contributors. They have been recolored and placed on backgrounds.
 
-## Crediti e licenza
-
-Le icone provengono da [Lucide](https://lucide.dev) (licenza ISC, con alcune icone derivate da Feather sotto licenza MIT). Il testo completo è in [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
-
-Le sagome piene (una parte degli animali, dei pesci, dei minerali e di altri gruppi) provengono da [Game-icons.net](https://game-icons.net), sotto licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (autori: Lorc, Delapouite e collaboratori); sono state ricolorate e messe su uno sfondo. Alcune icone di economia e animali provengono da [Tabler Icons](https://tabler.io/icons), licenza MIT, testo in [LICENSE-TABLER.md](LICENSE-TABLER.md).
+Some economy and animal icons come from [Tabler Icons](https://tabler.io/icons) under MIT. See [LICENSE-TABLER.md](LICENSE-TABLER.md).
