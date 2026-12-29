@@ -1,0 +1,22 @@
+name: Package release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate and package assets
+        run: python3 scripts/build_catalog.py
+      - name: Publish release archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$RELEASE_TAG" _site/downloads/*.zip --verify-tag --title "$RELEASE_TAG" --generate-notes

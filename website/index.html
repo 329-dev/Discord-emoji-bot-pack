@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and download 1,500+ categorized icons for Discord bots and servers.">
+  <title>Discord Bot Emoji Pack · Icon Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brandmark" aria-hidden="true">✦</span> Emoji Pack</a>
+    <a class="repo" href="https://github.com/329-dev/Discord-emoji-bot-pack">View on GitHub ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">DISCORD BOT ASSETS</p>
+        <h1>Find your next bot icon.</h1>
+        <p class="intro">Browse a collection of icons for moderation, economy, tickets and more. Download individual files or an entire category.</p>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <a class="primary" href="downloads/discord-bot-emoji-pack.zip" download>↓ Download full pack</a>
+      </div>
+      <div class="showcase" id="showcase" aria-hidden="true"></div>
+    </section>
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2 id="catalog-title">Icon catalog</h2></div></div>
+      <div class="filters">
+        <label>Search icons <input id="search" type="search" placeholder="Try ban, ticket, balance…" autocomplete="off"></label>
+        <label>Category <select id="category"><option value="">All categories</option></select></label>
+        <label>Format <select id="format"><option value="">All formats</option><option value="png">PNG</option><option value="gif">GIF</option></select></label>
+      </div>
+      <div class="results-bar"><p id="count" aria-live="polite">Loading catalog…</p><a id="category-download" class="secondary" hidden download>↓ Download category</a></div>
+      <div id="grid" class="grid"></div>
+      <button id="more" class="secondary" hidden>Show more</button>
+      <p id="empty" hidden>No matching icons. Try another search or category.</p>
+    </section>
+  </main>
+  <footer>Icon credits and licenses are available in the <a href="https://github.com/329-dev/Discord-emoji-bot-pack#credits-and-licenses">repository</a>.</footer>
+</body>
+</html>

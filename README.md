@@ -2,7 +2,26 @@
 
 A collection of **1,508 icons** for Discord bots and servers, organized into **67 categories**. The pack includes 1,493 PNGs and 15 animated GIFs.
 
-![Emoji pack preview](anteprima.png)
+[Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
+
+![Discord Bot Emoji Pack banner](docs/catalog-banner.png)
+
+### Category preview
+
+![Animated preview of five icon categories](docs/pack-preview.gif)
+
+<details>
+<summary>View the full pack preview</summary>
+
+![Full emoji pack preview](anteprima.png)
+
+</details>
+
+## Browse and download
+
+The catalog lets you search icons, filter by category or format, and download individual files or category ZIPs. The full pack is also available as a ZIP.
+
+The catalog is published with GitHub Pages after the deployment workflow is enabled. See [the launch guide](docs/launch-guide.md) for setup and release instructions.
 
 ## Browse categories
 
@@ -91,6 +110,22 @@ For a bot, open the [Discord Developer Portal](https://discord.com/developers/ap
 
 Replace `EMOJI_ID` with the actual ID. The second format is for animated emoji.
 
+### Code examples
+
+Replace `EMOJI_ID` with the ID of an emoji uploaded to your application.
+
+**discord.js**
+
+```js
+await interaction.reply("<:ban:EMOJI_ID> Member banned.");
+```
+
+**discord.py**
+
+```python
+await interaction.response.send_message("<:ban:EMOJI_ID> Member banned.")
+```
+
 ## Choose icons with AI
 
 Share the [emoji index](EMOJI_LIST.md) and a version of your bot code with secrets removed. You can use this prompt.
@@ -106,3 +141,7 @@ Icons come from [Lucide](https://lucide.dev) under ISC, with some Feather-derive
 Some filled silhouettes come from [Game-icons.net](https://game-icons.net) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), by Lorc, Delapouite and other contributors. They have been recolored and placed on backgrounds.
 
 Some economy and animal icons come from [Tabler Icons](https://tabler.io/icons) under MIT. See [LICENSE-TABLER.md](LICENSE-TABLER.md).
+
+## Contributing
+
+Icon suggestions and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
