@@ -2,7 +2,15 @@
 
 A collection of **1,508 icons** for Discord bots and servers, organized into **67 categories**. The pack includes 1,493 PNGs and 15 animated GIFs.
 
+[Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
+
 ![Emoji pack preview](anteprima.png)
+
+## Browse and download
+
+The catalog lets you search icons, filter by category or format, and download individual files or category ZIPs. The full pack is also available as a ZIP.
+
+The catalog is published with GitHub Pages after the deployment workflow is enabled. See [the launch guide](docs/launch-guide.md) for setup and release instructions.
 
 ## Browse categories
 
@@ -106,3 +114,7 @@ Icons come from [Lucide](https://lucide.dev) under ISC, with some Feather-derive
 Some filled silhouettes come from [Game-icons.net](https://game-icons.net) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), by Lorc, Delapouite and other contributors. They have been recolored and placed on backgrounds.
 
 Some economy and animal icons come from [Tabler Icons](https://tabler.io/icons) under MIT. See [LICENSE-TABLER.md](LICENSE-TABLER.md).
+
+## Contributing
+
+Icon suggestions and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
