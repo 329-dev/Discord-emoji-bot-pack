@@ -16,7 +16,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## animations
 
-`alarm_blink`, `alert_pulse`, `arrows_anim`, `ban_stamp`, `bell_anim`, `bell_ring`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `chest_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cpu_activity`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `gem_shine`, `gift_anim`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `member_join`, `member_leave`, `message_pop`, `money_rain`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pixel_gem`, `pixel_heart`, `poll_results`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `role_add`, `role_remove`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `trophy_shine`, `vote_no`, `vote_yes`, `warning_blink`, `webhook_retry`, `webhook_send`
+`alarm_blink`, `alert_pulse`, `arrows_anim`, `ban_stamp`, `bell_anim`, `bell_ring`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cpu_activity`, `crop_growth`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `gem_shine`, `gift_anim`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `member_join`, `member_leave`, `message_pop`, `money_rain`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `poll_results`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `role_add`, `role_remove`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `trophy_shine`, `vote_no`, `vote_yes`, `warning_blink`, `webhook_retry`, `webhook_send`
 
 ## arrows
 
@@ -34,6 +34,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full`, `bar_blue_mid_half`, `bar_blue_start_full`, `bar_blue_start_half`, `bar_end_empty`, `bar_end_full`, `bar_end_half`, `bar_mid_empty`, `bar_mid_full`, `bar_mid_half`, `bar_purple_end_full`, `bar_purple_end_half`, `bar_purple_mid_full`, `bar_purple_mid_half`, `bar_purple_start_full`, `bar_purple_start_half`, `bar_red_end_full`, `bar_red_end_half`, `bar_red_mid_full`, `bar_red_mid_half`, `bar_red_start_full`, `bar_red_start_half`, `bar_start_empty`, `bar_start_full`, `bar_start_half`, `bar_yellow_end_full`, `bar_yellow_end_half`, `bar_yellow_mid_full`, `bar_yellow_mid_half`, `bar_yellow_start_full`, `bar_yellow_start_half`
 
+## board_games
+
+`bomb`, `circle`, `cross`, `disc_red`, `disc_yellow`, `empty`, `flag`, `number_1`, `number_2`, `number_3`, `number_4`, `number_5`, `number_6`, `number_7`, `number_8`, `revealed`
+
 ## bot_health
 
 `api_health`, `bot_offline`, `bot_online`, `connection_lost`, `connection_stable`, `cpu_usage`, `database_health`, `error_rate`, `health_check`, `health_report`, `heartbeat`, `incident`, `latency`, `maintenance`, `memory_usage`, `memory_warning`, `process_status`, `queue_health`, `recovery`, `request_rate`, `restart`, `shard_offline`, `shard_online`, `uptime`
@@ -41,6 +45,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## cards
 
 `card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_ace_clubs`, `card_ace_diamonds`, `card_ace_hearts`, `card_ace_spades`, `card_back`, `card_jack_clubs`, `card_jack_diamonds`, `card_jack_hearts`, `card_jack_spades`, `card_king_clubs`, `card_king_diamonds`, `card_king_hearts`, `card_king_spades`, `card_queen_clubs`, `card_queen_diamonds`, `card_queen_hearts`, `card_queen_spades`
+
+## chests
+
+`common_closed`, `common_open`, `epic_closed`, `epic_open`, `legendary_closed`, `legendary_open`, `mythic_closed`, `mythic_open`, `rare_closed`, `rare_open`, `uncommon_closed`, `uncommon_open`
 
 ## clocks
 
@@ -78,6 +86,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `archer`, `assassin`, `barbarian`, `fairy`, `goblin`, `healer`, `knight`, `mage`, `mermaid`, `mimic`, `orc`, `phoenix`, `spellbook`, `troll`, `vampire`, `zombie`
 
+## farming
+
+`dry`, `mature`, `seed`, `soil`, `sprout`
+
 ## fishing
 
 `anglerfish`, `canned_fish`, `clownfish`, `eel`, `fish_monster`, `flatfish`, `old_boot`, `piranha`, `salmon`, `school_of_fish`, `treasure`, `tropical_fish`
@@ -109,6 +121,14 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## giveaway
 
 `countdown`, `drop`, `entries`, `event`, `giveaway`, `giveaway_end`, `giveaway_join`, `giveaway_leave`, `giveaway_list`, `giveaway_pause`, `giveaway_reroll`, `giveaway_start`, `participants`, `poll`, `prize`, `requirements`, `winner`
+
+## hand_games
+
+`heads`, `paper`, `rock`, `scissors`, `tails`
+
+## hangman
+
+`stage_0`, `stage_1`, `stage_2`, `stage_3`, `stage_4`, `stage_5`, `stage_6`
 
 ## health
 
@@ -250,6 +270,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `channel_layout`, `create_channel`, `create_role`, `import_config`, `language_setup`, `log_setup`, `music_setup`, `permission_setup`, `reset_config`, `role_layout`, `rules_setup`, `settings_backup`, `settings_restore`, `setup_done`, `setup_error`, `setup_preview`, `setup_progress`, `setup_template`, `setup_wizard`, `ticket_setup`, `timezone_setup`, `welcome_setup`
 
+## slots
+
+`bar`, `bell`, `cherry`, `diamond`, `lemon`, `seven`
+
 ## social
 
 `angry`, `birthday`, `emoji`, `follow`, `forward`, `friends`, `gif`, `laugh`, `live`, `marriage`, `mention`, `neutral`, `post`, `reply`, `sad`, `share`, `sticker`, `stream`, `thread`, `youtube_video`
@@ -337,6 +361,14 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## verification
 
 `captcha_fail`, `captcha_pass`, `code_expired`, `email_verify`, `identity_check`, `pending_review`, `phone_verify`, `trusted_member`, `unverified_user`, `verification_auto`, `verification_complete`, `verification_expired`, `verification_gate`, `verification_locked`, `verification_manual`, `verification_notice`, `verification_open`, `verification_queue`, `verification_retry`, `verified_user`, `verify_code`
+
+## virtual_pets
+
+`adult`, `cracked_egg`, `egg`, `happy`, `hungry`, `sleeping`
+
+## vitals
+
+`heart_empty`, `heart_full`, `heart_half`, `mana_empty`, `mana_full`, `mana_half`
 
 ## weather
 
