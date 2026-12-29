@@ -24,3 +24,7 @@ python3 artwork/game_assets.py
 ```
 
 Chest lids rotate around their hinges during the opening animation. The six rarity variants, pet hatch and crop growth GIFs are saved in `animations/`.
+
+## Colors
+
+Each generated icon has its own color, including icons in the same category. The game artwork colors are defined in the `COLORS` table in `game_assets.py`. The Lucide-based icons distribute hues across each category in `generate.py`. Animated chest and game states use related shades to remain recognizable.

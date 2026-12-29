@@ -71,13 +71,13 @@ def place_mask(base, mask, scale=160, dx=0, dy=0, rotation=0, pixel=False):
     layer.paste(mask, ((S-mask.width)//2+int(dx), (S-mask.height)//2+int(dy)))
     return layer
 
-def icon_layer(bg, mask, shine=0):
+def icon_layer(bg, mask, shine=0, hue=None):
     shadow = Image.new("L", bg.size)
     shadow.paste(mask, (2, 5))
     shadow = shadow.filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v*.42))
     shade = Image.new("RGBA", bg.size, (25, 30, 58, 255)); shade.putalpha(shadow)
     out = Image.alpha_composite(bg, shade)
-    white = Image.new("RGBA", bg.size, (247, 251, 255, 255)); white.putalpha(mask)
+    white = Image.new("RGBA", bg.size, (rgb(hue, .13, 1) if hue is not None else (247, 251, 255)) + (255,)); white.putalpha(mask)
     out = Image.alpha_composite(out, white)
     if shine:
         stripe = Image.new("L", bg.size)
@@ -225,7 +225,7 @@ def animated_frame(spec, masks, t, hue):
         w=max(4,int(S*abs(math.cos(2*math.pi*t))))
         m=m.resize((w,S),LANCZOS)
         full=Image.new("L",(S,S)); full.paste(m,((S-w)//2,0)); m=full
-    out=icon_layer(bg,m,(t*1.35)%1 if mode=="shine" else 0)
+    out=icon_layer(bg,m,(t*1.35)%1 if mode=="shine" else 0,hue)
     d=ImageDraw.Draw(out)
     if mode=="rain":
         for i in range(7):
@@ -266,14 +266,15 @@ def main():
         masks=rasterize(Path(temp))
     for index,(category,items) in enumerate(DATA["groups"].items()):
         folder=ROOT/category; folder.mkdir(exist_ok=True)
-        hue=(.57+index*.047)%1
-        bg=background(hue,category=="pixel_art")
-        for name,icon in items.items():
+        for n,(name,icon) in enumerate(items.items()):
+            # Spread colors across each category instead of assigning one hue per group.
+            hue=(.57+index*.61803398875+n/len(items))%1
+            bg=background(hue,category=="pixel_art")
             mask=place_mask(bg,masks[icon],164,pixel=category=="pixel_art")
-            icon_layer(bg,mask).resize((128,128),LANCZOS).save(folder/(name+".png"),optimize=True)
+            icon_layer(bg,mask,hue=hue).resize((128,128),LANCZOS).save(folder/(name+".png"),optimize=True)
     folder=ROOT/"animations"; folder.mkdir(exist_ok=True)
     for i,spec in enumerate(DATA["animations"]):
-        frames=[animated_frame(spec,masks,j/24,(.54+i*.071)%1) for j in range(24)]
+        frames=[animated_frame(spec,masks,j/24,(.54+i*.61803398875)%1) for j in range(24)]
         save_gif(frames,folder/(spec["name"]+".gif"))
     print("Generated",sum(map(len,DATA["groups"].values())),"PNG icons and",len(DATA["animations"]),"GIFs")
 
