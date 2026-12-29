@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-965 emoji (954 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 37 categorie.
+1179 emoji (1168 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 52 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -45,8 +45,21 @@
 | `minerali` | 11 | `gold_ingot`, `ruby` |
 | `attrezzi` | 20 | `rod_wood`, `pickaxe_diamond` |
 | `sport` | 16 | `soccer`, `basketball` |
-
-![Anteprima delle emoji extra](anteprima_extra.png)
+| `spazio` | 12 | `planet`, `ufo` |
+| `fantasy` | 16 | `mage`, `vampire` |
+| `strumenti_musicali` | 10 | `piano`, `violin` |
+| `mestieri` | 14 | `farmer`, `pilot` |
+| `dolci_bevande` | 17 | `cupcake`, `sushi` |
+| `frecce` | 16 | `arrow_left`, `swap` |
+| `casa` | 14 | `chair`, `door` |
+| `abbigliamento` | 16 | `tshirt`, `cap` |
+| `gesti` | 11 | `thumbs_up`, `clap` |
+| `ufficio` | 13 | `stamp`, `inbox` |
+| `simboli` | 18 | `infinity`, `recycle` |
+| `trasporti` | 15 | `scooter`, `helicopter` |
+| `salute` | 12 | `hospital`, `first_aid` |
+| `luoghi` | 15 | `city`, `volcano` |
+| `tecnologia` | 15 | `api`, `robot` |
 
 ## Come usarle
 
