@@ -12,7 +12,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## animate
 
-`arrows_anim`, `bell_anim`, `coins_anim`, `confetti_anim`, `crown_anim`, `dice_anim`, `error_anim`, `fire_anim`, `gift_anim`, `heart_anim`, `loading_anim`, `online_anim`, `slots_anim`, `star_anim`, `success_anim`
+`arrows_animated`, `bell_animated`, `coins_animated`, `confetti_animated`, `crown_animated`, `dice_animated`, `error_animated`, `fire_animated`, `gift_animated`, `heart_animated`, `loading_animated`, `online_animated`, `slots_animated`, `star_animated`, `success_animated`
 
 ## attrezzi
 
@@ -20,11 +20,11 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## bandiere
 
-`flag_at`, `flag_be`, `flag_ch`, `flag_de`, `flag_dk`, `flag_es`, `flag_fi`, `flag_fr`, `flag_gb`, `flag_gr`, `flag_ie`, `flag_it`, `flag_jp`, `flag_nl`, `flag_no`, `flag_pl`, `flag_ro`, `flag_ru`, `flag_se`, `flag_ua`
+`flag_argentina`, `flag_austria`, `flag_belgium`, `flag_brazil`, `flag_canada`, `flag_china`, `flag_denmark`, `flag_finland`, `flag_france`, `flag_germany`, `flag_greece`, `flag_india`, `flag_ireland`, `flag_italy`, `flag_japan`, `flag_mexico`, `flag_morocco`, `flag_netherlands`, `flag_norway`, `flag_poland`, `flag_portugal`, `flag_romania`, `flag_russia`, `flag_south_korea`, `flag_spain`, `flag_sweden`, `flag_switzerland`, `flag_turkey`, `flag_ukraine`, `flag_united_kingdom`, `flag_united_states`
 
 ## banner
 
-`banner_event_1`, `banner_event_2`, `banner_event_3`, `banner_help_1`, `banner_help_2`, `banner_help_3`, `banner_info_1`, `banner_info_2`, `banner_mod_1`, `banner_mod_2`, `banner_new_1`, `banner_new_2`, `banner_staff_1`, `banner_staff_2`, `banner_staff_3`, `banner_top_1`, `banner_top_2`, `banner_vip_1`, `banner_vip_2`
+`banner_event_1`, `banner_event_2`, `banner_event_3`, `banner_help_1`, `banner_help_2`, `banner_help_3`, `banner_info_1`, `banner_info_2`, `banner_moderator_1`, `banner_moderator_2`, `banner_new_1`, `banner_new_2`, `banner_staff_1`, `banner_staff_2`, `banner_staff_3`, `banner_top_1`, `banner_top_2`, `banner_vip_1`, `banner_vip_2`
 
 ## barre
 
@@ -32,7 +32,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## carte
 
-`card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_a_clubs`, `card_a_diamonds`, `card_a_hearts`, `card_a_spades`, `card_back`, `card_j_clubs`, `card_j_diamonds`, `card_j_hearts`, `card_j_spades`, `card_k_clubs`, `card_k_diamonds`, `card_k_hearts`, `card_k_spades`, `card_q_clubs`, `card_q_diamonds`, `card_q_hearts`, `card_q_spades`
+`card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_ace_clubs`, `card_ace_diamonds`, `card_ace_hearts`, `card_ace_spades`, `card_back`, `card_jack_clubs`, `card_jack_diamonds`, `card_jack_hearts`, `card_jack_spades`, `card_king_clubs`, `card_king_diamonds`, `card_king_hearts`, `card_king_spades`, `card_queen_clubs`, `card_queen_diamonds`, `card_queen_hearts`, `card_queen_spades`
 
 ## casa
 
@@ -40,7 +40,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## categorie_ticket
 
-`account_issue`, `admin_application`, `affiliate`, `alliance`, `appointment`, `artist_application`, `billing`, `bot_order`, `bug_report`, `builder_application`, `business`, `buying`, `cheater_report`, `claim_prize`, `clan`, `collab`, `commission`, `complaint`, `contact_owner`, `copyright`, `custom_order`, `data_request`, `delivery_issue`, `designer_application`, `dev_application`, `domain`, `donation`, `editor_application`, `event_staff`, `feedback`, `fivem`, `gaming`, `general_support`, `graphic_order`, `helper_application`, `hosting`, `idea`, `install_help`, `job_offer`, `legal`, `license_key`, `lost_item`, `media`, `middleman`, `minecraft`, `mod_application`, `mute_appeal`, `nitro`, `order`, `other`, `password_reset`, `payment`, `premium_support`, `press`, `privacy`, `purchase`, `question`, `quote`, `refund`, `roblox`, `role_request`, `rp_character`, `rp_faction`, `rp_job`, `rp_medic`, `rp_police`, `rp_property`, `rp_vehicle`, `scam_report`, `school_help`, `security_issue`, `selling`, `server_setup`, `sponsor`, `staff_application`, `staff_report`, `streamer_application`, `team_join`, `tech_support`, `tester`, `tournament`, `trade_request`, `transfer_request`, `translator_application`, `unban_request`, `update_request`, `urgent`, `user_report`, `verify_help`, `vip`, `voice_support`, `warn_appeal`, `website_order`, `youtuber_application`
+`account_issue`, `admin_application`, `affiliate`, `alliance`, `appointment`, `artist_application`, `billing`, `bot_order`, `bug_report`, `builder_application`, `business`, `buying`, `cheater_report`, `claim_prize`, `clan`, `collab`, `commission`, `complaint`, `contact_owner`, `copyright`, `custom_order`, `data_request`, `delivery_issue`, `designer_application`, `developer_application`, `domain`, `donation`, `editor_application`, `event_staff`, `feedback`, `fivem`, `gaming`, `general_support`, `graphic_order`, `helper_application`, `hosting`, `idea`, `install_help`, `job_offer`, `legal`, `license_key`, `lost_item`, `media`, `middleman`, `minecraft`, `moderator_application`, `mute_appeal`, `nitro`, `order`, `other`, `password_reset`, `payment`, `premium_support`, `press`, `privacy`, `purchase`, `question`, `quote`, `refund`, `roblox`, `role_request`, `roleplay_character`, `roleplay_faction`, `roleplay_job`, `roleplay_medic`, `roleplay_police`, `roleplay_property`, `roleplay_vehicle`, `scam_report`, `school_help`, `security_issue`, `selling`, `server_setup`, `sponsor`, `staff_application`, `staff_report`, `streamer_application`, `team_join`, `tech_support`, `tester`, `tournament`, `trade_request`, `transfer_request`, `translator_application`, `unban_request`, `update_request`, `urgent`, `user_report`, `verify_help`, `vip`, `voice_support`, `warn_appeal`, `website_order`, `youtuber_application`
 
 ## cibo
 
@@ -128,7 +128,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## media
 
-`brightness`, `crop`, `eject`, `fast_forward`, `movie`, `mute_mic`, `photo_album`, `record`, `rewind`, `screen_share`, `screenshot`, `subtitles`
+`brightness`, `crop`, `eject`, `fast_forward`, `movie`, `mute_microphone`, `photo_album`, `record`, `rewind`, `screen_share`, `screenshot`, `subtitles`
 
 ## mestieri
 
@@ -160,7 +160,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## oggetti
 
-`battery`, `bed`, `drum`, `glasses_3d`, `guitar`, `headphones`, `keyboard`, `lamp`, `laptop`, `magnet`, `monitor`, `mouse`, `plug`, `printer`, `scissors`, `shirt`, `smartphone`, `sofa`, `tv`, `watch_hand`
+`battery`, `bed`, `drum`, `glasses_3d`, `guitar`, `headphones`, `keyboard`, `lamp`, `laptop`, `magnet`, `monitor`, `mouse`, `plug`, `printer`, `scissors`, `shirt`, `smartphone`, `sofa`, `television`, `watch_hand`
 
 ## orologi
 
@@ -172,7 +172,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## piattaforme
 
-`platform_cloud`, `platform_console`, `platform_crossplay`, `platform_laptop`, `platform_mobile`, `platform_pc`, `platform_tablet`, `platform_tv`, `platform_vr`, `platform_web`
+`platform_cloud`, `platform_computer`, `platform_console`, `platform_crossplay`, `platform_laptop`, `platform_mobile`, `platform_tablet`, `platform_television`, `platform_virtual_reality`, `platform_web`
 
 ## rarita
 
@@ -180,7 +180,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## ruoli_staff
 
-`role_admin`, `role_analyst`, `role_artist`, `role_birthday`, `role_booster`, `role_bot`, `role_bot_dev`, `role_builder`, `role_co_owner`, `role_content_creator`, `role_designer`, `role_developer`, `role_developer_junior`, `role_dj`, `role_donator`, `role_early_supporter`, `role_editor`, `role_elite`, `role_event_manager`, `role_founder`, `role_friend`, `role_gamer`, `role_giveaway_manager`, `role_guest`, `role_head_admin`, `role_head_mod`, `role_head_staff`, `role_helper`, `role_king`, `role_knight`, `role_legend`, `role_manager`, `role_marketing`, `role_medic`, `role_member`, `role_moderator`, `role_musician`, `role_muted`, `role_mvp`, `role_newbie`, `role_ninja`, `role_og`, `role_owner`, `role_partner`, `role_partner_manager`, `role_photographer`, `role_police`, `role_premium`, `role_queen`, `role_recruiter`, `role_scripter`, `role_security`, `role_sponsor`, `role_staff`, `role_streamer`, `role_support`, `role_tester`, `role_ticket_staff`, `role_translator`, `role_trial_mod`, `role_unverified`, `role_verified`, `role_veteran`, `role_vip`, `role_winner`, `role_wizard`, `role_writer`, `role_youtuber`
+`role_admin`, `role_analyst`, `role_artist`, `role_birthday`, `role_booster`, `role_bot`, `role_bot_developer`, `role_builder`, `role_co_owner`, `role_content_creator`, `role_designer`, `role_developer`, `role_developer_junior`, `role_dj`, `role_donator`, `role_early_supporter`, `role_editor`, `role_elite`, `role_event_manager`, `role_founder`, `role_friend`, `role_gamer`, `role_giveaway_manager`, `role_guest`, `role_head_admin`, `role_head_moderator`, `role_head_staff`, `role_helper`, `role_king`, `role_knight`, `role_legend`, `role_manager`, `role_marketing`, `role_medic`, `role_member`, `role_moderator`, `role_most_valuable_player`, `role_musician`, `role_muted`, `role_newbie`, `role_ninja`, `role_original_member`, `role_owner`, `role_partner`, `role_partner_manager`, `role_photographer`, `role_police`, `role_premium`, `role_queen`, `role_recruiter`, `role_scripter`, `role_security`, `role_sponsor`, `role_staff`, `role_streamer`, `role_support`, `role_tester`, `role_ticket_staff`, `role_translator`, `role_trial_moderator`, `role_unverified`, `role_verified`, `role_veteran`, `role_vip`, `role_winner`, `role_wizard`, `role_writer`, `role_youtuber`
 
 ## salute
 
@@ -216,7 +216,7 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## stati
 
-`status_dnd`, `status_idle`, `status_offline`, `status_online`, `status_streaming`
+`status_do_not_disturb`, `status_idle`, `status_offline`, `status_online`, `status_streaming`
 
 ## stati_ticket
 
@@ -252,7 +252,11 @@ Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
 
 ## utility
 
-`ai`, `book`, `bookmark`, `calculator`, `cloud`, `cpu`, `filter`, `grid`, `maintenance`, `menu`, `more`, `palette`, `paperclip`, `pie`, `rain`, `remind`, `snow`, `sort`, `stats`, `stopwatch`, `timer`, `tools`, `translate`, `update`, `uptime`, `weather`
+`artificial_intelligence`, `book`, `bookmark`, `calculator`, `cloud`, `filter`, `grid`, `maintenance`, `menu`, `more`, `palette`, `paperclip`, `pie`, `processor`, `rain`, `remind`, `snow`, `sort`, `stats`, `stopwatch`, `timer`, `tools`, `translate`, `update`, `uptime`, `weather`
+
+## varianti_colore
+
+`bell_blue`, `bell_gray`, `bell_green`, `bell_orange`, `bell_pink`, `bell_purple`, `bell_red`, `bell_yellow`, `bot_blue`, `bot_gray`, `bot_green`, `bot_orange`, `bot_pink`, `bot_purple`, `bot_red`, `bot_yellow`, `coin_blue`, `coin_gray`, `coin_green`, `coin_orange`, `coin_pink`, `coin_purple`, `coin_red`, `coin_yellow`, `error_blue`, `error_gray`, `error_green`, `error_orange`, `error_pink`, `error_purple`, `error_red`, `error_yellow`, `gift_blue`, `gift_gray`, `gift_green`, `gift_orange`, `gift_pink`, `gift_purple`, `gift_red`, `gift_yellow`, `heart_blue`, `heart_gray`, `heart_green`, `heart_orange`, `heart_pink`, `heart_purple`, `heart_red`, `heart_yellow`, `info_blue`, `info_gray`, `info_green`, `info_orange`, `info_pink`, `info_purple`, `info_red`, `info_yellow`, `lock_blue`, `lock_gray`, `lock_green`, `lock_orange`, `lock_pink`, `lock_purple`, `lock_red`, `lock_yellow`, `members_blue`, `members_gray`, `members_green`, `members_orange`, `members_pink`, `members_purple`, `members_red`, `members_yellow`, `settings_blue`, `settings_gray`, `settings_green`, `settings_orange`, `settings_pink`, `settings_purple`, `settings_red`, `settings_yellow`, `star_blue`, `star_gray`, `star_green`, `star_orange`, `star_pink`, `star_purple`, `star_red`, `star_yellow`, `success_blue`, `success_gray`, `success_green`, `success_orange`, `success_pink`, `success_purple`, `success_red`, `success_yellow`, `ticket_blue`, `ticket_gray`, `ticket_green`, `ticket_orange`, `ticket_pink`, `ticket_purple`, `ticket_red`, `ticket_yellow`, `user_blue`, `user_gray`, `user_green`, `user_orange`, `user_pink`, `user_purple`, `user_red`, `user_yellow`, `warning_blue`, `warning_gray`, `warning_green`, `warning_orange`, `warning_pink`, `warning_purple`, `warning_red`, `warning_yellow`
 
 ## verdure
 

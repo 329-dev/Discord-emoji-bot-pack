@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-1378 emoji (1363 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 66 categorie.
+1509 emoji (1494 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 67 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -29,14 +29,14 @@
 | `oggetti` | 20 | `laptop`, `guitar`, `headphones` |
 | `numeri_lettere` | 36 | `num_1`, `letter_a` |
 | `barre` | 33 | `bar_start_full`, `bar_mid_empty` |
-| `stati` | 5 | `status_online`, `status_dnd` |
-| `animate` | 15 | `loading_anim`, `success_anim` |
+| `stati` | 5 | `status_online`, `status_do_not_disturb` |
+| `animate` | 15 | `loading_animated`, `success_animated` |
 | `rarita` | 6 | `rare`, `legendary` |
 | `classifica` | 3 | `top_1`, `top_2` |
 | `ruoli_staff` | 68 | `role_owner`, `role_admin` |
-| `carte` | 53 | `card_a_spades`, `card_back` |
+| `carte` | 53 | `card_ace_spades`, `card_back` |
 | `dadi` | 6 | `dice_1`, `dice_6` |
-| `piattaforme` | 10 | `platform_pc`, `platform_console` |
+| `piattaforme` | 10 | `platform_computer`, `platform_console` |
 | `zodiaco` | 12 | `aries`, `leo` |
 | `colori` | 14 | `color_red`, `color_blue` |
 | `meteo` | 13 | `sunny`, `storm` |
@@ -67,20 +67,21 @@
 | `tavolo` | 11 | `chess_king`, `darts` |
 | `inventario` | 16 | `armor`, `scroll` |
 | `magia` | 11 | `fireball`, `portal` |
-| `bandiere` | 20 | `flag_it`, `flag_gb` |
+| `bandiere` | 31 | `flag_italy`, `flag_united_kingdom` |
 | `emozioni` | 15 | `mood_happy`, `mood_sad` |
 | `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
 | `livelli_numeri` | 5 | `level_5`, `level_100` |
 | `stati_ticket` | 12 | `state_pending`, `state_resolved` |
 | `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
 | `orologi` | 12 | `clock_1`, `clock_12` |
-| `bandiere` | 20 | `flag_it`, `flag_gb` |
+| `bandiere` | 31 | `flag_italy`, `flag_united_kingdom` |
 | `emozioni` | 15 | `mood_happy`, `mood_sad` |
 | `gradi` | 18 | `rank_gold_1`, `rank_master_3` |
 | `livelli_numeri` | 5 | `level_5`, `level_100` |
 | `stati_ticket` | 12 | `state_pending`, `state_resolved` |
 | `banner` | 19 | `banner_staff_1`, `banner_vip_2` |
 | `orologi` | 12 | `clock_1`, `clock_12` |
+| `varianti_colore` | 120 | `success_green`, `error_red` |
 
 ## Come usarle
 
@@ -92,7 +93,7 @@
 <:ban:ID_EMOJI>
 ```
 
-Per le GIF il formato è `<a:loading_anim:ID_EMOJI>`.
+Per le GIF il formato è `<a:loading_animated:ID_EMOJI>`.
 
 Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
 
