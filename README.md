@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-881 emoji (870 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 31 categorie.
+965 emoji (954 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 37 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -39,6 +39,12 @@
 | `piattaforme` | 10 | `platform_pc`, `platform_console` |
 | `zodiaco` | 12 | `aries`, `leo` |
 | `colori` | 14 | `color_red`, `color_blue` |
+| `meteo` | 13 | `sunny`, `storm` |
+| `feste` | 12 | `christmas`, `halloween` |
+| `pesca` | 12 | `salmon`, `treasure` |
+| `minerali` | 11 | `gold_ingot`, `ruby` |
+| `attrezzi` | 20 | `rod_wood`, `pickaxe_diamond` |
+| `sport` | 16 | `soccer`, `basketball` |
 
 ![Anteprima delle emoji extra](anteprima_extra.png)
 
@@ -60,4 +66,4 @@ Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
 
 Le icone provengono da [Lucide](https://lucide.dev) (licenza ISC, con alcune icone derivate da Feather sotto licenza MIT). Il testo completo è in [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
 
-Le sagome piene di una parte degli animali provengono da [Game-icons.net](https://game-icons.net), sotto licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (autori: Lorc, Delapouite e collaboratori); sono state ricolorate e messe su uno sfondo. Alcune icone di economia e animali provengono da [Tabler Icons](https://tabler.io/icons), licenza MIT, testo in [LICENSE-TABLER.md](LICENSE-TABLER.md).
+Le sagome piene (una parte degli animali, dei pesci, dei minerali e di altri gruppi) provengono da [Game-icons.net](https://game-icons.net), sotto licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (autori: Lorc, Delapouite e collaboratori); sono state ricolorate e messe su uno sfondo. Alcune icone di economia e animali provengono da [Tabler Icons](https://tabler.io/icons), licenza MIT, testo in [LICENSE-TABLER.md](LICENSE-TABLER.md).
