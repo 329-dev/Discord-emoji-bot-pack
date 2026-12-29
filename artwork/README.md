@@ -14,3 +14,13 @@ python3 artwork/generate.py
 ```
 
 The script writes the new PNGs to their category folders and GIFs to `animations/`. Existing assets outside the generated set are left untouched. Rasterization may vary slightly across platforms.
+
+## Original game artwork
+
+The game, slot, hand game, virtual pet, farming, chest, vital and hangman sets are drawn directly by `game_assets.py`. Run the following command after installing Pillow to regenerate them.
+
+```sh
+python3 artwork/game_assets.py
+```
+
+Chest lids rotate around their hinges during the opening animation. The six rarity variants, pet hatch and crop growth GIFs are saved in `animations/`.

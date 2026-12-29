@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,002 icons** for Discord bots and servers, organized into **87 categories**. The pack includes 1,927 PNGs and 75 animated GIFs.
+A collection of **2,073 icons** for Discord bots and servers, organized into **95 categories**. The pack includes 1,990 PNGs and 83 animated GIFs.
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
@@ -30,13 +30,15 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [achievements](achievements/) | 21 | `achievement_claimed`, `achievement_list`, `achievement_locked` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 75 | `alarm_blink`, `alert_pulse`, `arrows_anim` |
+| [animations](animations/) | 83 | `alarm_blink`, `alert_pulse`, `arrows_anim` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
 | [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
 | [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
 | [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
+| [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
+| [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
 | [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
@@ -46,6 +48,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
 | [emotions](emotions/) | 15 | `mood_angry`, `mood_confused`, `mood_crying` |
 | [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
+| [farming](farming/) | 5 | `dry`, `mature`, `seed` |
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
@@ -54,6 +57,8 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
 | [giveaway](giveaway/) | 17 | `countdown`, `drop`, `entries` |
+| [hand_games](hand_games/) | 5 | `heads`, `paper`, `rock` |
+| [hangman](hangman/) | 7 | `stage_0`, `stage_1`, `stage_2` |
 | [health](health/) | 12 | `bandage`, `first_aid`, `heartbeat` |
 | [holidays](holidays/) | 12 | `carnival`, `champagne`, `christmas` |
 | [home](home/) | 14 | `bathtub`, `chair`, `clock_alarm` |
@@ -89,6 +94,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
 | [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
 | [server_setup](server_setup/) | 22 | `channel_layout`, `create_channel`, `create_role` |
+| [slots](slots/) | 6 | `bar`, `bell`, `cherry` |
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
 | [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
 | [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
@@ -111,11 +117,17 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [utility](utility/) | 26 | `ai`, `book`, `bookmark` |
 | [vegetables](vegetables/) | 15 | `avocado`, `broccoli`, `coconut` |
 | [verification](verification/) | 21 | `captcha_fail`, `captcha_pass`, `code_expired` |
+| [virtual_pets](virtual_pets/) | 6 | `adult`, `cracked_egg`, `egg` |
+| [vitals](vitals/) | 6 | `heart_empty`, `heart_full`, `heart_half` |
 | [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
 | [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
 | [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
 
 See the complete [emoji index](EMOJI_LIST.md) for all filenames.
+
+## Games and virtual pets
+
+The game sets include board games, colorful slot symbols, rock-paper-scissors and coin faces, virtual pets, farming stages, chests by rarity, health and mana, and hangman stages. Browse their folders in the table above.
 
 ## Animated highlights
 
@@ -125,7 +137,9 @@ All animated emoji are in [animations](animations/).
 |---|---|
 | ![Opening treasure chest](animations/chest_open.gif) | ![Spinning gold coin](animations/coin_spin.gif) |
 
-The chest and coin are original illustrated animations. The other new animations include spins, pulses, loading indicators and sparkling icons.
+The chest and coin are original illustrated animations.
+
+Additional animations include [pet hatching](animations/pet_hatch.gif), [crop growth](animations/crop_growth.gif) and chest openings for each rarity in [animations](animations/). The other new animations include spins, pulses, loading indicators and sparkling icons.
 
 ## Use in Discord
 
