@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-624 emoji PNG (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 19 categorie.
+754 emoji (748 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 26 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -27,6 +27,15 @@
 | `viaggi` | 14 | `car`, `plane`, `location` |
 | `studio` | 10 | `school`, `atom`, `brain` |
 | `oggetti` | 20 | `laptop`, `guitar`, `headphones` |
+| `numeri_lettere` | 36 | `num_1`, `letter_a` |
+| `barre` | 6 | `bar_start_full`, `bar_mid_empty` |
+| `stati` | 5 | `status_online`, `status_dnd` |
+| `animate` | 6 | `loading_anim`, `success_anim` |
+| `rarita` | 6 | `rare`, `legendary` |
+| `classifica` | 3 | `top_1`, `top_2` |
+| `ruoli_staff` | 68 | `role_owner`, `role_admin` |
+
+![Anteprima delle emoji extra](anteprima_extra.png)
 
 ## Come usarle
 
@@ -37,6 +46,8 @@
 ```
 <:ban:ID_EMOJI>
 ```
+
+Per le GIF il formato è `<a:loading_anim:ID_EMOJI>`.
 
 Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
 
