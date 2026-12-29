@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-1179 emoji (1168 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 52 categorie.
+1220 emoji (1209 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 55 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -60,6 +60,9 @@
 | `salute` | 12 | `hospital`, `first_aid` |
 | `luoghi` | 15 | `city`, `volcano` |
 | `tecnologia` | 15 | `api`, `robot` |
+| `scienza` | 11 | `math`, `atom_model` |
+| `media` | 12 | `record`, `screen_share` |
+| `server_discord` | 18 | `channel_text`, `slash_command` |
 
 ## Come usarle
 
@@ -74,6 +77,27 @@
 Per le GIF il formato è `<a:loading_anim:ID_EMOJI>`.
 
 Sostituisci `ID_EMOJI` con l’ID mostrato dal portale.
+
+## Scegliere le emoji con un’IA
+
+Con così tante emoji, puoi far scegliere a un assistente IA quelle adatte alle funzioni del tuo bot.
+
+1. Dai all’IA il codice del tuo bot e il file [EMOJI_LIST.md](EMOJI_LIST.md), oppure il link a questo repository se l’IA sa aprire i link.
+2. Scrivi questa richiesta:
+
+```
+Questo è il codice del mio bot Discord.
+Leggi l'elenco delle emoji di questo pacchetto: https://github.com/329-dev/Discord-emoji-bot-pack (file EMOJI_LIST.md).
+Per ogni comando, pulsante, menu e messaggio del bot scegli l'emoji più adatta.
+Usa solo nomi presenti nell'elenco, senza inventarne. Se per una funzione non c'è un'emoji adatta, dimmelo.
+Rispondi con una tabella: funzione, nome emoji, cartella.
+Poi dammi un elenco senza doppioni delle emoji da caricare.
+```
+
+3. Carica nel Developer Portal solo le emoji scelte.
+4. Chiedi all’IA di inserirle nel codice, dandole gli ID che il portale ti mostra.
+
+**Prima di condividere il codice**, togli il token del bot, le password e le chiavi API, compreso il file `.env`.
 
 ## Crediti e licenza
 

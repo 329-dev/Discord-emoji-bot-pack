@@ -1,0 +1,223 @@
+# Elenco delle emoji
+
+Tutti i nomi, divisi per cartella. Le emoji in `animate` sono GIF.
+
+## abbigliamento
+
+`boots`, `cap`, `dress`, `gloves`, `handbag`, `hoodie`, `jacket`, `jeans`, `necklace`, `ring`, `sneaker`, `socks`, `sunglasses`, `tie`, `top_hat`, `tshirt`
+
+## animali
+
+`ant`, `bear`, `beaver`, `bird`, `boar`, `bone`, `butterfly`, `camel`, `cat`, `chicken`, `cow`, `crab`, `deer`, `dinosaur`, `dog`, `dolphin`, `dove`, `dragon`, `duck`, `eagle`, `elephant`, `feather`, `flamingo`, `fox`, `frog`, `gecko`, `goat`, `gorilla`, `hedgehog`, `horse`, `jellyfish`, `kangaroo`, `koala`, `ladybug`, `lion`, `mammoth`, `monkey`, `octopus`, `owl`, `panda`, `parrot`, `paw`, `penguin`, `pig`, `rabbit`, `raccoon`, `rat`, `raven`, `rooster`, `scorpion`, `seahorse`, `shark`, `sheep`, `shell`, `shrimp`, `sloth`, `snail`, `snake`, `spider`, `squirrel`, `swan`, `tiger`, `toucan`, `turtle`, `unicorn`, `whale`, `wolf`, `worm`
+
+## animate
+
+`bell_anim`, `coins_anim`, `confetti_anim`, `crown_anim`, `dice_anim`, `error_anim`, `gift_anim`, `heart_anim`, `loading_anim`, `slots_anim`, `success_anim`
+
+## attrezzi
+
+`axe_diamond`, `axe_gold`, `axe_iron`, `axe_wood`, `pickaxe_diamond`, `pickaxe_gold`, `pickaxe_iron`, `pickaxe_wood`, `rod_diamond`, `rod_gold`, `rod_iron`, `rod_wood`, `shovel_diamond`, `shovel_gold`, `shovel_iron`, `shovel_wood`, `sword_diamond`, `sword_gold`, `sword_iron`, `sword_wood`
+
+## barre
+
+`bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full`, `bar_blue_mid_half`, `bar_blue_start_full`, `bar_blue_start_half`, `bar_end_empty`, `bar_end_full`, `bar_end_half`, `bar_mid_empty`, `bar_mid_full`, `bar_mid_half`, `bar_purple_end_full`, `bar_purple_end_half`, `bar_purple_mid_full`, `bar_purple_mid_half`, `bar_purple_start_full`, `bar_purple_start_half`, `bar_red_end_full`, `bar_red_end_half`, `bar_red_mid_full`, `bar_red_mid_half`, `bar_red_start_full`, `bar_red_start_half`, `bar_start_empty`, `bar_start_full`, `bar_start_half`, `bar_yellow_end_full`, `bar_yellow_end_half`, `bar_yellow_mid_full`, `bar_yellow_mid_half`, `bar_yellow_start_full`, `bar_yellow_start_half`
+
+## carte
+
+`card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_a_clubs`, `card_a_diamonds`, `card_a_hearts`, `card_a_spades`, `card_back`, `card_j_clubs`, `card_j_diamonds`, `card_j_hearts`, `card_j_spades`, `card_k_clubs`, `card_k_diamonds`, `card_k_hearts`, `card_k_spades`, `card_q_clubs`, `card_q_diamonds`, `card_q_hearts`, `card_q_spades`
+
+## casa
+
+`bathtub`, `chair`, `clock_alarm`, `door`, `fridge`, `oven`, `plant_pot`, `stairs`, `table_desk`, `toilet`, `trash_bin`, `vacuum`, `washer`, `window`
+
+## categorie_ticket
+
+`account_issue`, `admin_application`, `affiliate`, `alliance`, `appointment`, `artist_application`, `billing`, `bot_order`, `bug_report`, `builder_application`, `business`, `buying`, `cheater_report`, `claim_prize`, `clan`, `collab`, `commission`, `complaint`, `contact_owner`, `copyright`, `custom_order`, `data_request`, `delivery_issue`, `designer_application`, `dev_application`, `domain`, `donation`, `editor_application`, `event_staff`, `feedback`, `fivem`, `gaming`, `general_support`, `graphic_order`, `helper_application`, `hosting`, `idea`, `install_help`, `job_offer`, `legal`, `license_key`, `lost_item`, `media`, `middleman`, `minecraft`, `mod_application`, `mute_appeal`, `nitro`, `order`, `other`, `password_reset`, `payment`, `premium_support`, `press`, `privacy`, `purchase`, `question`, `quote`, `refund`, `roblox`, `role_request`, `rp_character`, `rp_faction`, `rp_job`, `rp_medic`, `rp_police`, `rp_property`, `rp_vehicle`, `scam_report`, `school_help`, `security_issue`, `selling`, `server_setup`, `sponsor`, `staff_application`, `staff_report`, `streamer_application`, `team_join`, `tech_support`, `tester`, `tournament`, `trade_request`, `transfer_request`, `translator_application`, `unban_request`, `update_request`, `urgent`, `user_report`, `verify_help`, `vip`, `voice_support`, `warn_appeal`, `website_order`, `youtuber_application`
+
+## cibo
+
+`apple`, `banana`, `beer`, `candy`, `carrot`, `coffee`, `cookie`, `croissant`, `donut`, `drink`, `egg`, `icecream`, `meat`, `pizza`, `popcorn`, `sandwich`, `soup`, `wine`
+
+## classifica
+
+`top_1`, `top_2`, `top_3`
+
+## colori
+
+`color_black`, `color_blue`, `color_brown`, `color_cyan`, `color_gray`, `color_green`, `color_indigo`, `color_lime`, `color_orange`, `color_pink`, `color_purple`, `color_red`, `color_white`, `color_yellow`
+
+## dadi
+
+`dice_1`, `dice_2`, `dice_3`, `dice_4`, `dice_5`, `dice_6`
+
+## dolci_bevande
+
+`cherry`, `chocolate`, `cocktail`, `cupcake`, `fries`, `grapes`, `honey`, `hotdog`, `lemon`, `lollipop`, `noodles`, `strawberry`, `sushi`, `taco`, `tea`, `water_bottle`, `watermelon`
+
+## economia
+
+`auction`, `axe`, `balance`, `balloon`, `bank`, `beg`, `bid`, `bills`, `bitcoin`, `blackjack`, `bonus`, `bottle`, `bow`, `box`, `bread`, `bucket`, `buy`, `candle`, `cards`, `cart_add`, `cash_out`, `chef`, `chop`, `coin`, `coinflip`, `company`, `cooking`, `craft`, `credit_card`, `crime`, `crystal_ball`, `cube`, `daily`, `debt`, `delivery`, `delivery_job`, `deposit`, `diamond`, `doctor`, `dollar`, `driver`, `euro`, `exchange`, `expense`, `factory`, `farm`, `fine`, `fish`, `fish_bone`, `fishing_rod`, `gamble`, `gem`, `gift_card`, `gift_money`, `gold`, `hammer`, `harvest`, `helmet`, `horseshoe`, `hunt`, `income`, `interest`, `inventory`, `invest`, `invoice`, `item`, `jackpot`, `job`, `leaderboard`, `loan`, `loss`, `lottery`, `lumber`, `magnet_item`, `market`, `medal`, `milk`, `mine`, `mining`, `money`, `monthly`, `motorbike`, `mushroom`, `pay`, `pickaxe`, `piggy`, `piggybank`, `pill`, `plant`, `police`, `portfolio`, `potion_item`, `pound`, `profit`, `receipt`, `reward`, `rings`, `rob`, `roulette`, `safe`, `sailboat`, `salary`, `scratch`, `seed`, `sell`, `shield_item`, `shoe`, `shop`, `shovel`, `slots`, `stock_shop`, `stocks`, `sword_item`, `tax`, `tractor`, `trade`, `transfer`, `use`, `vault`, `wallet_add`, `wand`, `weekly`, `wheel`, `withdraw`, `wood`, `work`, `yen`
+
+## fantasy
+
+`archer`, `assassin`, `barbarian`, `fairy`, `goblin`, `healer`, `knight`, `mage`, `mermaid`, `mimic`, `orc`, `phoenix`, `spellbook`, `troll`, `vampire`, `zombie`
+
+## feste
+
+`carnival`, `champagne`, `christmas`, `easter`, `fireworks`, `halloween`, `new_year`, `party`, `santa_hat`, `snowman`, `valentine`, `witch`
+
+## frecce
+
+`arrow_down`, `arrow_left`, `arrow_right`, `arrow_up`, `collapse`, `double_down`, `double_left`, `double_right`, `double_up`, `expand`, `merge`, `move`, `return`, `rotate`, `split`, `swap`
+
+## generali
+
+`announcement`, `back`, `bot`, `cake`, `calendar`, `camera`, `channel`, `clock`, `code`, `copy`, `database`, `delete`, `dislike`, `down`, `download`, `edit`, `error`, `eye`, `eye_off`, `file`, `fire`, `folder`, `globe`, `heart`, `help`, `home`, `image`, `info`, `key`, `leave`, `lightning`, `like`, `link`, `loading`, `mail`, `members`, `message`, `minus`, `moon`, `next`, `notification`, `online`, `phone`, `ping`, `plus`, `refresh`, `rules`, `save`, `search`, `send`, `server`, `settings`, `star`, `success`, `sun`, `terminal`, `up`, `upload`, `user`, `verify`, `video`, `voice`, `welcome`
+
+## gesti
+
+`ear`, `eye_open`, `fist`, `footprint`, `love_hand`, `open_hand`, `peace`, `pinch`, `pointing`, `thumbs_down`, `thumbs_up`
+
+## giochi
+
+`battle`, `bomb`, `castle`, `chess`, `compass`, `dice`, `flag_goal`, `game`, `ghost`, `heart_broken`, `joystick`, `magic`, `map`, `potion`, `puzzle`, `skull`, `sword`
+
+## giveaway
+
+`countdown`, `drop`, `entries`, `event`, `giveaway`, `giveaway_end`, `giveaway_join`, `giveaway_leave`, `giveaway_list`, `giveaway_pause`, `giveaway_reroll`, `giveaway_start`, `participants`, `poll`, `prize`, `requirements`, `winner`
+
+## inviti
+
+`invite`, `invite_bonus`, `invite_code`, `invite_create`, `invite_delete`, `invite_fake`, `invite_info`, `invite_join`, `invite_leave`, `invite_link`, `invite_reset`, `invite_reward`, `invite_share`, `invite_stats`, `invite_top`, `invited_by`, `invites`
+
+## livelli
+
+`achievement`, `badge`, `boost`, `level`, `level_up`, `premium`, `rank`, `streak`, `xp`
+
+## luoghi
+
+`beach`, `bridge`, `camping`, `church_building`, `city`, `desert`, `forest`, `fountain`, `island`, `lighthouse`, `museum`, `pyramid`, `stadium`, `volcano`, `windmill`
+
+## media
+
+`brightness`, `crop`, `eject`, `fast_forward`, `movie`, `mute_mic`, `photo_album`, `record`, `rewind`, `screen_share`, `screenshot`, `subtitles`
+
+## mestieri
+
+`barber`, `blacksmith`, `cook`, `farmer`, `firefighter`, `fisher`, `lumberjack`, `miner`, `pilot`, `postman`, `programmer`, `scientist`, `taxi`, `teacher`
+
+## meteo
+
+`cloudy`, `cold`, `dawn`, `dusk`, `foggy`, `hot`, `night`, `partly_cloudy`, `rainy`, `snowy`, `storm`, `sunny`, `windy`
+
+## minerali
+
+`amethyst`, `coal`, `copper_ingot`, `crystal`, `emerald`, `gold_ingot`, `iron_ingot`, `ore`, `ruby`, `sapphire`, `stone`
+
+## moderazione
+
+`antiraid`, `antispam`, `appeal`, `automod`, `ban`, `blacklist`, `case`, `clear`, `deafen`, `history`, `jail`, `kick`, `lock`, `lockdown`, `logs`, `massban`, `mute`, `nickname`, `note`, `pin`, `quarantine`, `report`, `role_add`, `role_remove`, `slowmode`, `softban`, `tempban`, `timeout`, `unban`, `undeafen`, `unjail`, `unlock`, `unmute`, `unpin`, `untimeout`, `unwarn`, `voice_kick`, `voice_move`, `warn`, `warnings`, `whitelist`
+
+## musica
+
+`music`, `pause`, `play`, `playlist`, `previous`, `queue`, `radio`, `repeat`, `shuffle`, `skip`, `stop`, `volume`
+
+## natura
+
+`drop_water`, `earth`, `flower`, `leaf`, `mountain`, `pine`, `rainbow`, `sunrise`, `thermometer`, `tornado`, `tree`, `umbrella`, `waves`, `wind`
+
+## numeri_lettere
+
+`letter_a`, `letter_b`, `letter_c`, `letter_d`, `letter_e`, `letter_f`, `letter_g`, `letter_h`, `letter_i`, `letter_j`, `letter_k`, `letter_l`, `letter_m`, `letter_n`, `letter_o`, `letter_p`, `letter_q`, `letter_r`, `letter_s`, `letter_t`, `letter_u`, `letter_v`, `letter_w`, `letter_x`, `letter_y`, `letter_z`, `num_0`, `num_1`, `num_2`, `num_3`, `num_4`, `num_5`, `num_6`, `num_7`, `num_8`, `num_9`
+
+## oggetti
+
+`battery`, `bed`, `drum`, `glasses_3d`, `guitar`, `headphones`, `keyboard`, `lamp`, `laptop`, `magnet`, `monitor`, `mouse`, `plug`, `printer`, `scissors`, `shirt`, `smartphone`, `sofa`, `tv`, `watch_hand`
+
+## pesca
+
+`anglerfish`, `canned_fish`, `clownfish`, `eel`, `fish_monster`, `flatfish`, `old_boot`, `piranha`, `salmon`, `school_of_fish`, `treasure`, `tropical_fish`
+
+## piattaforme
+
+`platform_cloud`, `platform_console`, `platform_crossplay`, `platform_laptop`, `platform_mobile`, `platform_pc`, `platform_tablet`, `platform_tv`, `platform_vr`, `platform_web`
+
+## rarita
+
+`common`, `epic`, `legendary`, `mythic`, `rare`, `uncommon`
+
+## ruoli_staff
+
+`role_admin`, `role_analyst`, `role_artist`, `role_birthday`, `role_booster`, `role_bot`, `role_bot_dev`, `role_builder`, `role_co_owner`, `role_content_creator`, `role_designer`, `role_developer`, `role_developer_junior`, `role_dj`, `role_donator`, `role_early_supporter`, `role_editor`, `role_elite`, `role_event_manager`, `role_founder`, `role_friend`, `role_gamer`, `role_giveaway_manager`, `role_guest`, `role_head_admin`, `role_head_mod`, `role_head_staff`, `role_helper`, `role_king`, `role_knight`, `role_legend`, `role_manager`, `role_marketing`, `role_medic`, `role_member`, `role_moderator`, `role_musician`, `role_muted`, `role_mvp`, `role_newbie`, `role_ninja`, `role_og`, `role_owner`, `role_partner`, `role_partner_manager`, `role_photographer`, `role_police`, `role_premium`, `role_queen`, `role_recruiter`, `role_scripter`, `role_security`, `role_sponsor`, `role_staff`, `role_streamer`, `role_support`, `role_tester`, `role_ticket_staff`, `role_translator`, `role_trial_mod`, `role_unverified`, `role_verified`, `role_veteran`, `role_vip`, `role_winner`, `role_wizard`, `role_writer`, `role_youtuber`
+
+## salute
+
+`bandage`, `first_aid`, `heartbeat`, `hospital`, `lungs`, `medicine`, `stethoscope_tool`, `syringe`, `tooth`, `vaccine`, `virus`, `yoga`
+
+## scienza
+
+`atom_model`, `beaker`, `geometry`, `magnet_science`, `math`, `prism`, `scale_weight`, `sigma`, `square_root`, `test_tube`, `virus_research`
+
+## server_discord
+
+`button`, `category`, `channel_forum`, `channel_locked`, `channel_stage`, `channel_text`, `channel_voice`, `deleted_message`, `edited_message`, `modal`, `new_message`, `reaction`, `select_menu`, `server_boost`, `server_invite`, `server_news`, `server_rules`, `slash_command`
+
+## sicurezza
+
+`alarm`, `anti_bot`, `anti_nuke`, `backup`, `captcha`, `fingerprint`, `incognito`, `password`, `permissions`, `restore`, `scan`, `secure`, `security`, `verification`, `webhook`
+
+## simboli
+
+`ampersand`, `at_symbol`, `copyright_sign`, `equal`, `exclamation`, `female`, `hashtag`, `infinity`, `male`, `peace_sign`, `percentage`, `plus_minus`, `question_mark`, `radioactive`, `recycle`, `trademark`, `wheelchair`, `yin_yang`
+
+## social
+
+`angry`, `birthday`, `emoji`, `follow`, `forward`, `friends`, `gif`, `laugh`, `live`, `marriage`, `mention`, `neutral`, `post`, `reply`, `sad`, `share`, `sticker`, `stream`, `thread`, `youtube_video`
+
+## spazio
+
+`alien`, `astronaut`, `black_hole`, `comet`, `galaxy`, `meteor`, `planet`, `satellite`, `saturn`, `shooting_star`, `space_rocket`, `ufo`
+
+## sport
+
+`american_football`, `baseball`, `basketball`, `bowling`, `boxing`, `cycling`, `golf`, `karate`, `ping_pong`, `racing`, `running`, `skiing`, `soccer`, `swimming`, `tennis`, `volleyball`
+
+## stati
+
+`status_dnd`, `status_idle`, `status_offline`, `status_online`, `status_streaming`
+
+## strumenti_musicali
+
+`drum_kit`, `electric_guitar`, `flute`, `harp`, `microphone`, `piano`, `saxophone`, `trumpet`, `vinyl`, `violin`
+
+## studio
+
+`atom`, `brain`, `dna`, `graduate`, `library`, `microscope`, `notebook`, `ruler`, `school`, `telescope`
+
+## tecnologia
+
+`antenna`, `api`, `barcode`, `binary`, `bluetooth`, `git_branch`, `git_commit`, `git_merge`, `power`, `qr_code`, `robot`, `router`, `sd_card`, `usb`, `wifi_off`
+
+## tickets
+
+`application`, `bug`, `partnership`, `priority`, `suggestion`, `support`, `ticket`, `ticket_add`, `ticket_category`, `ticket_claim`, `ticket_close`, `ticket_delete`, `ticket_feedback`, `ticket_lock`, `ticket_open`, `ticket_panel`, `ticket_queue`, `ticket_remove`, `ticket_rename`, `ticket_reopen`, `ticket_transcript`, `ticket_unclaim`
+
+## trasporti
+
+`air_balloon`, `ambulance`, `fire_truck`, `helicopter`, `kayak`, `metro`, `parachute`, `police_car`, `racing_car`, `road`, `scooter`, `skateboard`, `speedboat`, `submarine`, `traffic_light`
+
+## ufficio
+
+`archive`, `briefcase_open`, `checklist`, `clipboard`, `deadline`, `folder_open`, `id_card`, `inbox`, `meeting`, `presentation`, `signature`, `stamp`, `stapler`
+
+## utility
+
+`ai`, `book`, `bookmark`, `calculator`, `cloud`, `cpu`, `filter`, `grid`, `maintenance`, `menu`, `more`, `palette`, `paperclip`, `pie`, `rain`, `remind`, `snow`, `sort`, `stats`, `stopwatch`, `timer`, `tools`, `translate`, `update`, `uptime`, `weather`
+
+## viaggi
+
+`anchor`, `bike`, `bus`, `car`, `fuel`, `hotel`, `location`, `luggage`, `navigation`, `plane`, `ship`, `tent`, `train`, `truck`
+
+## zodiaco
+
+`aquarius`, `aries`, `cancer`, `capricorn`, `gemini`, `leo`, `libra`, `pisces`, `sagittarius`, `scorpio`, `taurus`, `virgo`
