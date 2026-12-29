@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 CATEGORIES = json.loads((ROOT / "categories.json").read_text(encoding="utf-8"))
-LICENSES = ["LICENSE-LUCIDE.md", "LICENSE-TABLER.md"]
+LICENSES = ["LICENSE-LUCIDE.md", "LICENSE-TABLER.md", "artwork/LICENSE-LUCIDE.txt"]
 EXTENSIONS = {".png", ".gif"}
 
 

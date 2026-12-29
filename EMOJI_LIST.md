@@ -1,18 +1,30 @@
 # Emoji Index
 
-Names are listed by folder, without file extensions. Files in `animated` are GIFs. Other categories contain PNGs.
+Names are listed by folder, without file extensions. GIFs are stored in `animations`. Other categories contain PNGs.
+
+## achievements
+
+`achievement_claimed`, `achievement_list`, `achievement_locked`, `achievement_points`, `achievement_progress`, `achievement_star`, `achievement_unlocked`, `collector`, `completionist`, `event_winner`, `fastest_time`, `first_join`, `first_message`, `first_win`, `legendary_badge`, `milestone`, `perfect_score`, `rare_badge`, `reward_claim`, `streak_7`, `team_player`
+
+## analytics
+
+`active_members`, `activity_chart`, `audience_split`, `channel_stats`, `comparison`, `conversion_rate`, `data_export`, `departed_members`, `engagement`, `growth_chart`, `growth_target`, `member_count`, `message_rate`, `messages_chart`, `monthly_report`, `new_members`, `peak_hours`, `report_summary`, `retention`, `retention_rate`, `trend_down`, `voice_activity`, `weekly_report`
 
 ## animals
 
 `ant`, `bear`, `beaver`, `bird`, `boar`, `bone`, `butterfly`, `camel`, `cat`, `chicken`, `cow`, `crab`, `deer`, `dinosaur`, `dog`, `dolphin`, `dove`, `dragon`, `duck`, `eagle`, `elephant`, `feather`, `flamingo`, `fox`, `frog`, `gecko`, `goat`, `gorilla`, `hedgehog`, `horse`, `jellyfish`, `kangaroo`, `koala`, `ladybug`, `lion`, `mammoth`, `monkey`, `octopus`, `owl`, `panda`, `parrot`, `paw`, `penguin`, `pig`, `rabbit`, `raccoon`, `rat`, `raven`, `rooster`, `scorpion`, `seahorse`, `shark`, `sheep`, `shell`, `shrimp`, `sloth`, `snail`, `snake`, `spider`, `squirrel`, `swan`, `tiger`, `toucan`, `turtle`, `unicorn`, `whale`, `wolf`, `worm`
 
-## animated
+## animations
 
-`arrows_anim`, `bell_anim`, `coins_anim`, `confetti_anim`, `crown_anim`, `dice_anim`, `error_anim`, `fire_anim`, `gift_anim`, `heart_anim`, `loading_anim`, `online_anim`, `slots_anim`, `star_anim`, `success_anim`
+`alarm_blink`, `alert_pulse`, `arrows_anim`, `ban_stamp`, `bell_anim`, `bell_ring`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `chest_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cpu_activity`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `gem_shine`, `gift_anim`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `member_join`, `member_leave`, `message_pop`, `money_rain`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pixel_gem`, `pixel_heart`, `poll_results`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `role_add`, `role_remove`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `trophy_shine`, `vote_no`, `vote_yes`, `warning_blink`, `webhook_retry`, `webhook_send`
 
 ## arrows
 
 `arrow_down`, `arrow_left`, `arrow_right`, `arrow_up`, `collapse`, `double_down`, `double_left`, `double_right`, `double_up`, `expand`, `merge`, `move`, `return`, `rotate`, `split`, `swap`
+
+## automod
+
+`allowlist`, `attachment_filter`, `caps_filter`, `duplicate_message`, `filter_review`, `flood_control`, `invite_filter`, `link_filter`, `mention_limit`, `message_quarantine`, `phishing_block`, `raid_protection`, `rule_disabled`, `rule_enabled`, `rule_exception`, `rule_priority`, `rule_test`, `scam_warning`, `scan_result`, `spam_filter`, `suspicious_link`, `timeout_trigger`, `word_filter`
 
 ## banner
 
@@ -21,6 +33,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 ## bars
 
 `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full`, `bar_blue_mid_half`, `bar_blue_start_full`, `bar_blue_start_half`, `bar_end_empty`, `bar_end_full`, `bar_end_half`, `bar_mid_empty`, `bar_mid_full`, `bar_mid_half`, `bar_purple_end_full`, `bar_purple_end_half`, `bar_purple_mid_full`, `bar_purple_mid_half`, `bar_purple_start_full`, `bar_purple_start_half`, `bar_red_end_full`, `bar_red_end_half`, `bar_red_mid_full`, `bar_red_mid_half`, `bar_red_start_full`, `bar_red_start_half`, `bar_start_empty`, `bar_start_full`, `bar_start_half`, `bar_yellow_end_full`, `bar_yellow_end_half`, `bar_yellow_mid_full`, `bar_yellow_mid_half`, `bar_yellow_start_full`, `bar_yellow_start_half`
+
+## bot_health
+
+`api_health`, `bot_offline`, `bot_online`, `connection_lost`, `connection_stable`, `cpu_usage`, `database_health`, `error_rate`, `health_check`, `health_report`, `heartbeat`, `incident`, `latency`, `maintenance`, `memory_usage`, `memory_warning`, `process_status`, `queue_health`, `recovery`, `request_rate`, `restart`, `shard_offline`, `shard_online`, `uptime`
 
 ## cards
 
@@ -74,6 +90,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `apple`, `banana`, `beer`, `candy`, `carrot`, `coffee`, `cookie`, `croissant`, `donut`, `drink`, `egg`, `icecream`, `meat`, `pizza`, `popcorn`, `sandwich`, `soup`, `wine`
 
+## forms
+
+`form_approved`, `form_attachment`, `form_checkbox`, `form_choice`, `form_create`, `form_date`, `form_delete`, `form_draft`, `form_dropdown`, `form_duplicate`, `form_edit`, `form_export`, `form_fields`, `form_number`, `form_open`, `form_rejected`, `form_required`, `form_results`, `form_review`, `form_signature`, `form_submit`, `form_text`
+
 ## games
 
 `battle`, `bomb`, `castle`, `chess`, `compass`, `dice`, `flag_goal`, `game`, `ghost`, `heart_broken`, `joystick`, `magic`, `map`, `potion`, `puzzle`, `skull`, `sword`
@@ -102,6 +122,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `bathtub`, `chair`, `clock_alarm`, `door`, `fridge`, `oven`, `plant_pot`, `stairs`, `table_desk`, `toilet`, `trash_bin`, `vacuum`, `washer`, `window`
 
+## integrations
+
+`api_connection`, `bot_connection`, `calendar_connection`, `cloud_connection`, `database_connection`, `github_connection`, `integration_add`, `integration_connected`, `integration_disconnected`, `integration_error`, `integration_events`, `integration_key`, `integration_list`, `integration_pending`, `integration_remove`, `integration_settings`, `integration_status`, `integration_sync`, `spotify_connection`, `stream_connection`, `twitch_connection`, `youtube_connection`
+
 ## inventory
 
 `arrows`, `backpack_item`, `coin_bag`, `crossbow`, `dagger`, `gauntlet`, `greaves`, `health_potion`, `magic_potion`, `old_key`, `quiver`, `scroll`, `spear`, `torch`, `treasure_map`, `war_axe`
@@ -121,6 +145,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 ## levels
 
 `achievement`, `badge`, `boost`, `level`, `level_up`, `premium`, `rank`, `streak`, `xp`
+
+## logs
+
+`audit_trail`, `ban_log`, `channel_create`, `channel_delete`, `log_archive`, `log_export`, `log_filter`, `member_join`, `member_leave`, `message_delete`, `message_edit`, `nickname_change`, `permission_change`, `role_create`, `role_delete`, `role_update`, `timeout_log`, `unban_log`, `voice_join`, `voice_leave`, `voice_move`
 
 ## magic
 
@@ -150,6 +178,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `drop_water`, `earth`, `flower`, `leaf`, `mountain`, `pine`, `rainbow`, `sunrise`, `thermometer`, `tornado`, `tree`, `umbrella`, `waves`, `wind`
 
+## notifications
+
+`alert_critical`, `mention_alert`, `notification_archive`, `notification_broadcast`, `notification_clear`, `notification_dot`, `notification_error`, `notification_group`, `notification_history`, `notification_missed`, `notification_off`, `notification_on`, `notification_priority`, `notification_read`, `notification_schedule`, `notification_settings`, `notification_silent`, `notification_snooze`, `notification_sound`, `notification_success`, `reminder`, `unread`
+
 ## numbers_letters
 
 `letter_a`, `letter_b`, `letter_c`, `letter_d`, `letter_e`, `letter_f`, `letter_g`, `letter_h`, `letter_i`, `letter_j`, `letter_k`, `letter_l`, `letter_m`, `letter_n`, `letter_o`, `letter_p`, `letter_q`, `letter_r`, `letter_s`, `letter_t`, `letter_u`, `letter_v`, `letter_w`, `letter_x`, `letter_y`, `letter_z`, `num_0`, `num_1`, `num_2`, `num_3`, `num_4`, `num_5`, `num_6`, `num_7`, `num_8`, `num_9`
@@ -162,6 +194,14 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `archive`, `briefcase_open`, `checklist`, `clipboard`, `deadline`, `folder_open`, `id_card`, `inbox`, `meeting`, `presentation`, `signature`, `stamp`, `stapler`
 
+## permissions
+
+`inherited`, `override`, `permission_admin`, `permission_attach`, `permission_audit`, `permission_channel`, `permission_check`, `permission_denied`, `permission_granted`, `permission_inherit`, `permission_lock`, `permission_manage`, `permission_manage_roles`, `permission_read`, `permission_reset`, `permission_role`, `permission_scope`, `permission_send`, `permission_unlock`, `permission_user`, `permission_voice`, `permission_write`
+
+## pixel_art
+
+`pixel_apple`, `pixel_axe`, `pixel_bow`, `pixel_chest`, `pixel_chest_locked`, `pixel_coin`, `pixel_crown`, `pixel_gem`, `pixel_heart`, `pixel_helmet`, `pixel_key`, `pixel_map`, `pixel_pickaxe`, `pixel_portal`, `pixel_potion`, `pixel_scroll`, `pixel_shield`, `pixel_skull`, `pixel_star`, `pixel_sword`, `pixel_torch`
+
 ## places
 
 `beach`, `bridge`, `camping`, `church_building`, `city`, `desert`, `forest`, `fountain`, `island`, `lighthouse`, `museum`, `pyramid`, `stadium`, `volcano`, `windmill`
@@ -170,9 +210,17 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `platform_cloud`, `platform_console`, `platform_crossplay`, `platform_laptop`, `platform_mobile`, `platform_pc`, `platform_tablet`, `platform_tv`, `platform_vr`, `platform_web`
 
+## polls
+
+`anonymous_vote`, `ballot`, `poll_create`, `poll_delete`, `poll_edit`, `poll_end`, `poll_history`, `poll_open`, `poll_options`, `poll_quorum`, `poll_ranked`, `poll_share`, `poll_winner`, `public_vote`, `results`, `vote_count`, `vote_lead`, `vote_no`, `vote_tie`, `vote_timer`, `vote_yes`, `voting_closed`
+
 ## professions
 
 `barber`, `blacksmith`, `cook`, `farmer`, `firefighter`, `fisher`, `lumberjack`, `miner`, `pilot`, `postman`, `programmer`, `scientist`, `taxi`, `teacher`
+
+## quests
+
+`daily_quest`, `quest_board`, `quest_book`, `quest_boss`, `quest_chain`, `quest_compass`, `quest_complete`, `quest_daily_reset`, `quest_failed`, `quest_items`, `quest_locked`, `quest_marker`, `quest_repeat`, `quest_reward`, `quest_route`, `quest_scroll`, `quest_start`, `quest_target`, `quest_timer`, `quest_unlock`, `weekly_quest`
 
 ## ranks
 
@@ -182,13 +230,25 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `common`, `epic`, `legendary`, `mythic`, `rare`, `uncommon`
 
+## reactions
+
+`reaction_add`, `reaction_check`, `reaction_clear`, `reaction_count`, `reaction_cross`, `reaction_custom`, `reaction_fire`, `reaction_group`, `reaction_heart`, `reaction_list`, `reaction_locked`, `reaction_picker`, `reaction_random`, `reaction_recent`, `reaction_remove`, `reaction_role`, `reaction_search`, `reaction_star`, `reaction_toggle`, `reaction_unlocked`, `reaction_vote`
+
 ## science
 
 `atom_model`, `beaker`, `geometry`, `magnet_science`, `math`, `prism`, `scale_weight`, `sigma`, `square_root`, `test_tube`, `virus_research`
 
+## seasonal_events
+
+`autumn_event`, `christmas_event`, `easter_event`, `event_badge`, `event_calendar`, `event_checkin`, `event_countdown`, `event_crown`, `event_fireworks`, `event_leaderboard`, `event_pass`, `event_quest`, `event_reward`, `event_shop`, `event_stage`, `halloween_event`, `new_year_event`, `spring_event`, `summer_event`, `valentines_event`, `winter_event`
+
 ## security
 
 `alarm`, `anti_bot`, `anti_nuke`, `backup`, `captcha`, `fingerprint`, `incognito`, `password`, `permissions`, `restore`, `scan`, `secure`, `security`, `verification`, `webhook`
+
+## server_setup
+
+`channel_layout`, `create_channel`, `create_role`, `import_config`, `language_setup`, `log_setup`, `music_setup`, `permission_setup`, `reset_config`, `role_layout`, `rules_setup`, `settings_backup`, `settings_restore`, `setup_done`, `setup_error`, `setup_preview`, `setup_progress`, `setup_template`, `setup_wizard`, `ticket_setup`, `timezone_setup`, `welcome_setup`
 
 ## social
 
@@ -213,6 +273,14 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 ## study
 
 `atom`, `brain`, `dna`, `graduate`, `library`, `microscope`, `notebook`, `ruler`, `school`, `telescope`
+
+## subscriptions
+
+`billing`, `cancel`, `expired`, `invoice_download`, `next_payment`, `payment_failed`, `payment_method`, `payment_success`, `plan_basic`, `plan_downgrade`, `plan_plus`, `plan_upgrade`, `premium`, `renew`, `renewal_reminder`, `subscribe`, `subscription_active`, `subscription_gift`, `subscription_paused`, `trial`, `trial_end`
+
+## support
+
+`agent_offline`, `agent_online`, `escalation`, `resolved`, `support_assign`, `support_attachment`, `support_call`, `support_chat`, `support_closed`, `support_email`, `support_feedback`, `support_note`, `support_priority`, `support_rating`, `support_reopen`, `support_search`, `support_sla`, `support_sla_warning`, `support_ticket`, `support_transfer`, `waiting_queue`
 
 ## sweets_drinks
 
@@ -254,6 +322,10 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `anchor`, `bike`, `bus`, `car`, `fuel`, `hotel`, `location`, `luggage`, `navigation`, `plane`, `ship`, `tent`, `train`, `truck`
 
+## ui_components
+
+`button_disabled`, `button_primary`, `checkbox`, `dropdown`, `input_number`, `input_search`, `input_text`, `menu_closed`, `menu_expand`, `menu_item`, `menu_open`, `modal`, `progress_bar`, `progress_complete`, `radio_empty`, `radio_selected`, `slider`, `tab_active`, `tab_inactive`, `toggle_off`, `toggle_on`, `tooltip`
+
 ## utility
 
 `ai`, `book`, `bookmark`, `calculator`, `cloud`, `cpu`, `filter`, `grid`, `maintenance`, `menu`, `more`, `palette`, `paperclip`, `pie`, `rain`, `remind`, `snow`, `sort`, `stats`, `stopwatch`, `timer`, `tools`, `translate`, `update`, `uptime`, `weather`
@@ -262,10 +334,19 @@ Names are listed by folder, without file extensions. Files in `animated` are GIF
 
 `avocado`, `broccoli`, `coconut`, `corn`, `eggplant`, `garlic`, `olive`, `peach`, `peanut`, `pear`, `pineapple`, `potato`, `pumpkin`, `tomato`, `wheat_bundle`
 
+## verification
+
+`captcha_fail`, `captcha_pass`, `code_expired`, `email_verify`, `identity_check`, `pending_review`, `phone_verify`, `trusted_member`, `unverified_user`, `verification_auto`, `verification_complete`, `verification_expired`, `verification_gate`, `verification_locked`, `verification_manual`, `verification_notice`, `verification_open`, `verification_queue`, `verification_retry`, `verified_user`, `verify_code`
+
 ## weather
 
 `cloudy`, `cold`, `dawn`, `dusk`, `foggy`, `hot`, `night`, `partly_cloudy`, `rainy`, `snowy`, `storm`, `sunny`, `windy`
 
+## webhooks
+
+`webhook_active`, `webhook_create`, `webhook_delete`, `webhook_disabled`, `webhook_edit`, `webhook_endpoint`, `webhook_error`, `webhook_events`, `webhook_filter`, `webhook_headers`, `webhook_history`, `webhook_payload`, `webhook_queue`, `webhook_receive`, `webhook_response`, `webhook_retry`, `webhook_secret`, `webhook_secure`, `webhook_send`, `webhook_test`, `webhook_timeout`
+
 ## zodiac
 
 `aquarius`, `aries`, `cancer`, `capricorn`, `gemini`, `leo`, `libra`, `pisces`, `sagittarius`, `scorpio`, `taurus`, `virgo`
+

@@ -29,7 +29,7 @@ Share in a relevant Discord developer community where project posts are welcome.
 
 ## Short social post
 
-> Building a Discord bot? I put together a searchable icon pack with 1,500+ PNG and animated GIF assets, organized by use case. Browse and download the icons here: https://github.com/329-dev/Discord-emoji-bot-pack
+> Building a Discord bot? I put together a searchable icon pack with 2,000+ PNG and animated GIF assets, organized by use case. Browse and download the icons here: https://github.com/329-dev/Discord-emoji-bot-pack
 
 Once Pages is live, add the catalog URL to the posts. Share a short screen recording of a search and a category download to show the experience.
 
