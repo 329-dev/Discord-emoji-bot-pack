@@ -6,6 +6,10 @@ A collection of **1,508 icons** for Discord bots and servers, organized into **6
 
 ![Discord Bot Emoji Pack banner](docs/catalog-banner.png)
 
+### Category preview
+
+![Animated preview of five icon categories](docs/pack-preview.gif)
+
 <details>
 <summary>View the full pack preview</summary>
 
