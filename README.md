@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-754 emoji (748 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 26 categorie.
+881 emoji (870 PNG e 6 GIF animate) (128×128) per bot e server Discord: icone bianche su sfondi colorati, divise in 31 categorie.
 
 ![Anteprima di tutte le emoji](anteprima.png)
 
@@ -28,12 +28,17 @@
 | `studio` | 10 | `school`, `atom`, `brain` |
 | `oggetti` | 20 | `laptop`, `guitar`, `headphones` |
 | `numeri_lettere` | 36 | `num_1`, `letter_a` |
-| `barre` | 6 | `bar_start_full`, `bar_mid_empty` |
+| `barre` | 33 | `bar_start_full`, `bar_mid_empty` |
 | `stati` | 5 | `status_online`, `status_dnd` |
-| `animate` | 6 | `loading_anim`, `success_anim` |
+| `animate` | 11 | `loading_anim`, `success_anim` |
 | `rarita` | 6 | `rare`, `legendary` |
 | `classifica` | 3 | `top_1`, `top_2` |
 | `ruoli_staff` | 68 | `role_owner`, `role_admin` |
+| `carte` | 53 | `card_a_spades`, `card_back` |
+| `dadi` | 6 | `dice_1`, `dice_6` |
+| `piattaforme` | 10 | `platform_pc`, `platform_console` |
+| `zodiaco` | 12 | `aries`, `leo` |
+| `colori` | 14 | `color_red`, `color_blue` |
 
 ![Anteprima delle emoji extra](anteprima_extra.png)
 
