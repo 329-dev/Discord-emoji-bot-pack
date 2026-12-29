@@ -63,7 +63,7 @@ async function init() {
     for (const value of [icons.length + " icons", catalog.length + " categories", animated + " animated"]) {
       $("stats").append(element("span", "", value));
     }
-    const picks = [["moderation","ban"],["economy","balance"],["tickets","ticket"],["music","play"],["animated","loading_anim"],["general","success"]];
+    const picks = [["moderation","ban"],["economy","balance"],["tickets","ticket"],["music","play"],["animations","loading_anim"],["general","success"]];
     for (const [category, name] of picks) {
       const icon = icons.find(i => i.category === category && i.name === name);
       if (icon) {

@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **1,508 icons** for Discord bots and servers, organized into **67 categories**. The pack includes 1,493 PNGs and 15 animated GIFs.
+A collection of **2,002 icons** for Discord bots and servers, organized into **87 categories**. The pack includes 1,927 PNGs and 75 animated GIFs.
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
@@ -8,7 +8,7 @@ A collection of **1,508 icons** for Discord bots and servers, organized into **6
 
 ### Category preview
 
-![Animated preview of five icon categories](docs/pack-preview.gif)
+![Preview of five icon categories](docs/pack-preview.png)
 
 <details>
 <summary>View the full pack preview</summary>
@@ -27,11 +27,15 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 
 | Folder | Files | Examples |
 |---|---:|---|
+| [achievements](achievements/) | 21 | `achievement_claimed`, `achievement_list`, `achievement_locked` |
+| [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animated](animated/) | 15 | `arrows_anim`, `bell_anim`, `coins_anim` |
+| [animations](animations/) | 75 | `alarm_blink`, `alert_pulse`, `arrows_anim` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
+| [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
 | [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
 | [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
+| [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
 | [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
@@ -45,6 +49,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
+| [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
 | [games](games/) | 17 | `battle`, `bomb`, `castle` |
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
@@ -52,11 +57,13 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [health](health/) | 12 | `bandage`, `first_aid`, `heartbeat` |
 | [holidays](holidays/) | 12 | `carnival`, `champagne`, `christmas` |
 | [home](home/) | 14 | `bathtub`, `chair`, `clock_alarm` |
+| [integrations](integrations/) | 22 | `api_connection`, `bot_connection`, `calendar_connection` |
 | [inventory](inventory/) | 16 | `arrows`, `backpack_item`, `coin_bag` |
 | [invites](invites/) | 17 | `invite`, `invite_bonus`, `invite_code` |
 | [leaderboard](leaderboard/) | 3 | `top_1`, `top_2`, `top_3` |
 | [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
+| [logs](logs/) | 21 | `audit_trail`, `ban_log`, `channel_create` |
 | [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
@@ -64,22 +71,32 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [music](music/) | 12 | `music`, `pause`, `play` |
 | [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
 | [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
+| [notifications](notifications/) | 22 | `alert_critical`, `mention_alert`, `notification_archive` |
 | [numbers_letters](numbers_letters/) | 36 | `letter_a`, `letter_b`, `letter_c` |
 | [objects](objects/) | 20 | `battery`, `bed`, `drum` |
 | [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
+| [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
+| [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
 | [places](places/) | 15 | `beach`, `bridge`, `camping` |
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
+| [polls](polls/) | 22 | `anonymous_vote`, `ballot`, `poll_create` |
 | [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
+| [quests](quests/) | 21 | `daily_quest`, `quest_board`, `quest_book` |
 | [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
+| [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
 | [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
+| [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
 | [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
+| [server_setup](server_setup/) | 22 | `channel_layout`, `create_channel`, `create_role` |
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
 | [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
 | [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
 | [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
 | [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
 | [study](study/) | 10 | `atom`, `brain`, `dna` |
+| [subscriptions](subscriptions/) | 21 | `billing`, `cancel`, `expired` |
+| [support](support/) | 21 | `agent_offline`, `agent_online`, `escalation` |
 | [sweets_drinks](sweets_drinks/) | 17 | `cherry`, `chocolate`, `cocktail` |
 | [symbols](symbols/) | 18 | `ampersand`, `at_symbol`, `copyright_sign` |
 | [tabletop](tabletop/) | 11 | `billiard`, `chess_bishop`, `chess_king` |
@@ -90,12 +107,25 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [tools](tools/) | 20 | `axe_diamond`, `axe_gold`, `axe_iron` |
 | [transport](transport/) | 15 | `air_balloon`, `ambulance`, `fire_truck` |
 | [travel](travel/) | 14 | `anchor`, `bike`, `bus` |
+| [ui_components](ui_components/) | 22 | `button_disabled`, `button_primary`, `checkbox` |
 | [utility](utility/) | 26 | `ai`, `book`, `bookmark` |
 | [vegetables](vegetables/) | 15 | `avocado`, `broccoli`, `coconut` |
+| [verification](verification/) | 21 | `captcha_fail`, `captcha_pass`, `code_expired` |
 | [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
+| [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
 | [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
 
 See the complete [emoji index](EMOJI_LIST.md) for all filenames.
+
+## Animated highlights
+
+All animated emoji are in [animations](animations/).
+
+| Opening treasure chest | Spinning gold coin |
+|---|---|
+| ![Opening treasure chest](animations/chest_open.gif) | ![Spinning gold coin](animations/coin_spin.gif) |
+
+The chest and coin are original illustrated animations. The other new animations include spins, pulses, loading indicators and sparkling icons.
 
 ## Use in Discord
 
@@ -135,6 +165,8 @@ Share the [emoji index](EMOJI_LIST.md) and a version of your bot code with secre
 Upload the selected files and supply their Discord IDs when integrating them. Remove bot tokens, passwords, API keys and `.env` files before sharing code.
 
 ## Credits and licenses
+
+The new icon groups use [Lucide](https://lucide.dev) SVGs, with original backgrounds and animation. The source and regeneration instructions are in [artwork](artwork/README.md). See [the Lucide license](artwork/LICENSE-LUCIDE.txt). The chest and coin illustrations are generated directly by the project.
 
 Icons come from [Lucide](https://lucide.dev) under ISC, with some Feather-derived icons under MIT. See [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
 
