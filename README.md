@@ -4,7 +4,14 @@ A collection of **1,508 icons** for Discord bots and servers, organized into **6
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
-![Emoji pack preview](anteprima.png)
+![Discord Bot Emoji Pack banner](docs/catalog-banner.png)
+
+<details>
+<summary>View the full pack preview</summary>
+
+![Full emoji pack preview](anteprima.png)
+
+</details>
 
 ## Browse and download
 
@@ -98,6 +105,22 @@ For a bot, open the [Discord Developer Portal](https://discord.com/developers/ap
 ```
 
 Replace `EMOJI_ID` with the actual ID. The second format is for animated emoji.
+
+### Code examples
+
+Replace `EMOJI_ID` with the ID of an emoji uploaded to your application.
+
+**discord.js**
+
+```js
+await interaction.reply("<:ban:EMOJI_ID> Member banned.");
+```
+
+**discord.py**
+
+```python
+await interaction.response.send_message("<:ban:EMOJI_ID> Member banned.")
+```
 
 ## Choose icons with AI
 
