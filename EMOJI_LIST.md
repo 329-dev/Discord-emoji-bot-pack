@@ -20,7 +20,11 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## animations
 
-`alarm_blink`, `alchemy_cauldron`, `alchemy_fire`, `alert_pulse`, `arrows_anim`, `art_studio_color_wheel`, `art_studio_paint_splash`, `ban_stamp`, `bell_anim`, `bell_ring`, `biomes_magic_forest`, `biomes_volcano`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `casino_roulette`, `casino_slot_machine`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cooking_fried_egg`, `cooking_soup`, `cpu_activity`, `crafting_craft_complete`, `crafting_furnace`, `crop_growth`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `dungeons_stone_door`, `dungeons_torch`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `fishing_adventure_bobber`, `fishing_adventure_rare_fish`, `gem_shine`, `gift_anim`, `guilds_alliance`, `guilds_banner`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `loot_drops_drop`, `loot_drops_orb`, `member_join`, `member_leave`, `message_pop`, `mining_cart`, `mining_crystal`, `money_rain`, `monster_collection_evolution`, `monster_collection_flame`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `poll_results`, `puzzle_games_sliding_tile`, `puzzle_games_switch_on`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `rhythm_games_combo`, `rhythm_games_rhythm_bar`, `role_add`, `role_remove`, `rpg_combat_critical`, `rpg_combat_spell`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `space_adventure_portal`, `space_adventure_rocket`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `tournaments_champion`, `tournaments_gold_cup`, `trading_exchange`, `trading_trade_complete`, `trophy_shine`, `voice_channels_connection`, `voice_channels_voice_active`, `vote_no`, `vote_yes`, `warning_blink`, `weather_effects_rain`, `weather_effects_storm`, `webhook_retry`, `webhook_send`
+`alarm_blink`, `alchemy_cauldron`, `alchemy_fire`, `alert_pulse`, `arrows_anim`, `art_studio_color_wheel`, `art_studio_paint_splash`, `ban_stamp`, `bell_anim`, `bell_ring`, `biomes_magic_forest`, `biomes_volcano`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `casino_roulette`, `casino_slot_machine`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `compass_spin`, `confetti_anim`, `construction_progress`, `cooking_fried_egg`, `cooking_soup`, `cpu_activity`, `crafting_craft_complete`, `crafting_furnace`, `crop_growth`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `dungeons_stone_door`, `dungeons_torch`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `fishing_adventure_bobber`, `fishing_adventure_rare_fish`, `gem_shine`, `gift_anim`, `guilds_alliance`, `guilds_banner`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `loot_drops_drop`, `loot_drops_orb`, `magic_portal_open`, `member_join`, `member_leave`, `message_pop`, `mining_cart`, `mining_crystal`, `money_rain`, `monster_collection_evolution`, `monster_collection_flame`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `parcel_open`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `poll_results`, `puzzle_games_sliding_tile`, `puzzle_games_switch_on`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `rhythm_games_combo`, `rhythm_games_rhythm_bar`, `robot_boot`, `role_add`, `role_remove`, `rpg_combat_critical`, `rpg_combat_spell`, `server_activity`, `shield_charge`, `shield_pulse`, `slots_anim`, `slots_spin`, `space_adventure_portal`, `space_adventure_rocket`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `tournaments_champion`, `tournaments_gold_cup`, `trading_exchange`, `trading_trade_complete`, `trophy_glint`, `trophy_shine`, `voice_channels_connection`, `voice_channels_voice_active`, `vote_no`, `vote_yes`, `warning_blink`, `weather_effects_rain`, `weather_effects_storm`, `webhook_retry`, `webhook_send`
+
+## armor
+
+`boots`, `chestplate`, `gloves`, `helmet`, `shield`
 
 ## arrows
 
@@ -82,6 +86,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `color_black`, `color_blue`, `color_brown`, `color_cyan`, `color_gray`, `color_green`, `color_indigo`, `color_lime`, `color_orange`, `color_pink`, `color_purple`, `color_red`, `color_white`, `color_yellow`
 
+## construction
+
+`brick`, `building`, `crane`, `demolition`, `steel_beam`
+
 ## cooking
 
 `burger`, `burnt`, `cake`, `chef_hat`, `egg`, `fried_egg`, `pan`, `pizza`, `soup`, `sushi`
@@ -110,9 +118,17 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `mood_angry`, `mood_confused`, `mood_crying`, `mood_happy`, `mood_in_love`, `mood_nervous`, `mood_sad`, `mood_sick`, `mood_silent`, `mood_sleepy`, `mood_surprised`, `mood_tongue`, `mood_unamused`, `mood_very_happy`, `mood_wink`
 
+## exploration
+
+`compass`, `map`, `telescope`, `trail`, `waypoint`
+
 ## fantasy
 
 `archer`, `assassin`, `barbarian`, `fairy`, `goblin`, `healer`, `knight`, `mage`, `mermaid`, `mimic`, `orc`, `phoenix`, `spellbook`, `troll`, `vampire`, `zombie`
+
+## fantasy_weapons
+
+`axe`, `bow`, `hammer`, `staff`, `sword`
 
 ## farming
 
@@ -145,6 +161,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## general
 
 `announcement`, `back`, `bot`, `cake`, `calendar`, `camera`, `channel`, `clock`, `code`, `copy`, `database`, `delete`, `dislike`, `down`, `download`, `edit`, `error`, `eye`, `eye_off`, `file`, `fire`, `folder`, `globe`, `heart`, `help`, `home`, `image`, `info`, `key`, `leave`, `lightning`, `like`, `link`, `loading`, `mail`, `members`, `message`, `minus`, `moon`, `next`, `notification`, `online`, `phone`, `ping`, `plus`, `refresh`, `rules`, `save`, `search`, `send`, `server`, `settings`, `star`, `success`, `sun`, `terminal`, `up`, `upload`, `user`, `verify`, `video`, `voice`, `welcome`
+
+## genetics
+
+`cell`, `chromosome`, `dna`, `microscope`, `mutation`
 
 ## gestures
 
@@ -214,6 +234,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `curse`, `earth_power`, `fireball`, `healing`, `holy`, `ice_bolt`, `lightning_strike`, `poison`, `portal`, `water_power`, `wind_power`
 
+## magic_runes
+
+`fire`, `ice`, `lightning`, `poison`, `shadow`
+
 ## media
 
 `brightness`, `crop`, `eject`, `fast_forward`, `movie`, `mute_mic`, `photo_album`, `record`, `rewind`, `screen_share`, `screenshot`, `subtitles`
@@ -242,6 +266,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `drum_kit`, `electric_guitar`, `flute`, `harp`, `microphone`, `piano`, `saxophone`, `trumpet`, `vinyl`, `violin`
 
+## natural_disasters
+
+`avalanche`, `earthquake`, `flood`, `tornado`, `volcano`
+
 ## nature
 
 `drop_water`, `earth`, `flower`, `leaf`, `mountain`, `pine`, `rainbow`, `sunrise`, `thermometer`, `tornado`, `tree`, `umbrella`, `waves`, `wind`
@@ -253,6 +281,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## numbers_letters
 
 `letter_a`, `letter_b`, `letter_c`, `letter_d`, `letter_e`, `letter_f`, `letter_g`, `letter_h`, `letter_i`, `letter_j`, `letter_k`, `letter_l`, `letter_m`, `letter_n`, `letter_o`, `letter_p`, `letter_q`, `letter_r`, `letter_s`, `letter_t`, `letter_u`, `letter_v`, `letter_w`, `letter_x`, `letter_y`, `letter_z`, `num_0`, `num_1`, `num_2`, `num_3`, `num_4`, `num_5`, `num_6`, `num_7`, `num_8`, `num_9`
+
+## objectives
+
+`completed`, `locked`, `secret`, `streak`, `unlocked`
 
 ## objects
 
@@ -286,13 +318,25 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `anonymous_vote`, `ballot`, `poll_create`, `poll_delete`, `poll_edit`, `poll_end`, `poll_history`, `poll_open`, `poll_options`, `poll_quorum`, `poll_ranked`, `poll_share`, `poll_winner`, `public_vote`, `results`, `vote_count`, `vote_lead`, `vote_no`, `vote_tie`, `vote_timer`, `vote_yes`, `voting_closed`
 
+## power_ups
+
+`curse`, `damage`, `heal`, `shield`, `speed`
+
 ## professions
 
 `barber`, `blacksmith`, `cook`, `farmer`, `firefighter`, `fisher`, `lumberjack`, `miner`, `pilot`, `postman`, `programmer`, `scientist`, `taxi`, `teacher`
 
+## programming
+
+`bug`, `build`, `code`, `database`, `terminal`
+
 ## puzzle_games
 
 `maze`, `puzzle_key`, `sliding_tile`, `switch_off`, `switch_on`, `tile_blue`, `tile_green`, `tile_red`
+
+## puzzle_mechanics
+
+`lock`, `maze`, `piece`, `sequence`, `sliding_tile`
 
 ## quests
 
@@ -314,6 +358,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `beat`, `combo`, `double_note`, `great`, `miss`, `note`, `perfect`, `rhythm_bar`
 
+## robots
+
+`charging`, `damaged`, `happy`, `standby`, `updating`
+
 ## rpg_combat
 
 `barrier`, `boss`, `bow`, `critical`, `flame_blade`, `heal`, `ice_blade`, `shield`, `spell`, `sword`
@@ -333,6 +381,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## server_setup
 
 `channel_layout`, `create_channel`, `create_role`, `import_config`, `language_setup`, `log_setup`, `music_setup`, `permission_setup`, `reset_config`, `role_layout`, `rules_setup`, `settings_backup`, `settings_restore`, `setup_done`, `setup_error`, `setup_preview`, `setup_progress`, `setup_template`, `setup_wizard`, `ticket_setup`, `timezone_setup`, `welcome_setup`
+
+## shipping
+
+`courier`, `delivered`, `in_transit`, `parcel`, `returned`
 
 ## slots
 
@@ -390,6 +442,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `antenna`, `api`, `barcode`, `binary`, `bluetooth`, `git_branch`, `git_commit`, `git_merge`, `power`, `qr_code`, `robot`, `router`, `sd_card`, `usb`, `wifi_off`
 
+## theater
+
+`applause`, `comedy`, `curtain`, `stage`, `tragedy`
+
 ## ticket_categories
 
 `account_issue`, `admin_application`, `affiliate`, `alliance`, `appointment`, `artist_application`, `billing`, `bot_order`, `bug_report`, `builder_application`, `business`, `buying`, `cheater_report`, `claim_prize`, `clan`, `collab`, `commission`, `complaint`, `contact_owner`, `copyright`, `custom_order`, `data_request`, `delivery_issue`, `designer_application`, `dev_application`, `domain`, `donation`, `editor_application`, `event_staff`, `feedback`, `fivem`, `gaming`, `general_support`, `graphic_order`, `helper_application`, `hosting`, `idea`, `install_help`, `job_offer`, `legal`, `license_key`, `lost_item`, `media`, `middleman`, `minecraft`, `mod_application`, `mute_appeal`, `nitro`, `order`, `other`, `password_reset`, `payment`, `premium_support`, `press`, `privacy`, `purchase`, `question`, `quote`, `refund`, `roblox`, `role_request`, `rp_character`, `rp_faction`, `rp_job`, `rp_medic`, `rp_police`, `rp_property`, `rp_vehicle`, `scam_report`, `school_help`, `security_issue`, `selling`, `server_setup`, `sponsor`, `staff_application`, `staff_report`, `streamer_application`, `team_join`, `tech_support`, `tester`, `tournament`, `trade_request`, `transfer_request`, `translator_application`, `unban_request`, `update_request`, `urgent`, `user_report`, `verify_help`, `vip`, `voice_support`, `warn_appeal`, `website_order`, `youtuber_application`
@@ -413,6 +469,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## trading
 
 `auction`, `exchange`, `market`, `offer`, `price_down`, `price_up`, `sale`, `trade_complete`
+
+## traffic
+
+`green_light`, `parking`, `red_light`, `stop`, `yellow_light`
 
 ## transport
 
@@ -465,4 +525,3 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## zodiac
 
 `aquarius`, `aries`, `cancer`, `capricorn`, `gemini`, `leo`, `libra`, `pisces`, `sagittarius`, `scorpio`, `taurus`, `virgo`
-

@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,321 icons** for Discord bots and servers, organized into **116 categories**. The pack includes 2,198 PNGs and 123 animated GIFs.
+A collection of **2,403 icons** for Discord bots and servers, organized into **131 categories**. The pack includes 2,273 PNGs and 130 animated GIFs.
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
@@ -31,7 +31,8 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 123 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [animations](animations/) | 130 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [armor](armor/) | 5 | `boots`, `chestplate`, `gloves` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
 | [art_studio](art_studio/) | 8 | `brush`, `canvas`, `color_wheel` |
 | [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
@@ -47,6 +48,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
+| [construction](construction/) | 5 | `brick`, `building`, `crane` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
 | [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
@@ -54,7 +56,9 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [dungeons](dungeons/) | 8 | `boss_gate`, `key`, `open_door` |
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
 | [emotions](emotions/) | 15 | `mood_angry`, `mood_confused`, `mood_crying` |
+| [exploration](exploration/) | 5 | `compass`, `map`, `telescope` |
 | [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
+| [fantasy_weapons](fantasy_weapons/) | 5 | `axe`, `bow`, `hammer` |
 | [farming](farming/) | 5 | `dry`, `mature`, `seed` |
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [fishing_adventure](fishing_adventure/) | 10 | `bobber`, `carp`, `hook` |
@@ -63,6 +67,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
 | [games](games/) | 17 | `battle`, `bomb`, `castle` |
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
+| [genetics](genetics/) | 5 | `cell`, `chromosome`, `dna` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
 | [giveaway](giveaway/) | 17 | `countdown`, `drop`, `entries` |
 | [guilds](guilds/) | 8 | `alliance`, `banner`, `crest` |
@@ -80,6 +85,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [logs](logs/) | 21 | `audit_trail`, `ban_log`, `channel_create` |
 | [loot_drops](loot_drops/) | 9 | `bag_epic`, `bag_rare`, `bag_wood` |
 | [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
+| [magic_runes](magic_runes/) | 5 | `fire`, `ice`, `lightning` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
 | [mining](mining/) | 12 | `amethyst`, `cart`, `coal` |
@@ -87,9 +93,11 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [monster_collection](monster_collection/) | 10 | `baby`, `dragon`, `egg` |
 | [music](music/) | 12 | `music`, `pause`, `play` |
 | [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
+| [natural_disasters](natural_disasters/) | 5 | `avalanche`, `earthquake`, `flood` |
 | [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
 | [notifications](notifications/) | 22 | `alert_critical`, `mention_alert`, `notification_archive` |
 | [numbers_letters](numbers_letters/) | 36 | `letter_a`, `letter_b`, `letter_c` |
+| [objectives](objectives/) | 5 | `completed`, `locked`, `secret` |
 | [objects](objects/) | 20 | `battery`, `bed`, `drum` |
 | [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
@@ -98,18 +106,23 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [platform_logos](platform_logos/) | 26 | `android`, `android_white`, `apple` |
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
 | [polls](polls/) | 22 | `anonymous_vote`, `ballot`, `poll_create` |
+| [power_ups](power_ups/) | 5 | `curse`, `damage`, `heal` |
 | [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
+| [programming](programming/) | 5 | `bug`, `build`, `code` |
 | [puzzle_games](puzzle_games/) | 8 | `maze`, `puzzle_key`, `sliding_tile` |
+| [puzzle_mechanics](puzzle_mechanics/) | 5 | `lock`, `maze`, `piece` |
 | [quests](quests/) | 21 | `daily_quest`, `quest_board`, `quest_book` |
 | [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
 | [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
 | [rhythm_games](rhythm_games/) | 8 | `beat`, `combo`, `double_note` |
+| [robots](robots/) | 5 | `charging`, `damaged`, `happy` |
 | [rpg_combat](rpg_combat/) | 10 | `barrier`, `boss`, `bow` |
 | [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
 | [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
 | [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
 | [server_setup](server_setup/) | 22 | `channel_layout`, `create_channel`, `create_role` |
+| [shipping](shipping/) | 5 | `courier`, `delivered`, `in_transit` |
 | [slots](slots/) | 6 | `bar`, `bell`, `cherry` |
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
 | [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
@@ -124,12 +137,14 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [symbols](symbols/) | 18 | `ampersand`, `at_symbol`, `copyright_sign` |
 | [tabletop](tabletop/) | 11 | `billiard`, `chess_bishop`, `chess_king` |
 | [technology](technology/) | 15 | `antenna`, `api`, `barcode` |
+| [theater](theater/) | 5 | `applause`, `comedy`, `curtain` |
 | [ticket_categories](ticket_categories/) | 94 | `account_issue`, `admin_application`, `affiliate` |
 | [ticket_statuses](ticket_statuses/) | 12 | `state_accepted`, `state_archived`, `state_duplicate` |
 | [tickets](tickets/) | 22 | `application`, `bug`, `partnership` |
 | [tools](tools/) | 20 | `axe_diamond`, `axe_gold`, `axe_iron` |
 | [tournaments](tournaments/) | 8 | `bracket`, `bronze_cup`, `champion` |
 | [trading](trading/) | 8 | `auction`, `exchange`, `market` |
+| [traffic](traffic/) | 5 | `green_light`, `parking`, `red_light` |
 | [transport](transport/) | 15 | `air_balloon`, `ambulance`, `fire_truck` |
 | [travel](travel/) | 14 | `anchor`, `bike`, `bus` |
 | [ui_components](ui_components/) | 22 | `button_disabled`, `button_primary`, `checkbox` |

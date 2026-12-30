@@ -44,3 +44,11 @@ The script uses Pillow and the drawing helpers in `game_assets.py`.
 Run `python3 artwork/community_assets.py` to regenerate the ten community collections, their animations and platform logo PNGs. This uses the drawing helpers in `game_assets.py` and `adventure_assets.py`. On macOS it uses Swift with AppKit for SVG rendering. Elsewhere install CairoSVG.
 
 The source SVGs and attribution details are in [brands/SOURCES.md](brands/SOURCES.md). Platform marks remain the property of their respective owners.
+
+## Additional bot collections
+
+`new_collections.py` draws power-ups, runes, fantasy equipment, puzzles, programming, robots, traffic, construction, exploration, genetics, theater, objectives, shipping and natural disasters. It also creates seven looping animations in `animations/`.
+
+```sh
+python3 artwork/new_collections.py
+```
