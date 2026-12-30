@@ -1,6 +1,14 @@
 "use strict";
 (() => {
   const paths = {
+    camera: '<rect x="3" y="7" width="18" height="14" rx="3"/><path d="m8 7 2-4h4l2 4"/><circle cx="12" cy="14" r="4"/>',
+    castle: '<path d="M3 21V8h3V4h3v4h6V4h3v4h3v13H3Zm6 0v-5a3 3 0 0 1 6 0v5"/>',
+    car: '<path d="m3 13 3-6h12l3 6v5H3v-5Zm0 0h18M6 18v3m12-3v3"/><path d="M6 15h2m8 0h2"/>',
+    flask: '<path d="M9 3h6m-5 0v7L4 20h16l-6-10V3M7 16h10"/>',
+    chip: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/>',
+    building: '<path d="M4 21V8l8-5 8 5v13H4Zm5 0v-5h6v5M8 10h2m4 0h2"/>',
+    utensils: '<path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18m13 0V3c-4 3-5 7-5 11h5"/>',
+    card: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m12 7 4 5-4 5-4-5 4-5Z"/>',
     search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
     layers: '<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
     external: '<path d="M13 5h6v6m0-6-9 9"/><path d="M19 14v5H5V5h5"/>',
@@ -31,6 +39,11 @@
     globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/>'
   };
   const groups = [
+    ["grid", /^pixel_ui$/], ["paw", /^bestiary$/], ["castle", /^medieval_kingdoms$/],
+    ["spark", /^relics$/], ["car", /^racing$/], ["camera", /^photography$/],
+    ["coin", /^banking$/], ["flask", /^laboratory$/], ["chip", /^future_tech$/],
+    ["film", /^cinema$/], ["building", /^architecture$/], ["utensils", /^asian_cuisine$/],
+    ["card", /^collectibles$/], ["book", /^quizzes$/],
     ["paw", /animal|pet|monster/], ["game", /game|casino|slot|dice|card|puzzle|rhythm|rpg|board|hangman|tabletop/],
     ["shield", /moderat|automod|security|permission|verification|staff|armor|power_up|vitals/],
     ["coin", /econom|trading|rarity|achievement|objective|rank|leaderboard|reward/],

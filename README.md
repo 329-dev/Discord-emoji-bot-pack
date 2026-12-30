@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,403 icons** for Discord bots and servers, organized into **131 categories**. The pack includes 2,273 PNGs and 130 animated GIFs.
+A collection of **2,485 icons** for Discord bots and servers, organized into **146 categories**. The pack includes 2,348 PNGs and 137 animated GIFs.
 
 ## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
 
@@ -34,22 +34,29 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [achievements](achievements/) | 21 | `achievement_claimed`, `achievement_list`, `achievement_locked` |
 | [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
+| [animal_husbandry](animal_husbandry/) | 5 | `barn`, `eggs`, `feed` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 130 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [animations](animations/) | 137 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [architecture](architecture/) | 5 | `arch`, `bridge`, `monument` |
 | [armor](armor/) | 5 | `boots`, `chestplate`, `gloves` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
 | [art_studio](art_studio/) | 8 | `brush`, `canvas`, `color_wheel` |
+| [asian_cuisine](asian_cuisine/) | 5 | `dumplings`, `mochi`, `onigiri` |
 | [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
+| [banking](banking/) | 5 | `card`, `deposit`, `loan` |
 | [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
 | [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
+| [bestiary](bestiary/) | 5 | `dragon`, `golem`, `griffin` |
 | [biomes](biomes/) | 8 | `canyon`, `desert`, `magic_forest` |
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
 | [casino](casino/) | 10 | `ace_heart`, `ace_spade`, `chip_blue` |
 | [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
+| [cinema](cinema/) | 5 | `clapper`, `film_reel`, `popcorn` |
 | [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
+| [collectibles](collectibles/) | 5 | `common_card`, `epic_card`, `legendary_card` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
 | [construction](construction/) | 5 | `brick`, `building`, `crane` |
@@ -69,6 +76,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
 | [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
+| [future_tech](future_tech/) | 5 | `chip`, `drone`, `energy_core` |
 | [games](games/) | 17 | `battle`, `bomb`, `castle` |
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [genetics](genetics/) | 5 | `cell`, `chromosome`, `dna` |
@@ -83,6 +91,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [integrations](integrations/) | 22 | `api_connection`, `bot_connection`, `calendar_connection` |
 | [inventory](inventory/) | 16 | `arrows`, `backpack_item`, `coin_bag` |
 | [invites](invites/) | 17 | `invite`, `invite_bonus`, `invite_code` |
+| [laboratory](laboratory/) | 5 | `analysis`, `flask`, `microscope` |
 | [leaderboard](leaderboard/) | 3 | `top_1`, `top_2`, `top_3` |
 | [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
@@ -91,6 +100,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
 | [magic_runes](magic_runes/) | 5 | `fire`, `ice`, `lightning` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
+| [medieval_kingdoms](medieval_kingdoms/) | 5 | `banner`, `castle`, `crown` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
 | [mining](mining/) | 12 | `amethyst`, `cart`, `coal` |
 | [moderation](moderation/) | 40 | `antiraid`, `antispam`, `appeal` |
@@ -105,7 +115,9 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [objects](objects/) | 20 | `battery`, `bed`, `drum` |
 | [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
+| [photography](photography/) | 5 | `camera`, `film`, `flash` |
 | [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
+| [pixel_ui](pixel_ui/) | 5 | `button`, `cursor`, `health_bar` |
 | [places](places/) | 15 | `beach`, `bridge`, `camping` |
 | [platform_logos](platform_logos/) | 26 | `android`, `android_white`, `apple` |
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
@@ -116,9 +128,12 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [puzzle_games](puzzle_games/) | 8 | `maze`, `puzzle_key`, `sliding_tile` |
 | [puzzle_mechanics](puzzle_mechanics/) | 5 | `lock`, `maze`, `piece` |
 | [quests](quests/) | 21 | `daily_quest`, `quest_board`, `quest_book` |
+| [quizzes](quizzes/) | 5 | `clue`, `correct`, `incorrect` |
+| [racing](racing/) | 5 | `finish_flag`, `podium`, `race_car` |
 | [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
 | [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
+| [relics](relics/) | 5 | `amulet`, `artifact`, `chalice` |
 | [rhythm_games](rhythm_games/) | 8 | `beat`, `combo`, `double_note` |
 | [robots](robots/) | 5 | `charging`, `damaged`, `happy` |
 | [rpg_combat](rpg_combat/) | 10 | `barrier`, `boss`, `bow` |
