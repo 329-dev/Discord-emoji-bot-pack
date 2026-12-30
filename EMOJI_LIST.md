@@ -6,6 +6,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `achievement_claimed`, `achievement_list`, `achievement_locked`, `achievement_points`, `achievement_progress`, `achievement_star`, `achievement_unlocked`, `collector`, `completionist`, `event_winner`, `fastest_time`, `first_join`, `first_message`, `first_win`, `legendary_badge`, `milestone`, `perfect_score`, `rare_badge`, `reward_claim`, `streak_7`, `team_player`
 
+## alchemy
+
+`antidote`, `cauldron`, `elixir`, `fire`, `frost`, `health`, `herb`, `invisibility`, `lightning`, `mana`
+
 ## analytics
 
 `active_members`, `activity_chart`, `audience_split`, `channel_stats`, `comparison`, `conversion_rate`, `data_export`, `departed_members`, `engagement`, `growth_chart`, `growth_target`, `member_count`, `message_rate`, `messages_chart`, `monthly_report`, `new_members`, `peak_hours`, `report_summary`, `retention`, `retention_rate`, `trend_down`, `voice_activity`, `weekly_report`
@@ -16,7 +20,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## animations
 
-`alarm_blink`, `alert_pulse`, `arrows_anim`, `ban_stamp`, `bell_anim`, `bell_ring`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cpu_activity`, `crop_growth`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `gem_shine`, `gift_anim`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `member_join`, `member_leave`, `message_pop`, `money_rain`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `poll_results`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `role_add`, `role_remove`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `trophy_shine`, `vote_no`, `vote_yes`, `warning_blink`, `webhook_retry`, `webhook_send`
+`alarm_blink`, `alchemy_cauldron`, `alchemy_fire`, `alert_pulse`, `arrows_anim`, `ban_stamp`, `bell_anim`, `bell_ring`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `casino_roulette`, `casino_slot_machine`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `confetti_anim`, `cooking_fried_egg`, `cooking_soup`, `cpu_activity`, `crop_growth`, `crown_anim`, `crown_shine`, `dice_anim`, `dice_roll`, `disc_spin`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `fishing_adventure_bobber`, `fishing_adventure_rare_fish`, `gem_shine`, `gift_anim`, `heart_anim`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `loot_drops_drop`, `loot_drops_orb`, `member_join`, `member_leave`, `message_pop`, `mining_cart`, `mining_crystal`, `money_rain`, `monster_collection_evolution`, `monster_collection_flame`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `poll_results`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `reward_gift`, `role_add`, `role_remove`, `rpg_combat_critical`, `rpg_combat_spell`, `server_activity`, `shield_pulse`, `slots_anim`, `slots_spin`, `space_adventure_portal`, `space_adventure_rocket`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `trophy_shine`, `vote_no`, `vote_yes`, `warning_blink`, `weather_effects_rain`, `weather_effects_storm`, `webhook_retry`, `webhook_send`
 
 ## arrows
 
@@ -46,6 +50,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_ace_clubs`, `card_ace_diamonds`, `card_ace_hearts`, `card_ace_spades`, `card_back`, `card_jack_clubs`, `card_jack_diamonds`, `card_jack_hearts`, `card_jack_spades`, `card_king_clubs`, `card_king_diamonds`, `card_king_hearts`, `card_king_spades`, `card_queen_clubs`, `card_queen_diamonds`, `card_queen_hearts`, `card_queen_spades`
 
+## casino
+
+`ace_heart`, `ace_spade`, `chip_blue`, `chip_gold`, `chip_green`, `chip_red`, `dice`, `jackpot`, `roulette`, `slot_machine`
+
 ## chests
 
 `common_closed`, `common_open`, `epic_closed`, `epic_open`, `legendary_closed`, `legendary_open`, `mythic_closed`, `mythic_open`, `rare_closed`, `rare_open`, `uncommon_closed`, `uncommon_open`
@@ -65,6 +73,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## colors
 
 `color_black`, `color_blue`, `color_brown`, `color_cyan`, `color_gray`, `color_green`, `color_indigo`, `color_lime`, `color_orange`, `color_pink`, `color_purple`, `color_red`, `color_white`, `color_yellow`
+
+## cooking
+
+`burger`, `burnt`, `cake`, `chef_hat`, `egg`, `fried_egg`, `pan`, `pizza`, `soup`, `sushi`
 
 ## dice
 
@@ -93,6 +105,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## fishing
 
 `anglerfish`, `canned_fish`, `clownfish`, `eel`, `fish_monster`, `flatfish`, `old_boot`, `piranha`, `salmon`, `school_of_fish`, `treasure`, `tropical_fish`
+
+## fishing_adventure
+
+`bobber`, `carp`, `hook`, `koi`, `lure`, `net`, `puffer`, `rare_fish`, `rod`, `trout`
 
 ## flags
 
@@ -170,6 +186,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `audit_trail`, `ban_log`, `channel_create`, `channel_delete`, `log_archive`, `log_export`, `log_filter`, `member_join`, `member_leave`, `message_delete`, `message_edit`, `nickname_change`, `permission_change`, `role_create`, `role_delete`, `role_update`, `timeout_log`, `unban_log`, `voice_join`, `voice_leave`, `voice_move`
 
+## loot_drops
+
+`bag_epic`, `bag_rare`, `bag_wood`, `drop`, `gold_key`, `key`, `mystery`, `orb`, `reward`
+
 ## magic
 
 `curse`, `earth_power`, `fireball`, `healing`, `holy`, `ice_bolt`, `lightning_strike`, `poison`, `portal`, `water_power`, `wind_power`
@@ -182,9 +202,17 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `amethyst`, `coal`, `copper_ingot`, `crystal`, `emerald`, `gold_ingot`, `iron_ingot`, `ore`, `ruby`, `sapphire`, `stone`
 
+## mining
+
+`amethyst`, `cart`, `coal`, `crystal`, `diamond`, `emerald`, `gold`, `gold_pick`, `iron`, `iron_pick`, `ruby`, `wood_pick`
+
 ## moderation
 
 `antiraid`, `antispam`, `appeal`, `automod`, `ban`, `blacklist`, `case`, `clear`, `deafen`, `history`, `jail`, `kick`, `lock`, `lockdown`, `logs`, `mute`, `nickname`, `note`, `pin`, `quarantine`, `report`, `role_add`, `role_remove`, `slowmode`, `softban`, `tempban`, `timeout`, `unban`, `undeafen`, `unjail`, `unlock`, `unmute`, `unpin`, `untimeout`, `unwarn`, `voice_kick`, `voice_move`, `warn`, `warnings`, `whitelist`
+
+## monster_collection
+
+`baby`, `dragon`, `egg`, `evolution`, `flame`, `frost`, `ghost`, `moss`, `shadow`, `storm`
 
 ## music
 
@@ -254,6 +282,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `reaction_add`, `reaction_check`, `reaction_clear`, `reaction_count`, `reaction_cross`, `reaction_custom`, `reaction_fire`, `reaction_group`, `reaction_heart`, `reaction_list`, `reaction_locked`, `reaction_picker`, `reaction_random`, `reaction_recent`, `reaction_remove`, `reaction_role`, `reaction_search`, `reaction_star`, `reaction_toggle`, `reaction_unlocked`, `reaction_vote`
 
+## rpg_combat
+
+`barrier`, `boss`, `bow`, `critical`, `flame_blade`, `heal`, `ice_blade`, `shield`, `spell`, `sword`
+
 ## science
 
 `atom_model`, `beaker`, `geometry`, `magnet_science`, `math`, `prism`, `scale_weight`, `sigma`, `square_root`, `test_tube`, `virus_research`
@@ -281,6 +313,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## space
 
 `alien`, `astronaut`, `black_hole`, `comet`, `galaxy`, `meteor`, `planet`, `satellite`, `saturn`, `shooting_star`, `space_rocket`, `ufo`
+
+## space_adventure
+
+`asteroid`, `comet`, `earth`, `galaxy`, `gas_giant`, `ice_planet`, `portal`, `ringed_planet`, `rocket`, `satellite`
 
 ## sport
 
@@ -373,6 +409,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## weather
 
 `cloudy`, `cold`, `dawn`, `dusk`, `foggy`, `hot`, `night`, `partly_cloudy`, `rainy`, `snowy`, `storm`, `sunny`, `windy`
+
+## weather_effects
+
+`cloud`, `fog`, `hail`, `rain`, `rainbow`, `snow`, `storm`, `sun`, `sun_cloud`, `tornado`, `wind`
 
 ## webhooks
 

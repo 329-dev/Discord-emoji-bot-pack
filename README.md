@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,073 icons** for Discord bots and servers, organized into **95 categories**. The pack includes 1,990 PNGs and 83 animated GIFs.
+A collection of **2,195 icons** for Discord bots and servers, organized into **105 categories**. The pack includes 2,092 PNGs and 103 animated GIFs.
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
@@ -28,9 +28,10 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | Folder | Files | Examples |
 |---|---:|---|
 | [achievements](achievements/) | 21 | `achievement_claimed`, `achievement_list`, `achievement_locked` |
+| [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 83 | `alarm_blink`, `alert_pulse`, `arrows_anim` |
+| [animations](animations/) | 103 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
 | [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
 | [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
@@ -38,11 +39,13 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
+| [casino](casino/) | 10 | `ace_heart`, `ace_spade`, `chip_blue` |
 | [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
 | [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
+| [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
 | [discord_server](discord_server/) | 18 | `button`, `category`, `channel_forum` |
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
@@ -50,6 +53,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
 | [farming](farming/) | 5 | `dry`, `mature`, `seed` |
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
+| [fishing_adventure](fishing_adventure/) | 10 | `bobber`, `carp`, `hook` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
 | [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
@@ -69,10 +73,13 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
 | [logs](logs/) | 21 | `audit_trail`, `ban_log`, `channel_create` |
+| [loot_drops](loot_drops/) | 9 | `bag_epic`, `bag_rare`, `bag_wood` |
 | [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
+| [mining](mining/) | 12 | `amethyst`, `cart`, `coal` |
 | [moderation](moderation/) | 40 | `antiraid`, `antispam`, `appeal` |
+| [monster_collection](monster_collection/) | 10 | `baby`, `dragon`, `egg` |
 | [music](music/) | 12 | `music`, `pause`, `play` |
 | [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
 | [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
@@ -90,6 +97,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
 | [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
+| [rpg_combat](rpg_combat/) | 10 | `barrier`, `boss`, `bow` |
 | [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
 | [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
 | [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
@@ -97,6 +105,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [slots](slots/) | 6 | `bar`, `bell`, `cherry` |
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
 | [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
+| [space_adventure](space_adventure/) | 10 | `asteroid`, `comet`, `earth` |
 | [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
 | [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
 | [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
@@ -120,10 +129,19 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [virtual_pets](virtual_pets/) | 6 | `adult`, `cracked_egg`, `egg` |
 | [vitals](vitals/) | 6 | `heart_empty`, `heart_full`, `heart_half` |
 | [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
+| [weather_effects](weather_effects/) | 11 | `cloud`, `fog`, `hail` |
 | [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
 | [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
 
 See the complete [emoji index](EMOJI_LIST.md) for all filenames.
+
+## Adventure collections
+
+Explore fishing, pixel-art mining, alchemy, casino, cooking, monster collection, RPG combat, loot drops, weather effects and space adventure. Each collection uses artwork suited to its theme.
+
+| Bubbling cauldron | Monster evolution | Space portal |
+|---|---|---|
+| ![Cauldron](animations/alchemy_cauldron.gif) | ![Evolution](animations/monster_collection_evolution.gif) | ![Portal](animations/space_adventure_portal.gif) |
 
 ## Games and virtual pets
 
