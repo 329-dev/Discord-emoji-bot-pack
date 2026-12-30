@@ -9,11 +9,12 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
     <a class="brand" href="./"><span class="brandmark" aria-hidden="true">✦</span> Emoji Pack</a>
     <a class="repo" href="https://github.com/329-dev/Discord-emoji-bot-pack">View on GitHub ↗</a>
   </header>
-  <main>
+  <main id="main">
     <section class="hero">
       <div>
         <p class="eyebrow">DISCORD BOT ASSETS</p>
@@ -31,12 +32,13 @@
         <label>Category <select id="category"><option value="">All categories</option></select></label>
         <label>Format <select id="format"><option value="">All formats</option><option value="png">PNG</option><option value="gif">GIF</option></select></label>
       </div>
+      <label class="motion-control"><input id="motion" type="checkbox"> Show animated previews</label>
       <div class="results-bar"><p id="count" aria-live="polite">Loading catalog…</p><a id="category-download" class="secondary" hidden download>↓ Download category</a></div>
       <div id="grid" class="grid"></div>
       <button id="more" class="secondary" hidden>Show more</button>
       <p id="empty" hidden>No matching icons. Try another search or category.</p>
     </section>
   </main>
-  <footer>Icon credits and licenses are available in the <a href="https://github.com/329-dev/Discord-emoji-bot-pack#credits-and-licenses">repository</a>.</footer>
+  <footer><nav aria-label="Project information"><a href="privacy.html">Privacy</a> · <a href="credits.html">Credits &amp; licenses</a> · <a href="credits.html#trademarks">Trademark notice</a></nav></footer>
 </body>
 </html>

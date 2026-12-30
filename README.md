@@ -215,6 +215,8 @@ Upload the selected files and supply their Discord IDs when integrating them. Re
 
 ## Credits and licenses
 
+See [artwork credits](CREDITS.md) and the catalog’s Credits & licenses page for recorded sources, trademark notices and entries requiring review.
+
 The new icon groups use [Lucide](https://lucide.dev) SVGs, with original backgrounds and animation. The source and regeneration instructions are in [artwork](artwork/README.md). See [the Lucide license](artwork/LICENSE-LUCIDE.txt). The chest and coin illustrations are generated directly by the project.
 
 Icons come from [Lucide](https://lucide.dev) under ISC, with some Feather-derived icons under MIT. See [LICENSE-LUCIDE.md](LICENSE-LUCIDE.md).
