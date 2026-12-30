@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 CATEGORIES = json.loads((ROOT / "categories.json").read_text(encoding="utf-8"))
-LICENSES = ["LICENSE-LUCIDE.md", "LICENSE-TABLER.md", "artwork/LICENSE-LUCIDE.txt", "artwork/brands/SOURCES.md", "artwork/brands/LICENSE-SIMPLE-ICONS.txt"]
+LICENSES = ["CREDITS.md", "artwork/icon-sources.json", "artwork/project-sources.json", "LICENSE-LUCIDE.md", "LICENSE-TABLER.md", "artwork/LICENSE-LUCIDE.txt", "artwork/brands/SOURCES.md", "artwork/brands/LICENSE-SIMPLE-ICONS.txt"]
 EXTENSIONS = {".png", ".gif"}
 
 
@@ -63,6 +63,8 @@ def main():
     (OUT / "catalog.json").write_text(json.dumps(catalog, separators=(",", ":")), encoding="utf-8")
     archive(downloads / "discord-bot-emoji-pack.zip",
             assets + licenses + [ROOT / "README.md", ROOT / "EMOJI_LIST.md"])
+    from build_credits import build_credits
+    build_credits(OUT)
     (OUT / ".nojekyll").touch()
     print(f"Built {len(assets)} icons in {len(groups)} categories at {OUT}")
 
