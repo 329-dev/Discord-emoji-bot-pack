@@ -11,3 +11,20 @@ footer nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}footer a{tex
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .brand-logo{display:block;width:38px;height:38px;flex:none}.brand{gap:8px}
+
+.card .card-view{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0;color:var(--text);width:100%;text-decoration:none}
+.card .card-view:hover .name{text-decoration:underline}
+.detail{max-width:1100px;padding-top:30px;padding-bottom:70px;min-height:65vh}
+.back-link{display:inline-block;color:var(--accent);margin-bottom:24px;text-underline-offset:.2em}
+.detail-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(210px,1fr);gap:22px;align-items:start}
+.detail-panel,.detail-info{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.detail-art{min-height:clamp(260px,40vw,440px);display:grid;place-items:center;padding:24px;background:var(--bg)}
+.detail-art img{width:min(100%,320px);height:auto;max-height:360px;object-fit:contain}
+.detail-actions{display:flex;justify-content:center;padding:20px;border-top:1px solid var(--line)}
+.detail-info{padding:24px;overflow-wrap:anywhere}
+.detail-info h1{font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.15;letter-spacing:-.04em}
+.detail-info dl{margin:24px 0 0}
+.detail-info dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.detail-info dt{color:var(--muted)}
+.detail-info dd{margin:0;text-align:right}
+@media(max-width:700px){.detail-layout{grid-template-columns:1fr}.detail{padding-top:18px}}

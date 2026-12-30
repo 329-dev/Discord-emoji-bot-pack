@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emoji details · Discord Bot Emoji Pack</title>
+  <link rel="icon" type="image/svg+xml" href="emoji-pack-logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="emoji.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="./"><img class="brand-logo" src="emoji-pack-logo.svg" alt="" width="38" height="38"> Emoji Pack</a>
+    <a class="repo" href="https://github.com/329-dev/Discord-emoji-bot-pack">View on GitHub ↗</a>
+  </header>
+  <main id="main" class="detail">
+    <a id="back" class="back-link" href="./">← Back to catalog</a>
+    <p id="detail-status" role="status">Loading emoji…</p>
+    <section id="detail-content" class="detail-layout" hidden aria-labelledby="emoji-title">
+      <div class="detail-panel">
+        <div class="detail-art">
+          <img id="large-image" alt="" hidden>
+          <button id="play-animation" class="secondary" hidden>Play animated emoji</button>
+        </div>
+        <div class="detail-actions">
+          <a id="download" class="primary" download>↓ Download emoji</a>
+        </div>
+      </div>
+      <aside class="detail-info">
+        <p class="eyebrow">EMOJI DETAILS</p>
+        <h1 id="emoji-title"></h1>
+        <dl>
+          <div><dt>Category</dt><dd id="detail-category"></dd></div>
+          <div><dt>Format</dt><dd id="detail-format"></dd></div>
+          <div><dt>Dimensions</dt><dd id="detail-dimensions">—</dd></div>
+        </dl>
+      </aside>
+    </section>
+  </main>
+  <footer><nav aria-label="Project information"><a href="privacy.html">Privacy</a> · <a href="credits.html">Credits &amp; licenses</a> · <a href="credits.html#trademarks">Trademark notice</a></nav></footer>
+</body>
+</html>
