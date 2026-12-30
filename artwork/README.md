@@ -38,3 +38,9 @@ python3 artwork/adventure_assets.py
 ```
 
 The script uses Pillow and the drawing helpers in `game_assets.py`.
+
+## Community collections and platform logos
+
+Run `python3 artwork/community_assets.py` to regenerate the ten community collections, their animations and platform logo PNGs. This uses the drawing helpers in `game_assets.py` and `adventure_assets.py`. On macOS it uses Swift with AppKit for SVG rendering. Elsewhere install CairoSVG.
+
+The source SVGs and attribution details are in [brands/SOURCES.md](brands/SOURCES.md). Platform marks remain the property of their respective owners.

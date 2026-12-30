@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,195 icons** for Discord bots and servers, organized into **105 categories**. The pack includes 2,092 PNGs and 103 animated GIFs.
+A collection of **2,321 icons** for Discord bots and servers, organized into **116 categories**. The pack includes 2,198 PNGs and 123 animated GIFs.
 
 [Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
@@ -31,11 +31,13 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 103 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [animations](animations/) | 123 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
+| [art_studio](art_studio/) | 8 | `brush`, `canvas`, `color_wheel` |
 | [automod](automod/) | 23 | `allowlist`, `attachment_filter`, `caps_filter` |
 | [banner](banner/) | 19 | `banner_event_1`, `banner_event_2`, `banner_event_3` |
 | [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
+| [biomes](biomes/) | 8 | `canyon`, `desert`, `magic_forest` |
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
@@ -46,8 +48,10 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
+| [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
 | [discord_server](discord_server/) | 18 | `button`, `category`, `channel_forum` |
+| [dungeons](dungeons/) | 8 | `boss_gate`, `key`, `open_door` |
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
 | [emotions](emotions/) | 15 | `mood_angry`, `mood_confused`, `mood_crying` |
 | [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
@@ -61,6 +65,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
 | [giveaway](giveaway/) | 17 | `countdown`, `drop`, `entries` |
+| [guilds](guilds/) | 8 | `alliance`, `banner`, `crest` |
 | [hand_games](hand_games/) | 5 | `heads`, `paper`, `rock` |
 | [hangman](hangman/) | 7 | `stage_0`, `stage_1`, `stage_2` |
 | [health](health/) | 12 | `bandage`, `first_aid`, `heartbeat` |
@@ -90,13 +95,16 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
 | [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
 | [places](places/) | 15 | `beach`, `bridge`, `camping` |
+| [platform_logos](platform_logos/) | 26 | `android`, `android_white`, `apple` |
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
 | [polls](polls/) | 22 | `anonymous_vote`, `ballot`, `poll_create` |
 | [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
+| [puzzle_games](puzzle_games/) | 8 | `maze`, `puzzle_key`, `sliding_tile` |
 | [quests](quests/) | 21 | `daily_quest`, `quest_board`, `quest_book` |
 | [ranks](ranks/) | 18 | `rank_bronze_1`, `rank_bronze_2`, `rank_bronze_3` |
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
 | [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
+| [rhythm_games](rhythm_games/) | 8 | `beat`, `combo`, `double_note` |
 | [rpg_combat](rpg_combat/) | 10 | `barrier`, `boss`, `bow` |
 | [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
 | [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
@@ -120,6 +128,8 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [ticket_statuses](ticket_statuses/) | 12 | `state_accepted`, `state_archived`, `state_duplicate` |
 | [tickets](tickets/) | 22 | `application`, `bug`, `partnership` |
 | [tools](tools/) | 20 | `axe_diamond`, `axe_gold`, `axe_iron` |
+| [tournaments](tournaments/) | 8 | `bracket`, `bronze_cup`, `champion` |
+| [trading](trading/) | 8 | `auction`, `exchange`, `market` |
 | [transport](transport/) | 15 | `air_balloon`, `ambulance`, `fire_truck` |
 | [travel](travel/) | 14 | `anchor`, `bike`, `bus` |
 | [ui_components](ui_components/) | 22 | `button_disabled`, `button_primary`, `checkbox` |
@@ -128,12 +138,19 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [verification](verification/) | 21 | `captcha_fail`, `captcha_pass`, `code_expired` |
 | [virtual_pets](virtual_pets/) | 6 | `adult`, `cracked_egg`, `egg` |
 | [vitals](vitals/) | 6 | `heart_empty`, `heart_full`, `heart_half` |
+| [voice_channels](voice_channels/) | 8 | `connection`, `headphones`, `microphone` |
 | [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
 | [weather_effects](weather_effects/) | 11 | `cloud`, `fog`, `hail` |
 | [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
 | [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
 
 See the complete [emoji index](EMOJI_LIST.md) for all filenames.
+
+## Community collections
+
+Explore crafting, dungeons, guilds, trading, rhythm and puzzle games, voice channels, art, biomes and tournaments. Animated examples include [the furnace](animations/crafting_furnace.gif), [the dungeon door](animations/dungeons_stone_door.gif) and [the combo counter](animations/rhythm_games_combo.gif).
+
+The [platform logos](platform_logos/) include PlayStation, Xbox, Nintendo Switch, Steam and other platforms, with color and white versions. See [logo sources and trademark notices](artwork/brands/SOURCES.md).
 
 ## Adventure collections
 
