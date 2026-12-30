@@ -2,7 +2,11 @@
 
 A collection of **2,403 icons** for Discord bots and servers, organized into **131 categories**. The pack includes 2,273 PNGs and 130 animated GIFs.
 
-[Browse the live catalog](https://329-dev.github.io/Discord-emoji-bot-pack/) · [Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
+## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
+
+Search, enlarge and download emojis directly from the website.
+
+[Download releases](https://github.com/329-dev/Discord-emoji-bot-pack/releases)
 
 ![Discord Bot Emoji Pack banner](docs/catalog-banner.png)
 

@@ -11,6 +11,14 @@ function element(tag, className, text) {
   if (text !== undefined) el.textContent = text;
   return el;
 }
+function catalogState() {
+  const state = new URLSearchParams();
+  for (const [key, id] of [["q", "search"], ["category", "category"], ["format", "format"]]) {
+    const value = $(id).value;
+    if (value) state.set(key, value);
+  }
+  return state;
+}
 function renderMore() {
   const fragment = document.createDocumentFragment();
   for (const icon of filtered.slice(shown, shown + pageSize)) {
@@ -28,7 +36,14 @@ function renderMore() {
     link.setAttribute("aria-label", "Download " + icon.file);
     const preview = icon.format === "gif" && !motionEnabled ? element("div", "animation-placeholder", "GIF") : img;
     preview.setAttribute("aria-hidden", "true");
-    card.append(preview, element("div", "name", icon.name), element("span", "tag", label(icon.category)), link);
+    const view = element("a", "card-view");
+    const detailParams = new URLSearchParams({category: icon.category, file: icon.file});
+    const state = catalogState().toString();
+    if (state) detailParams.set("from", state);
+    view.href = "emoji.html?" + detailParams.toString();
+    view.setAttribute("aria-label", "View " + icon.name + " in " + label(icon.category));
+    view.append(preview, element("span", "name", icon.name));
+    card.append(view, element("span", "tag", label(icon.category)), link);
     fragment.append(card);
   }
   $("grid").append(fragment);
@@ -37,6 +52,10 @@ function renderMore() {
   $("count").textContent = shown + " of " + filtered.length + " icons";
 }
 function applyFilters() {
+  const url = new URL(location.href);
+  for (const key of ["q", "category", "format"]) url.searchParams.delete(key);
+  for (const [key, value] of catalogState()) url.searchParams.set(key, value);
+  history.replaceState(null, "", url);
   const query = $("search").value.trim().toLowerCase().replaceAll(" ", "_");
   const category = $("category").value, format = $("format").value;
   filtered = icons.filter(i => (!category || i.category === category) && (!format || i.format === format) &&
@@ -77,6 +96,12 @@ async function init() {
         $("showcase").append(img);
       }
     }
+    const initial = new URLSearchParams(location.search);
+    $("search").value = initial.get("q") || "";
+    const initialCategory = initial.get("category") || "";
+    if ([...$("category").options].some(option => option.value === initialCategory)) $("category").value = initialCategory;
+    const initialFormat = initial.get("format");
+    if (["png", "gif"].includes(initialFormat)) $("format").value = initialFormat;
     const motion = $("motion");
     motion.checked = false;
     motion.addEventListener("change", () => {
