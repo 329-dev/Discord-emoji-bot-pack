@@ -28,3 +28,13 @@ Chest lids rotate around their hinges during the opening animation. The six rari
 ## Colors
 
 Each generated icon has its own color, including icons in the same category. The game artwork colors are defined in the `COLORS` table in `game_assets.py`. The Lucide-based icons distribute hues across each category in `generate.py`. Animated chest and game states use related shades to remain recognizable.
+
+## Adventure collections
+
+`adventure_assets.py` draws ten original collections, including pixel-art mining, illustrated alchemy and monsters, cartoon cooking, neon casino and space icons. It also creates 20 animated GIFs in `animations/`.
+
+```sh
+python3 artwork/adventure_assets.py
+```
+
+The script uses Pillow and the drawing helpers in `game_assets.py`.
