@@ -9,3 +9,5 @@ footer nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}footer a{tex
 .motion-control{display:flex;gap:.5rem;align-items:center;margin:1rem 0;color:var(--text)}.motion-control input{width:1.15rem;height:1.15rem;accent-color:var(--bright)}.animation-placeholder{width:72px;height:72px;display:grid;place-items:center;background:var(--line);border-radius:16px;color:var(--text);font-size:.75rem;text-align:center}.card a:focus-visible,footer a:focus-visible{outline:2px solid var(--accent)}
 @media(max-width:700px){.hero,.filters{grid-template-columns:1fr}.showcase{max-width:340px}.topbar{gap:12px}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.brand-logo{display:block;width:38px;height:38px;flex:none}.brand{gap:8px}
