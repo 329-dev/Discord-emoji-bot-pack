@@ -3,43 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse and download 1,500+ categorized icons for Discord bots and servers.">
-  <title>Discord Bot Emoji Pack · Icon Catalog</title>
+  <meta name="theme-color" content="#10121f">
+  <meta name="description" content="Explore and download a colorful library of emoji and animated GIFs for Discord bots.">
+  <title>Emoji Pack · Discord Bot Emoji Catalog</title>
   <link rel="icon" type="image/svg+xml" href="emoji-pack-logo.svg">
   <link rel="stylesheet" href="styles.css">
+  <script src="ui-icons.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
-    <a class="brand" href="./"><img class="brand-logo" src="emoji-pack-logo.svg" alt="" width="38" height="38"> Emoji Pack</a>
-    <a class="repo" href="https://github.com/329-dev/Discord-emoji-bot-pack">View on GitHub ↗</a>
+    <div class="nav-inner">
+      <a class="brand" href="./"><img class="brand-logo" src="emoji-pack-logo.svg" alt="" width="42" height="42"><span>Emoji Pack<small>Discord catalog</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-active" href="./#catalog">Catalog</a>
+        <a href="credits.html">Credits</a>
+        <a class="nav-github" href="https://github.com/329-dev/Discord-emoji-bot-pack">GitHub ↗</a>
+      </nav>
+    </div>
   </header>
   <main id="main">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">DISCORD BOT ASSETS</p>
-        <h1>Find your next bot icon.</h1>
-        <p class="intro">Browse a collection of icons for moderation, economy, tickets and more. Download individual files or an entire category.</p>
-        <div class="stats" id="stats" aria-live="polite"></div>
-        <a class="primary" href="downloads/discord-bot-emoji-pack.zip" download>↓ Download full pack</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> DISCORD BOT ASSETS</p>
+        <h1 id="hero-title">A colorful home for <span>bot emojis.</span></h1>
+        <p class="intro">Explore a collection of icons and animated GIFs for your Discord bot. Find a design, open it and download it in seconds.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#catalog">Explore catalog <span data-icon="arrow-down" aria-hidden="true"></span></a>
+          <a class="secondary" href="downloads/discord-bot-emoji-pack.zip" download><span data-icon="download" aria-hidden="true"></span> Full pack</a>
+        </div>
+        <div class="stats" id="stats" aria-label="Catalog statistics" aria-live="polite"></div>
       </div>
-      <div class="showcase" id="showcase" aria-hidden="true"></div>
+      <div class="hero-art" id="showcase" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-logo"><img src="emoji-pack-logo.svg" alt=""></div>
+      </div>
     </section>
-    <section class="catalog" aria-labelledby="catalog-title">
-      <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2 id="catalog-title">Icon catalog</h2><p class="intro">Select an emoji to view it at a larger size.</p></div></div>
-      <div class="filters">
-        <label>Search icons <input id="search" type="search" placeholder="Try ban, ticket, balance…" autocomplete="off"></label>
-        <label>Category <select id="category"><option value="">All categories</option></select></label>
-        <label>Format <select id="format"><option value="">All formats</option><option value="png">PNG</option><option value="gif">GIF</option></select></label>
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div><p class="eyebrow"><span class="eyebrow-dot"></span> THE COLLECTION</p><h2 id="catalog-title">Explore the catalog</h2></div>
+        <p class="section-note">Select an emoji to see it enlarged.</p>
       </div>
-      <label class="motion-control"><input id="motion" type="checkbox"> Show animated previews</label>
-      <div class="results-bar"><p id="count" aria-live="polite">Loading catalog…</p><a id="category-download" class="secondary" hidden download>↓ Download category</a></div>
-      <div id="grid" class="grid"></div>
-      <button id="more" class="secondary" hidden>Show more</button>
-      <p id="empty" hidden>No matching icons. Try another search or category.</p>
+      <div class="catalog-layout">
+        <aside class="category-sidebar" aria-label="Browse categories">
+          <button id="category-toggle" class="category-toggle" type="button" aria-expanded="false" aria-controls="category-panel">
+            <span data-icon="layers" aria-hidden="true"></span><span id="category-toggle-label">Categories · All</span><span class="toggle-chevron" data-icon="chevron-down" aria-hidden="true"></span>
+          </button>
+          <div class="category-panel" id="category-panel">
+            <div class="panel-heading"><span data-icon="layers" aria-hidden="true"></span><h3>Categories</h3></div>
+            <label class="category-search"><span data-icon="search" aria-hidden="true"></span><span class="sr-only">Search categories</span><input id="category-search" type="search" placeholder="Find a category…" autocomplete="off"></label>
+            <div id="category-list" class="category-list" role="listbox" aria-label="Categories"></div>
+            <p id="category-empty" class="muted" hidden>No matching categories.</p>
+          </div>
+        </aside>
+        <div class="catalog-content">
+          <div class="filter-bar">
+            <label class="search-field"><span data-icon="search" aria-hidden="true"></span><span class="sr-only">Search emojis</span><input id="search" type="search" placeholder="Search emojis, e.g. ban or ticket…" autocomplete="off"></label>
+            <label class="format-field"><span class="sr-only">File format</span><select id="format"><option value="">All formats</option><option value="png">PNG</option><option value="gif">GIF</option></select></label>
+          </div>
+          <div class="results-bar">
+            <p id="count" aria-live="polite">Loading catalog…</p>
+            <label class="motion-control"><input id="motion" type="checkbox"> Animate GIFs</label>
+            <a id="category-download" class="secondary compact" hidden download><span data-icon="download" aria-hidden="true"></span> Category ZIP</a>
+          </div>
+          <div id="grid" class="grid"></div>
+          <button id="more" class="secondary more" type="button" hidden>Show more <span data-icon="chevron-down" aria-hidden="true"></span></button>
+          <p id="empty" class="empty-state" hidden>No matching emojis. Try another search or category.</p>
+        </div>
+      </div>
     </section>
   </main>
-  <footer><nav aria-label="Project information"><a href="privacy.html">Privacy</a> · <a href="credits.html">Credits &amp; licenses</a> · <a href="credits.html#trademarks">Trademark notice</a></nav></footer>
+  <footer><nav aria-label="Project information"><a href="privacy.html">Privacy</a><a href="credits.html">Credits &amp; licenses</a><a href="credits.html#trademarks">Trademark notice</a></nav></footer>
 </body>
 </html>
+
