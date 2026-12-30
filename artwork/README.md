@@ -52,3 +52,11 @@ The source SVGs and attribution details are in [brands/SOURCES.md](brands/SOURCE
 ```sh
 python3 artwork/new_collections.py
 ```
+
+## Additional themed collections
+
+`extra_collections.py` draws pixel UI, bestiary, medieval, relic, racing, photography, banking, laboratory, future technology, cinema, architecture, Asian cuisine, animal husbandry, collectible and quiz icons. It also creates seven looping animations in `animations/`.
+
+```sh
+python3 artwork/extra_collections.py
+```
