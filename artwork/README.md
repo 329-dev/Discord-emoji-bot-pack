@@ -87,3 +87,12 @@ python3 artwork/community_collections.py
 ```sh
 python3 artwork/all_suggested_collections.py
 ```
+
+
+## Round two community collections
+
+`round_two_collections.py` draws book club, career development, maker projects, creative writing, fitness tracking, garden club, pet care, food reviews, local meetups and research collaboration icons. It also extends study, music, sport, community events and crafting, and creates 16 looping GIFs. The script reuses the drawing helpers from `all_suggested_collections.py` and alternates solid colored backgrounds with white icons, the existing dark card style, and pale backgrounds with colored icons.
+
+```sh
+python3 artwork/round_two_collections.py
+```
