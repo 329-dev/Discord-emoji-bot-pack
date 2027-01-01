@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,757 icons** for Discord bots and servers, organized into **169 categories**. The pack includes 2,602 PNGs and 155 animated GIFs.
+A collection of **2,893 icons** for Discord bots and servers, organized into **179 categories**. The pack includes 2,722 PNGs and 171 animated GIFs.
 
 ## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
 
@@ -35,7 +35,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [analytics](analytics/) | 31 | `active_members`, `activity_chart`, `audience_split` |
 | [animal_husbandry](animal_husbandry/) | 5 | `barn`, `eggs`, `feed` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 155 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [animations](animations/) | 171 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
 | [applications](applications/) | 8 | `accepted`, `application_closed`, `application_open` |
 | [architecture](architecture/) | 5 | `arch`, `bridge`, `monument` |
 | [armor](armor/) | 5 | `boots`, `chestplate`, `gloves` |
@@ -50,9 +50,11 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [biomes](biomes/) | 8 | `canyon`, `desert`, `magic_forest` |
 | [birthdays](birthdays/) | 8 | `birthday_cake`, `birthday_card`, `birthday_crown` |
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
+| [book_club](book_club/) | 8 | `author_visit`, `book_drop`, `book_review` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [bot_interactions](bot_interactions/) | 8 | `bot_offline`, `bot_online`, `command_error` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
+| [career_development](career_development/) | 8 | `certification_earned`, `interview_prep`, `job_offer` |
 | [casino](casino/) | 10 | `ace_heart`, `ace_spade`, `chip_blue` |
 | [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
 | [cinema](cinema/) | 5 | `clapper`, `film_reel`, `popcorn` |
@@ -63,11 +65,12 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
 | [community_challenges](community_challenges/) | 8 | `challenge_complete`, `challenge_reward`, `challenge_start` |
-| [community_events](community_events/) | 8 | `attendee`, `calendar`, `maybe` |
+| [community_events](community_events/) | 16 | `attendee`, `calendar`, `maybe` |
 | [community_milestones](community_milestones/) | 8 | `community_legend`, `first_100_members`, `goal_reached` |
 | [construction](construction/) | 5 | `brick`, `building`, `crane` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
-| [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
+| [crafting](crafting/) | 16 | `anvil`, `craft_complete`, `furnace` |
+| [creative_writing](creative_writing/) | 8 | `edit_pass`, `first_draft`, `manuscript_ready` |
 | [creator_commissions](creator_commissions/) | 8 | `brief_received`, `commission_approved`, `commission_open` |
 | [developer_workflow](developer_workflow/) | 8 | `deploy`, `environment`, `feature_flag` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
@@ -83,11 +86,14 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [feedback](feedback/) | 8 | `bug_report`, `downvote`, `feature_request` |
 | [fishing_adventure](fishing_adventure/) | 10 | `bobber`, `carp`, `hook` |
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
+| [fitness_tracking](fitness_tracking/) | 8 | `hydration`, `personal_best`, `recovery_mode` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
+| [food_reviews](food_reviews/) | 8 | `dish_photo`, `five_star_meal`, `food_recommendation` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
 | [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
 | [future_tech](future_tech/) | 5 | `chip`, `drone`, `energy_core` |
 | [games](games/) | 17 | `battle`, `bomb`, `castle` |
+| [garden_club](garden_club/) | 8 | `compost_ready`, `flower_bloom`, `garden_goal` |
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [genetics](genetics/) | 5 | `cell`, `chromosome`, `dna` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
@@ -107,17 +113,19 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [leaderboard](leaderboard/) | 3 | `top_1`, `top_2`, `top_3` |
 | [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
+| [local_meetups](local_meetups/) | 8 | `attendee_count`, `directions_ready`, `location_pin` |
 | [logs](logs/) | 21 | `audit_trail`, `ban_log`, `channel_create` |
 | [loot_drops](loot_drops/) | 9 | `bag_epic`, `bag_rare`, `bag_wood` |
 | [magic_runes](magic_runes/) | 5 | `fire`, `ice`, `lightning` |
 | [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
+| [maker_projects](maker_projects/) | 8 | `3d_printing`, `blueprint_ready`, `build_complete` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
 | [medieval_kingdoms](medieval_kingdoms/) | 5 | `banner`, `castle`, `crown` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
 | [mining](mining/) | 12 | `amethyst`, `cart`, `coal` |
 | [moderation](moderation/) | 48 | `antiraid`, `antispam`, `appeal` |
 | [monster_collection](monster_collection/) | 10 | `baby`, `dragon`, `egg` |
-| [music](music/) | 12 | `music`, `pause`, `play` |
+| [music](music/) | 20 | `music`, `pause`, `play` |
 | [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
 | [natural_disasters](natural_disasters/) | 5 | `avalanche`, `earthquake`, `flood` |
 | [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
@@ -129,6 +137,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [onboarding](onboarding/) | 8 | `approved`, `first_steps`, `intro` |
 | [partnerships](partnerships/) | 8 | `affiliate_link`, `cohost`, `collab_request` |
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
+| [pet_care](pet_care/) | 8 | `adopted_pet`, `feeding_time`, `grooming` |
 | [photography](photography/) | 5 | `camera`, `film`, `flash` |
 | [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
 | [pixel_ui](pixel_ui/) | 5 | `button`, `cursor`, `health_bar` |
@@ -150,6 +159,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [rarity](rarity/) | 6 | `common`, `epic`, `legendary` |
 | [reactions](reactions/) | 21 | `reaction_add`, `reaction_check`, `reaction_clear` |
 | [relics](relics/) | 5 | `amulet`, `artifact`, `chalice` |
+| [research_collaboration](research_collaboration/) | 8 | `citation_added`, `dataset_ready`, `experiment_running` |
 | [rhythm_games](rhythm_games/) | 8 | `beat`, `combo`, `double_note` |
 | [robots](robots/) | 5 | `charging`, `damaged`, `happy` |
 | [rpg_combat](rpg_combat/) | 10 | `barrier`, `boss`, `bow` |
@@ -164,11 +174,11 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
 | [space_adventure](space_adventure/) | 10 | `asteroid`, `comet`, `earth` |
 | [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
-| [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
+| [sport](sport/) | 24 | `american_football`, `baseball`, `basketball` |
 | [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
 | [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
 | [streaming](streaming/) | 16 | `clip`, `live`, `raid` |
-| [study](study/) | 10 | `atom`, `brain`, `dna` |
+| [study](study/) | 18 | `atom`, `brain`, `dna` |
 | [subscriptions](subscriptions/) | 21 | `billing`, `cancel`, `expired` |
 | [support](support/) | 21 | `agent_offline`, `agent_online`, `escalation` |
 | [sweets_drinks](sweets_drinks/) | 17 | `cherry`, `chocolate`, `cocktail` |
