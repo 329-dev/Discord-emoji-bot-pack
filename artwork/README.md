@@ -60,3 +60,12 @@ python3 artwork/new_collections.py
 ```sh
 python3 artwork/extra_collections.py
 ```
+
+
+## New community collections
+
+`requested_collections.py` draws original icons for accessibility, streaming, developer workflow and privacy controls. Each collection contains eight PNGs.
+
+```sh
+python3 artwork/requested_collections.py
+```

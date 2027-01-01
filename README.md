@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,485 icons** for Discord bots and servers, organized into **146 categories**. The pack includes 2,348 PNGs and 137 animated GIFs.
+A collection of **2,517 icons** for Discord bots and servers, organized into **150 categories**. The pack includes 2,380 PNGs and 137 animated GIFs.
 
 ## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
 
@@ -31,7 +31,6 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 
 | Folder | Files | Examples |
 |---|---:|---|
-| [achievements](achievements/) | 21 | `achievement_claimed`, `achievement_list`, `achievement_locked` |
 | [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
 | [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
 | [animal_husbandry](animal_husbandry/) | 5 | `barn`, `eggs`, `feed` |
@@ -62,17 +61,18 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [construction](construction/) | 5 | `brick`, `building`, `crane` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
 | [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
+| [developer_workflow](developer_workflow/) | 8 | `deploy`, `environment`, `feature_flag` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
 | [discord_server](discord_server/) | 18 | `button`, `category`, `channel_forum` |
 | [dungeons](dungeons/) | 8 | `boss_gate`, `key`, `open_door` |
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
 | [emotions](emotions/) | 15 | `mood_angry`, `mood_confused`, `mood_crying` |
 | [exploration](exploration/) | 5 | `compass`, `map`, `telescope` |
-| [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
 | [fantasy_weapons](fantasy_weapons/) | 5 | `axe`, `bow`, `hammer` |
+| [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
 | [farming](farming/) | 5 | `dry`, `mature`, `seed` |
-| [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [fishing_adventure](fishing_adventure/) | 10 | `bobber`, `carp`, `hook` |
+| [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
 | [food](food/) | 18 | `apple`, `banana`, `beer` |
 | [forms](forms/) | 22 | `form_approved`, `form_attachment`, `form_checkbox` |
@@ -97,8 +97,8 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
 | [logs](logs/) | 21 | `audit_trail`, `ban_log`, `channel_create` |
 | [loot_drops](loot_drops/) | 9 | `bag_epic`, `bag_rare`, `bag_wood` |
-| [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
 | [magic_runes](magic_runes/) | 5 | `fire`, `ice`, `lightning` |
+| [magic](magic/) | 11 | `curse`, `earth_power`, `fireball` |
 | [media](media/) | 12 | `brightness`, `crop`, `eject` |
 | [medieval_kingdoms](medieval_kingdoms/) | 5 | `banner`, `castle`, `crown` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
@@ -123,6 +123,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
 | [polls](polls/) | 22 | `anonymous_vote`, `ballot`, `poll_create` |
 | [power_ups](power_ups/) | 5 | `curse`, `damage`, `heal` |
+| [privacy_controls](privacy_controls/) | 8 | `consent`, `data_export`, `data_retention` |
 | [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
 | [programming](programming/) | 5 | `bug`, `build`, `code` |
 | [puzzle_games](puzzle_games/) | 8 | `maze`, `puzzle_key`, `sliding_tile` |
@@ -144,11 +145,12 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [shipping](shipping/) | 5 | `courier`, `delivered`, `in_transit` |
 | [slots](slots/) | 6 | `bar`, `bell`, `cherry` |
 | [social](social/) | 20 | `angry`, `birthday`, `emoji` |
-| [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
 | [space_adventure](space_adventure/) | 10 | `asteroid`, `comet`, `earth` |
+| [space](space/) | 12 | `alien`, `astronaut`, `black_hole` |
 | [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
 | [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
 | [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
+| [streaming](streaming/) | 8 | `clip`, `live`, `raid` |
 | [study](study/) | 10 | `atom`, `brain`, `dna` |
 | [subscriptions](subscriptions/) | 21 | `billing`, `cancel`, `expired` |
 | [support](support/) | 21 | `agent_offline`, `agent_online`, `escalation` |
@@ -173,10 +175,12 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [virtual_pets](virtual_pets/) | 6 | `adult`, `cracked_egg`, `egg` |
 | [vitals](vitals/) | 6 | `heart_empty`, `heart_full`, `heart_half` |
 | [voice_channels](voice_channels/) | 8 | `connection`, `headphones`, `microphone` |
-| [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
 | [weather_effects](weather_effects/) | 11 | `cloud`, `fog`, `hail` |
+| [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
 | [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
 | [zodiac](zodiac/) | 12 | `aquarius`, `aries`, `cancer` |
+| Folder | Files | Examples |
+|---|---:|---|
 
 See the complete [emoji index](EMOJI_LIST.md) for all filenames.
 

@@ -2,6 +2,11 @@
 
 Names are listed by folder, without file extensions. GIFs are stored in `animations`. Other categories contain PNGs.
 
+
+## accessibility
+
+`assistive_listening`, `captions`, `color_contrast`, `keyboard_access`, `reduced_motion`, `screen_reader`, `sign_language`, `text_alternative`
+
 ## achievements
 
 `achievement_claimed`, `achievement_list`, `achievement_locked`, `achievement_points`, `achievement_progress`, `achievement_star`, `achievement_unlocked`, `collector`, `completionist`, `event_winner`, `fastest_time`, `first_join`, `first_message`, `first_win`, `legendary_badge`, `milestone`, `perfect_score`, `rare_badge`, `reward_claim`, `streak_7`, `team_player`
@@ -125,6 +130,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## crafting
 
 `anvil`, `craft_complete`, `furnace`, `hammer`, `ingot`, `materials`, `recipe`, `workbench`
+
+## developer_workflow
+
+`deploy`, `environment`, `feature_flag`, `incident`, `pipeline`, `pull_request`, `release`, `rollback`
 
 ## dice
 
@@ -370,6 +379,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `curse`, `damage`, `heal`, `shield`, `speed`
 
+## privacy_controls
+
+`consent`, `data_export`, `data_retention`, `delete_data`, `opt_out`, `private`, `pseudonymize`, `restricted_access`
+
 ## professions
 
 `barber`, `blacksmith`, `cook`, `farmer`, `firefighter`, `fisher`, `lumberjack`, `miner`, `pilot`, `postman`, `programmer`, `scientist`, `taxi`, `teacher`
@@ -473,6 +486,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## statuses
 
 `status_do_not_disturb`, `status_idle`, `status_offline`, `status_online`, `status_streaming`
+
+## streaming
+
+`clip`, `live`, `offline`, `raid`, `schedule`, `stream_chat`, `subscriber`, `viewer_count`
 
 ## study
 
