@@ -78,3 +78,12 @@ python3 artwork/requested_collections.py
 ```sh
 python3 artwork/community_collections.py
 ```
+
+
+## Community additions
+
+`all_suggested_collections.py` draws original PNGs for birthdays, community milestones, partnerships, applications, creator commissions, podcasting, community challenges, digital wellbeing, volunteering, language learning, home automation, climate action, server backups, voice activity and server announcements. It also adds icons to existing categories and creates 18 short looping GIFs in `animations/`.
+
+```sh
+python3 artwork/all_suggested_collections.py
+```

@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,549 icons** for Discord bots and servers, organized into **154 categories**. The pack includes 2,412 PNGs and 137 animated GIFs.
+A collection of **2,757 icons** for Discord bots and servers, organized into **169 categories**. The pack includes 2,602 PNGs and 155 animated GIFs.
 
 ## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
 
@@ -32,10 +32,11 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | Folder | Files | Examples |
 |---|---:|---|
 | [alchemy](alchemy/) | 10 | `antidote`, `cauldron`, `elixir` |
-| [analytics](analytics/) | 23 | `active_members`, `activity_chart`, `audience_split` |
+| [analytics](analytics/) | 31 | `active_members`, `activity_chart`, `audience_split` |
 | [animal_husbandry](animal_husbandry/) | 5 | `barn`, `eggs`, `feed` |
 | [animals](animals/) | 68 | `ant`, `bear`, `beaver` |
-| [animations](animations/) | 137 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [animations](animations/) | 155 | `alarm_blink`, `alchemy_cauldron`, `alchemy_fire` |
+| [applications](applications/) | 8 | `accepted`, `application_closed`, `application_open` |
 | [architecture](architecture/) | 5 | `arch`, `bridge`, `monument` |
 | [armor](armor/) | 5 | `boots`, `chestplate`, `gloves` |
 | [arrows](arrows/) | 16 | `arrow_down`, `arrow_left`, `arrow_right` |
@@ -47,6 +48,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [bars](bars/) | 33 | `bar_blue_end_full`, `bar_blue_end_half`, `bar_blue_mid_full` |
 | [bestiary](bestiary/) | 5 | `dragon`, `golem`, `griffin` |
 | [biomes](biomes/) | 8 | `canyon`, `desert`, `magic_forest` |
+| [birthdays](birthdays/) | 8 | `birthday_cake`, `birthday_card`, `birthday_crown` |
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
 | [bot_interactions](bot_interactions/) | 8 | `bot_offline`, `bot_online`, `command_error` |
@@ -54,17 +56,22 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [casino](casino/) | 10 | `ace_heart`, `ace_spade`, `chip_blue` |
 | [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
 | [cinema](cinema/) | 5 | `clapper`, `film_reel`, `popcorn` |
+| [climate_action](climate_action/) | 8 | `bike_commute`, `clean_energy`, `eco_goal` |
 | [clocks](clocks/) | 12 | `clock_1`, `clock_10`, `clock_11` |
 | [clothing](clothing/) | 16 | `boots`, `cap`, `dress` |
 | [collectibles](collectibles/) | 5 | `common_card`, `epic_card`, `legendary_card` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
+| [community_challenges](community_challenges/) | 8 | `challenge_complete`, `challenge_reward`, `challenge_start` |
 | [community_events](community_events/) | 8 | `attendee`, `calendar`, `maybe` |
+| [community_milestones](community_milestones/) | 8 | `community_legend`, `first_100_members`, `goal_reached` |
 | [construction](construction/) | 5 | `brick`, `building`, `crane` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
 | [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
+| [creator_commissions](creator_commissions/) | 8 | `brief_received`, `commission_approved`, `commission_open` |
 | [developer_workflow](developer_workflow/) | 8 | `deploy`, `environment`, `feature_flag` |
 | [dice](dice/) | 6 | `dice_1`, `dice_2`, `dice_3` |
+| [digital_wellbeing](digital_wellbeing/) | 8 | `focus_mode`, `hydration_reminder`, `mindful_moment` |
 | [discord_server](discord_server/) | 18 | `button`, `category`, `channel_forum` |
 | [dungeons](dungeons/) | 8 | `boss_gate`, `key`, `open_door` |
 | [economy](economy/) | 127 | `auction`, `axe`, `balance` |
@@ -84,17 +91,19 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [general](general/) | 63 | `announcement`, `back`, `bot` |
 | [genetics](genetics/) | 5 | `cell`, `chromosome`, `dna` |
 | [gestures](gestures/) | 11 | `ear`, `eye_open`, `fist` |
-| [giveaway](giveaway/) | 17 | `countdown`, `drop`, `entries` |
+| [giveaway](giveaway/) | 25 | `countdown`, `drop`, `entries` |
 | [guilds](guilds/) | 8 | `alliance`, `banner`, `crest` |
 | [hand_games](hand_games/) | 5 | `heads`, `paper`, `rock` |
 | [hangman](hangman/) | 7 | `stage_0`, `stage_1`, `stage_2` |
 | [health](health/) | 12 | `bandage`, `first_aid`, `heartbeat` |
 | [holidays](holidays/) | 12 | `carnival`, `champagne`, `christmas` |
+| [home_automation](home_automation/) | 8 | `automation_rule`, `door_locked`, `door_unlocked` |
 | [home](home/) | 14 | `bathtub`, `chair`, `clock_alarm` |
 | [integrations](integrations/) | 22 | `api_connection`, `bot_connection`, `calendar_connection` |
 | [inventory](inventory/) | 16 | `arrows`, `backpack_item`, `coin_bag` |
 | [invites](invites/) | 17 | `invite`, `invite_bonus`, `invite_code` |
 | [laboratory](laboratory/) | 5 | `analysis`, `flask`, `microscope` |
+| [language_learning](language_learning/) | 8 | `flashcard`, `grammar_tip`, `language_partner` |
 | [leaderboard](leaderboard/) | 3 | `top_1`, `top_2`, `top_3` |
 | [level_numbers](level_numbers/) | 5 | `level_10`, `level_100`, `level_25` |
 | [levels](levels/) | 9 | `achievement`, `badge`, `boost` |
@@ -106,18 +115,19 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [medieval_kingdoms](medieval_kingdoms/) | 5 | `banner`, `castle`, `crown` |
 | [minerals](minerals/) | 11 | `amethyst`, `coal`, `copper_ingot` |
 | [mining](mining/) | 12 | `amethyst`, `cart`, `coal` |
-| [moderation](moderation/) | 40 | `antiraid`, `antispam`, `appeal` |
+| [moderation](moderation/) | 48 | `antiraid`, `antispam`, `appeal` |
 | [monster_collection](monster_collection/) | 10 | `baby`, `dragon`, `egg` |
 | [music](music/) | 12 | `music`, `pause`, `play` |
 | [musical_instruments](musical_instruments/) | 10 | `drum_kit`, `electric_guitar`, `flute` |
 | [natural_disasters](natural_disasters/) | 5 | `avalanche`, `earthquake`, `flood` |
 | [nature](nature/) | 14 | `drop_water`, `earth`, `flower` |
-| [notifications](notifications/) | 22 | `alert_critical`, `mention_alert`, `notification_archive` |
+| [notifications](notifications/) | 30 | `alert_critical`, `mention_alert`, `notification_archive` |
 | [numbers_letters](numbers_letters/) | 36 | `letter_a`, `letter_b`, `letter_c` |
 | [objectives](objectives/) | 5 | `completed`, `locked`, `secret` |
 | [objects](objects/) | 20 | `battery`, `bed`, `drum` |
 | [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
 | [onboarding](onboarding/) | 8 | `approved`, `first_steps`, `intro` |
+| [partnerships](partnerships/) | 8 | `affiliate_link`, `cohost`, `collab_request` |
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
 | [photography](photography/) | 5 | `camera`, `film`, `flash` |
 | [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
@@ -125,9 +135,10 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [places](places/) | 15 | `beach`, `bridge`, `camping` |
 | [platform_logos](platform_logos/) | 26 | `android`, `android_white`, `apple` |
 | [platforms](platforms/) | 10 | `platform_cloud`, `platform_console`, `platform_crossplay` |
+| [podcasting](podcasting/) | 8 | `episode_live`, `guest_star`, `headphones` |
 | [polls](polls/) | 22 | `anonymous_vote`, `ballot`, `poll_create` |
 | [power_ups](power_ups/) | 5 | `curse`, `damage`, `heal` |
-| [privacy_controls](privacy_controls/) | 8 | `consent`, `data_export`, `data_retention` |
+| [privacy_controls](privacy_controls/) | 14 | `consent`, `data_export`, `data_retention` |
 | [professions](professions/) | 14 | `barber`, `blacksmith`, `cook` |
 | [programming](programming/) | 5 | `bug`, `build`, `code` |
 | [puzzle_games](puzzle_games/) | 8 | `maze`, `puzzle_key`, `sliding_tile` |
@@ -145,6 +156,8 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [science](science/) | 11 | `atom_model`, `beaker`, `geometry` |
 | [seasonal_events](seasonal_events/) | 21 | `autumn_event`, `christmas_event`, `easter_event` |
 | [security](security/) | 15 | `alarm`, `anti_bot`, `anti_nuke` |
+| [server_announcements](server_announcements/) | 8 | `announcement_draft`, `announcement_ready`, `important_update` |
+| [server_backup](server_backup/) | 8 | `backup_complete`, `backup_failed`, `backup_ready` |
 | [server_setup](server_setup/) | 22 | `channel_layout`, `create_channel`, `create_role` |
 | [shipping](shipping/) | 5 | `courier`, `delivered`, `in_transit` |
 | [slots](slots/) | 6 | `bar`, `bell`, `cherry` |
@@ -154,7 +167,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [sport](sport/) | 16 | `american_football`, `baseball`, `basketball` |
 | [staff_roles](staff_roles/) | 68 | `role_admin`, `role_analyst`, `role_artist` |
 | [statuses](statuses/) | 5 | `status_do_not_disturb`, `status_idle`, `status_offline` |
-| [streaming](streaming/) | 8 | `clip`, `live`, `raid` |
+| [streaming](streaming/) | 16 | `clip`, `live`, `raid` |
 | [study](study/) | 10 | `atom`, `brain`, `dna` |
 | [subscriptions](subscriptions/) | 21 | `billing`, `cancel`, `expired` |
 | [support](support/) | 21 | `agent_offline`, `agent_online`, `escalation` |
@@ -165,7 +178,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [theater](theater/) | 5 | `applause`, `comedy`, `curtain` |
 | [ticket_categories](ticket_categories/) | 94 | `account_issue`, `admin_application`, `affiliate` |
 | [ticket_statuses](ticket_statuses/) | 12 | `state_accepted`, `state_archived`, `state_duplicate` |
-| [tickets](tickets/) | 22 | `application`, `bug`, `partnership` |
+| [tickets](tickets/) | 30 | `application`, `bug`, `partnership` |
 | [tools](tools/) | 20 | `axe_diamond`, `axe_gold`, `axe_iron` |
 | [tournaments](tournaments/) | 8 | `bracket`, `bronze_cup`, `champion` |
 | [trading](trading/) | 8 | `auction`, `exchange`, `market` |
@@ -178,7 +191,9 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [verification](verification/) | 21 | `captcha_fail`, `captcha_pass`, `code_expired` |
 | [virtual_pets](virtual_pets/) | 6 | `adult`, `cracked_egg`, `egg` |
 | [vitals](vitals/) | 6 | `heart_empty`, `heart_full`, `heart_half` |
-| [voice_channels](voice_channels/) | 8 | `connection`, `headphones`, `microphone` |
+| [voice_activity](voice_activity/) | 8 | `mic_muted`, `mic_on`, `push_to_talk` |
+| [voice_channels](voice_channels/) | 16 | `connection`, `headphones`, `microphone` |
+| [volunteering](volunteering/) | 8 | `community_cleanup`, `donation_box`, `helping_hand` |
 | [weather_effects](weather_effects/) | 11 | `cloud`, `fog`, `hail` |
 | [weather](weather/) | 13 | `cloudy`, `cold`, `dawn` |
 | [webhooks](webhooks/) | 21 | `webhook_active`, `webhook_create`, `webhook_delete` |
