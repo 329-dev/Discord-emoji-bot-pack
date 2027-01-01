@@ -1,9 +1,16 @@
 "use strict";
 const form = document.getElementById("request-form");
 const categorySelect = document.getElementById("request-category");
+const newCategoryRow = document.getElementById("new-category-row");
+const newCategoryInput = document.getElementById("new-category");
 const status = document.getElementById("request-status");
 const allowedTypes = new Set(["image/png", "image/jpeg", "image/gif", "image/webp", "application/pdf"]);
 const maxFileSize = 1024 * 1024;
+categorySelect.addEventListener("change", () => {
+  const needsName = categorySelect.value === "__new__";
+  newCategoryRow.hidden = !needsName;
+  newCategoryInput.required = needsName;
+});
 fetch("catalog.json").then(response => {
   if (!response.ok) throw new Error("Could not load categories");
   return response.json();
@@ -30,11 +37,15 @@ form.addEventListener("submit", async event => {
   const button = form.querySelector('button[type="submit"]');
   button.disabled = true;
   status.textContent = "Sending your request…";
+  const data = new FormData(form);
+  if (categorySelect.value === "__new__") data.set("category", newCategoryInput.value.trim());
   try {
-    const response = await fetch(window.REQUESTS_API.replace(/\/$/, "") + "/api/requests", {method:"POST", body:new FormData(form)});
+    const response = await fetch(window.REQUESTS_API.replace(/\/$/, "") + "/api/requests", {method:"POST", body:data});
     const result = await response.json();
     if (!response.ok) throw new Error(result.error || "Request could not be sent.");
     form.reset();
+    newCategoryRow.hidden = true;
+    newCategoryInput.required = false;
     status.textContent = "Thanks! Your request has been sent for review.";
   } catch (error) {
     status.textContent = error.message || "Could not send your request. Please try again.";

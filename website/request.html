@@ -30,6 +30,7 @@
       <form id="request-form" class="request-form">
         <label>Emoji idea <span aria-hidden="true">*</span><input name="idea" required maxlength="100" placeholder="e.g. A glowing quest complete badge"></label>
         <label>Category <span aria-hidden="true">*</span><select name="category" id="request-category" required><option value="">Loading categories…</option></select></label>
+        <label id="new-category-row" hidden>Suggested category name <span aria-hidden="true">*</span><input name="newCategory" id="new-category" maxlength="80" placeholder="e.g. quest_rewards"></label>
         <label>Bot feature or use case <span aria-hidden="true">*</span><input name="useCase" required maxlength="120" placeholder="e.g. Show when a daily quest is finished"></label>
         <label>Style notes <span class="field-optional">(optional)</span><textarea name="details" rows="5" maxlength="1200" placeholder="Colors, shape, mood, or any other helpful detail"></textarea></label>
         <label>Example file <span class="field-optional">(optional, PNG, JPG, GIF, WebP or PDF; max 1 MB)</span><input name="attachment" type="file" accept=".png,.jpg,.jpeg,.gif,.webp,.pdf,image/png,image/jpeg,image/gif,image/webp,application/pdf"></label>
