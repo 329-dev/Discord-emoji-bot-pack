@@ -96,3 +96,12 @@ python3 artwork/all_suggested_collections.py
 ```sh
 python3 artwork/round_two_collections.py
 ```
+
+
+## Fifty sticker collections
+
+`fifty_sticker_groups.py` draws 50 original collections with eight emojis each. It mixes colorful backgrounds with white pictograms, transparent cartoon stickers, short text badges and the existing dark card look. It also generates 20 short looping GIFs in `animations/`.
+
+```sh
+python3 artwork/fifty_sticker_groups.py
+```
