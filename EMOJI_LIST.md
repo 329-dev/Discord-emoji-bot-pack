@@ -3,6 +3,7 @@
 Names are listed by folder, without file extensions. GIFs are stored in `animations`. Other categories contain PNGs.
 
 
+
 ## accessibility
 
 `assistive_listening`, `captions`, `color_contrast`, `keyboard_access`, `reduced_motion`, `screen_reader`, `sign_language`, `text_alternative`
@@ -83,6 +84,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `api_health`, `bot_offline`, `bot_online`, `connection_lost`, `connection_stable`, `cpu_usage`, `database_health`, `error_rate`, `health_check`, `health_report`, `heartbeat`, `incident`, `latency`, `maintenance`, `memory_usage`, `memory_warning`, `process_status`, `queue_health`, `recovery`, `request_rate`, `restart`, `shard_offline`, `shard_online`, `uptime`
 
+## bot_interactions
+
+`bot_offline`, `bot_online`, `command_error`, `command_success`, `cooldown`, `integration_linked`, `permission_needed`, `slash_command`
+
 ## cards
 
 `card_10_clubs`, `card_10_diamonds`, `card_10_hearts`, `card_10_spades`, `card_2_clubs`, `card_2_diamonds`, `card_2_hearts`, `card_2_spades`, `card_3_clubs`, `card_3_diamonds`, `card_3_hearts`, `card_3_spades`, `card_4_clubs`, `card_4_diamonds`, `card_4_hearts`, `card_4_spades`, `card_5_clubs`, `card_5_diamonds`, `card_5_hearts`, `card_5_spades`, `card_6_clubs`, `card_6_diamonds`, `card_6_hearts`, `card_6_spades`, `card_7_clubs`, `card_7_diamonds`, `card_7_hearts`, `card_7_spades`, `card_8_clubs`, `card_8_diamonds`, `card_8_hearts`, `card_8_spades`, `card_9_clubs`, `card_9_diamonds`, `card_9_hearts`, `card_9_spades`, `card_ace_clubs`, `card_ace_diamonds`, `card_ace_hearts`, `card_ace_spades`, `card_back`, `card_jack_clubs`, `card_jack_diamonds`, `card_jack_hearts`, `card_jack_spades`, `card_king_clubs`, `card_king_diamonds`, `card_king_hearts`, `card_king_spades`, `card_queen_clubs`, `card_queen_diamonds`, `card_queen_hearts`, `card_queen_spades`
@@ -118,6 +123,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## colors
 
 `color_black`, `color_blue`, `color_brown`, `color_cyan`, `color_gray`, `color_green`, `color_indigo`, `color_lime`, `color_orange`, `color_pink`, `color_purple`, `color_red`, `color_white`, `color_yellow`
+
+## community_events
+
+`attendee`, `calendar`, `maybe`, `reminder`, `rsvp_no`, `rsvp_yes`, `speaker`, `waitlist`
 
 ## construction
 
@@ -170,6 +179,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## farming
 
 `dry`, `mature`, `seed`, `soil`, `sprout`
+
+## feedback
+
+`bug_report`, `downvote`, `feature_request`, `resolved`, `suggestion`, `under_review`, `upvote`, `vote`
 
 ## fishing
 
@@ -342,6 +355,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## office
 
 `archive`, `briefcase_open`, `checklist`, `clipboard`, `deadline`, `folder_open`, `id_card`, `inbox`, `meeting`, `presentation`, `signature`, `stamp`, `stapler`
+
+## onboarding
+
+`approved`, `first_steps`, `intro`, `orientation`, `role_picker`, `server_rules`, `verification`, `welcome`
 
 ## permissions
 

@@ -69,3 +69,12 @@ python3 artwork/extra_collections.py
 ```sh
 python3 artwork/requested_collections.py
 ```
+
+
+## Community operations collections
+
+`community_collections.py` draws original icons for onboarding, community events, feedback and bot interactions. Each collection contains eight PNGs.
+
+```sh
+python3 artwork/community_collections.py
+```

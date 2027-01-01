@@ -1,6 +1,6 @@
 # Discord Bot Emoji Pack
 
-A collection of **2,517 icons** for Discord bots and servers, organized into **150 categories**. The pack includes 2,380 PNGs and 137 animated GIFs.
+A collection of **2,549 icons** for Discord bots and servers, organized into **154 categories**. The pack includes 2,412 PNGs and 137 animated GIFs.
 
 ## 🌐 [Open the live emoji catalog →](https://329-dev.github.io/Discord-emoji-bot-pack/)
 
@@ -49,6 +49,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [biomes](biomes/) | 8 | `canyon`, `desert`, `magic_forest` |
 | [board_games](board_games/) | 16 | `bomb`, `circle`, `cross` |
 | [bot_health](bot_health/) | 24 | `api_health`, `bot_offline`, `bot_online` |
+| [bot_interactions](bot_interactions/) | 8 | `bot_offline`, `bot_online`, `command_error` |
 | [cards](cards/) | 53 | `card_10_clubs`, `card_10_diamonds`, `card_10_hearts` |
 | [casino](casino/) | 10 | `ace_heart`, `ace_spade`, `chip_blue` |
 | [chests](chests/) | 12 | `common_closed`, `common_open`, `epic_closed` |
@@ -58,6 +59,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [collectibles](collectibles/) | 5 | `common_card`, `epic_card`, `legendary_card` |
 | [color_variants](color_variants/) | 120 | `bell_blue`, `bell_gray`, `bell_green` |
 | [colors](colors/) | 14 | `color_black`, `color_blue`, `color_brown` |
+| [community_events](community_events/) | 8 | `attendee`, `calendar`, `maybe` |
 | [construction](construction/) | 5 | `brick`, `building`, `crane` |
 | [cooking](cooking/) | 10 | `burger`, `burnt`, `cake` |
 | [crafting](crafting/) | 8 | `anvil`, `craft_complete`, `furnace` |
@@ -71,6 +73,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [fantasy_weapons](fantasy_weapons/) | 5 | `axe`, `bow`, `hammer` |
 | [fantasy](fantasy/) | 16 | `archer`, `assassin`, `barbarian` |
 | [farming](farming/) | 5 | `dry`, `mature`, `seed` |
+| [feedback](feedback/) | 8 | `bug_report`, `downvote`, `feature_request` |
 | [fishing_adventure](fishing_adventure/) | 10 | `bobber`, `carp`, `hook` |
 | [fishing](fishing/) | 12 | `anglerfish`, `canned_fish`, `clownfish` |
 | [flags](flags/) | 31 | `flag_argentina`, `flag_austria`, `flag_belgium` |
@@ -114,6 +117,7 @@ The catalog is published with GitHub Pages after the deployment workflow is enab
 | [objectives](objectives/) | 5 | `completed`, `locked`, `secret` |
 | [objects](objects/) | 20 | `battery`, `bed`, `drum` |
 | [office](office/) | 13 | `archive`, `briefcase_open`, `checklist` |
+| [onboarding](onboarding/) | 8 | `approved`, `first_steps`, `intro` |
 | [permissions](permissions/) | 22 | `inherited`, `override`, `permission_admin` |
 | [photography](photography/) | 5 | `camera`, `film`, `flash` |
 | [pixel_art](pixel_art/) | 21 | `pixel_apple`, `pixel_axe`, `pixel_bow` |
