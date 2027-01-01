@@ -2,15 +2,13 @@
 
 Names are listed by folder, without file extensions. GIFs are stored in `animations`. Other categories contain PNGs.
 
-
-
 ## accessibility
 
 `assistive_listening`, `captions`, `color_contrast`, `keyboard_access`, `reduced_motion`, `screen_reader`, `sign_language`, `text_alternative`
 
 ## achievements
 
-`achievement_claimed`, `achievement_list`, `achievement_locked`, `achievement_points`, `achievement_progress`, `achievement_star`, `achievement_unlocked`, `collector`, `completionist`, `event_winner`, `fastest_time`, `first_join`, `first_message`, `first_win`, `legendary_badge`, `milestone`, `perfect_score`, `rare_badge`, `reward_claim`, `streak_7`, `team_player`
+`achievement_claimed`, `achievement_list`, `achievement_locked`, `achievement_points`, `achievement_progress`, `achievement_star`, `achievement_unlocked`, `collector`, `community_builder`, `completionist`, `event_regular`, `event_winner`, `fastest_time`, `first_join`, `first_message`, `first_week`, `first_win`, `goal_crusher`, `helpful_member`, `legendary_badge`, `mentor_badge`, `milestone`, `perfect_score`, `rare_badge`, `reward_claim`, `streak_7`, `streak_month`, `team_player`, `top_contributor`
 
 ## alchemy
 
@@ -18,7 +16,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## analytics
 
-`active_members`, `activity_chart`, `audience_split`, `channel_stats`, `comparison`, `conversion_rate`, `data_export`, `departed_members`, `engagement`, `growth_chart`, `growth_target`, `member_count`, `message_rate`, `messages_chart`, `monthly_report`, `new_members`, `peak_hours`, `report_summary`, `retention`, `retention_rate`, `trend_down`, `voice_activity`, `weekly_report`
+`active_members`, `activity_chart`, `audience_split`, `channel_stats`, `comparison`, `conversion_rate`, `conversion_up`, `daily_active`, `data_export`, `departed_members`, `engagement`, `engagement_high`, `engagement_low`, `growth_chart`, `growth_spike`, `growth_target`, `member_count`, `message_rate`, `messages_chart`, `monthly_report`, `new_members`, `peak_hours`, `report_ready`, `report_summary`, `retention`, `retention_rate`, `returning_members`, `trend_down`, `voice_activity`, `weekly_active`, `weekly_report`
 
 ## animal_husbandry
 
@@ -30,7 +28,11 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## animations
 
-`alarm_blink`, `alchemy_cauldron`, `alchemy_fire`, `alert_pulse`, `arrows_anim`, `art_studio_color_wheel`, `art_studio_paint_splash`, `ban_stamp`, `bell_anim`, `bell_ring`, `biomes_magic_forest`, `biomes_volcano`, `boost_glow`, `bot_offline`, `bot_online`, `calendar_reminder`, `card_flip`, `casino_roulette`, `casino_slot_machine`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `compass_spin`, `confetti_anim`, `construction_progress`, `cooking_fried_egg`, `cooking_soup`, `cpu_activity`, `crafting_craft_complete`, `crafting_furnace`, `crop_growth`, `crown_anim`, `crown_shine`, `crystal_form`, `dice_anim`, `dice_roll`, `disc_spin`, `dragon_fire`, `dungeons_stone_door`, `dungeons_torch`, `equalizer`, `error_anim`, `error_shake`, `fire_anim`, `fishing_adventure_bobber`, `fishing_adventure_rare_fish`, `gem_shine`, `gift_anim`, `guilds_alliance`, `guilds_banner`, `heart_anim`, `hologram_boot`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `loot_drops_drop`, `loot_drops_orb`, `magic_portal_open`, `member_join`, `member_leave`, `message_pop`, `mining_cart`, `mining_crystal`, `money_rain`, `monster_collection_evolution`, `monster_collection_flame`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `parcel_open`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `podium_confetti`, `poll_results`, `puzzle_games_sliding_tile`, `puzzle_games_switch_on`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_shield`, `rare_card_flip`, `reward_gift`, `rhythm_games_combo`, `rhythm_games_rhythm_bar`, `robot_boot`, `role_add`, `role_remove`, `rpg_combat_critical`, `rpg_combat_spell`, `safe_open`, `server_activity`, `shield_charge`, `shield_pulse`, `slime_bounce`, `slots_anim`, `slots_spin`, `space_adventure_portal`, `space_adventure_rocket`, `spam_filter`, `star_anim`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `timeout_clock`, `tournaments_champion`, `tournaments_gold_cup`, `trading_exchange`, `trading_trade_complete`, `trophy_glint`, `trophy_shine`, `voice_channels_connection`, `voice_channels_voice_active`, `vote_no`, `vote_yes`, `warning_blink`, `weather_effects_rain`, `weather_effects_storm`, `webhook_retry`, `webhook_send`
+`alarm_blink`, `alchemy_cauldron`, `alchemy_fire`, `alert_pulse`, `application_review`, `arrows_anim`, `art_studio_color_wheel`, `art_studio_paint_splash`, `backup_sync`, `ban_stamp`, `bell_anim`, `bell_ring`, `biomes_magic_forest`, `biomes_volcano`, `birthday_candles`, `boost_glow`, `bot_offline`, `bot_online`, `bot_startup`, `calendar_reminder`, `card_flip`, `casino_roulette`, `casino_slot_machine`, `chest_common_open`, `chest_epic_open`, `chest_legendary_open`, `chest_mythic_open`, `chest_open`, `chest_rare_open`, `chest_uncommon_open`, `coin_spin`, `coins_anim`, `compass_spin`, `confetti_anim`, `confetti_burst`, `construction_progress`, `cooking_fried_egg`, `cooking_soup`, `cpu_activity`, `crafting_craft_complete`, `crafting_furnace`, `crop_growth`, `crown_anim`, `crown_shine`, `crystal_form`, `dice_anim`, `dice_roll`, `disc_spin`, `dragon_fire`, `dungeons_stone_door`, `dungeons_torch`, `equalizer`, `error_anim`, `error_shake`, `event_countdown`, `fire_anim`, `fishing_adventure_bobber`, `fishing_adventure_rare_fish`, `gem_shine`, `gift_anim`, `giveaway_spin`, `goal_progress`, `guilds_alliance`, `guilds_banner`, `heart_anim`, `hologram_boot`, `info_pop`, `level_up`, `loading_anim`, `loading_bar`, `loading_dots`, `loading_ring`, `loading_spinner`, `lock_close`, `loot_drops_drop`, `loot_drops_orb`, `magic_portal_open`, `member_join`, `member_leave`, `message_pop`, `mic_muted_blink`, `mining_cart`, `mining_crystal`, `money_rain`, `monster_collection_evolution`, `monster_collection_flame`, `music_wave`, `network_signal`, `notification_read`, `online_anim`, `parcel_open`, `payment_failed`, `payment_success`, `pet_hatch`, `pixel_gem`, `pixel_heart`, `podium_confetti`, `poll_results`, `puzzle_games_sliding_tile`, `puzzle_games_switch_on`, `quest_complete`, `quest_failed`, `quest_start`, `queue_loading`, `raid_arrival`, `raid_shield`, `rare_card_flip`, `review_spinner`, `reward_gift`, `rhythm_games_combo`, `rhythm_games_rhythm_bar`, `robot_boot`, `role_add`, `role_remove`, `rpg_combat_critical`, `rpg_combat_spell`, `rsvp_pulse`, `safe_open`, `server_activity`, `server_boost_burst`, `shield_charge`, `shield_pulse`, `slime_bounce`, `slots_anim`, `slots_spin`, `space_adventure_portal`, `space_adventure_rocket`, `spam_filter`, `star_anim`, `stream_live_pulse`, `subscription_renew`, `success_anim`, `success_pulse`, `ticket_close`, `ticket_open`, `ticket_opening`, `ticket_resolved`, `timeout_clock`, `tournaments_champion`, `tournaments_gold_cup`, `trading_exchange`, `trading_trade_complete`, `trophy_glint`, `trophy_shine`, `voice_channels_connection`, `voice_channels_voice_active`, `vote_no`, `vote_tally`, `vote_yes`, `warning_blink`, `weather_effects_rain`, `weather_effects_storm`, `webhook_retry`, `webhook_send`, `welcome_wave`
+
+## applications
+
+`accepted`, `application_closed`, `application_open`, `application_sent`, `declined`, `interview_scheduled`, `under_review`, `waitlisted`
 
 ## architecture
 
@@ -76,6 +78,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `canyon`, `desert`, `magic_forest`, `ocean`, `savanna`, `swamp`, `tundra`, `volcano`
 
+## birthdays
+
+`birthday_cake`, `birthday_card`, `birthday_crown`, `birthday_wave`, `confetti_pop`, `lit_candles`, `party_hat`, `wrapped_gift`
+
 ## board_games
 
 `bomb`, `circle`, `cross`, `disc_red`, `disc_yellow`, `empty`, `flag`, `number_1`, `number_2`, `number_3`, `number_4`, `number_5`, `number_6`, `number_7`, `number_8`, `revealed`
@@ -104,6 +110,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `clapper`, `film_reel`, `popcorn`, `projector`, `ticket`
 
+## climate_action
+
+`bike_commute`, `clean_energy`, `eco_goal`, `low_waste`, `ocean_cleanup`, `plant_tree`, `recycle`, `reusable`
+
 ## clocks
 
 `clock_1`, `clock_10`, `clock_11`, `clock_12`, `clock_2`, `clock_3`, `clock_4`, `clock_5`, `clock_6`, `clock_7`, `clock_8`, `clock_9`
@@ -124,9 +134,17 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `color_black`, `color_blue`, `color_brown`, `color_cyan`, `color_gray`, `color_green`, `color_indigo`, `color_lime`, `color_orange`, `color_pink`, `color_purple`, `color_red`, `color_white`, `color_yellow`
 
+## community_challenges
+
+`challenge_complete`, `challenge_reward`, `challenge_start`, `daily_task`, `leaderboard_entry`, `personal_best`, `streak_active`, `team_challenge`
+
 ## community_events
 
 `attendee`, `calendar`, `maybe`, `reminder`, `rsvp_no`, `rsvp_yes`, `speaker`, `waitlist`
+
+## community_milestones
+
+`community_legend`, `first_100_members`, `goal_reached`, `goal_started`, `member_milestone`, `milestone_flag`, `progress_badge`, `server_anniversary`
 
 ## construction
 
@@ -140,6 +158,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `anvil`, `craft_complete`, `furnace`, `hammer`, `ingot`, `materials`, `recipe`, `workbench`
 
+## creator_commissions
+
+`brief_received`, `commission_approved`, `commission_open`, `commission_slot`, `delivery_sent`, `payment_received`, `revision_requested`, `sketch_ready`
+
 ## developer_workflow
 
 `deploy`, `environment`, `feature_flag`, `incident`, `pipeline`, `pull_request`, `release`, `rollback`
@@ -147,6 +169,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## dice
 
 `dice_1`, `dice_2`, `dice_3`, `dice_4`, `dice_5`, `dice_6`
+
+## digital_wellbeing
+
+`focus_mode`, `hydration_reminder`, `mindful_moment`, `notification_pause`, `quiet_hours`, `screen_time`, `sleep_mode`, `take_a_break`
 
 ## discord_server
 
@@ -226,7 +252,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## giveaway
 
-`countdown`, `drop`, `entries`, `event`, `giveaway`, `giveaway_end`, `giveaway_join`, `giveaway_leave`, `giveaway_list`, `giveaway_pause`, `giveaway_reroll`, `giveaway_start`, `participants`, `poll`, `prize`, `requirements`, `winner`
+`bonus_entry`, `countdown`, `drop`, `entries`, `entry_closed`, `entry_open`, `event`, `giveaway`, `giveaway_end`, `giveaway_ended`, `giveaway_join`, `giveaway_leave`, `giveaway_list`, `giveaway_pause`, `giveaway_reroll`, `giveaway_start`, `participants`, `poll`, `prize`, `prize_box`, `requirements`, `reroll_winner`, `winner`, `winner_claimed`, `winner_selected`
 
 ## guilds
 
@@ -252,6 +278,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `bathtub`, `chair`, `clock_alarm`, `door`, `fridge`, `oven`, `plant_pot`, `stairs`, `table_desk`, `toilet`, `trash_bin`, `vacuum`, `washer`, `window`
 
+## home_automation
+
+`automation_rule`, `door_locked`, `door_unlocked`, `home_connected`, `light_off`, `light_on`, `motion_detected`, `thermostat`
+
 ## integrations
 
 `api_connection`, `bot_connection`, `calendar_connection`, `cloud_connection`, `database_connection`, `github_connection`, `integration_add`, `integration_connected`, `integration_disconnected`, `integration_error`, `integration_events`, `integration_key`, `integration_list`, `integration_pending`, `integration_remove`, `integration_settings`, `integration_status`, `integration_sync`, `spotify_connection`, `stream_connection`, `twitch_connection`, `youtube_connection`
@@ -267,6 +297,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## laboratory
 
 `analysis`, `flask`, `microscope`, `sample`, `vial`
+
+## language_learning
+
+`flashcard`, `grammar_tip`, `language_partner`, `lesson_complete`, `speaking_practice`, `streak_flame`, `translation`, `word_of_the_day`
 
 ## leaderboard
 
@@ -314,7 +348,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## moderation
 
-`antiraid`, `antispam`, `appeal`, `automod`, `ban`, `blacklist`, `case`, `clear`, `deafen`, `history`, `jail`, `kick`, `lock`, `lockdown`, `logs`, `mute`, `nickname`, `note`, `pin`, `quarantine`, `report`, `role_add`, `role_remove`, `slowmode`, `softban`, `tempban`, `timeout`, `unban`, `undeafen`, `unjail`, `unlock`, `unmute`, `unpin`, `untimeout`, `unwarn`, `voice_kick`, `voice_move`, `warn`, `warnings`, `whitelist`
+`antiraid`, `antispam`, `appeal`, `appeal_accepted`, `appeal_denied`, `appeal_open`, `automod`, `ban`, `blacklist`, `case`, `case_number`, `clear`, `deafen`, `history`, `jail`, `kick`, `lock`, `lockdown`, `logs`, `member_warned`, `mod_note`, `mute`, `nickname`, `note`, `pin`, `quarantine`, `report`, `role_add`, `role_remove`, `slowmode`, `softban`, `tempban`, `timeout`, `timeout_active`, `timeout_ended`, `unban`, `undeafen`, `unjail`, `unlock`, `unmute`, `unpin`, `untimeout`, `unwarn`, `voice_kick`, `voice_move`, `warn`, `warnings`, `whitelist`
 
 ## monster_collection
 
@@ -338,7 +372,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## notifications
 
-`alert_critical`, `mention_alert`, `notification_archive`, `notification_broadcast`, `notification_clear`, `notification_dot`, `notification_error`, `notification_group`, `notification_history`, `notification_missed`, `notification_off`, `notification_on`, `notification_priority`, `notification_read`, `notification_schedule`, `notification_settings`, `notification_silent`, `notification_snooze`, `notification_sound`, `notification_success`, `reminder`, `unread`
+`alert_critical`, `digest_ready`, `member_mention`, `mention_alert`, `notice_opened`, `notification_archive`, `notification_broadcast`, `notification_clear`, `notification_dot`, `notification_error`, `notification_failed`, `notification_group`, `notification_history`, `notification_missed`, `notification_off`, `notification_on`, `notification_priority`, `notification_read`, `notification_schedule`, `notification_settings`, `notification_silent`, `notification_snooze`, `notification_sound`, `notification_success`, `quiet_mode`, `reminder`, `reminder_sent`, `reminder_snoozed`, `reminder_soon`, `unread`
 
 ## numbers_letters
 
@@ -359,6 +393,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 ## onboarding
 
 `approved`, `first_steps`, `intro`, `orientation`, `role_picker`, `server_rules`, `verification`, `welcome`
+
+## partnerships
+
+`affiliate_link`, `cohost`, `collab_request`, `handshake`, `mutual_promo`, `partner_badge`, `partnership_renewal`, `sponsor`
 
 ## permissions
 
@@ -388,6 +426,10 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `platform_cloud`, `platform_console`, `platform_crossplay`, `platform_laptop`, `platform_mobile`, `platform_pc`, `platform_tablet`, `platform_tv`, `platform_vr`, `platform_web`
 
+## podcasting
+
+`episode_live`, `guest_star`, `headphones`, `microphone`, `publish_episode`, `recording`, `rss_feed`, `waveform_edit`
+
 ## polls
 
 `anonymous_vote`, `ballot`, `poll_create`, `poll_delete`, `poll_edit`, `poll_end`, `poll_history`, `poll_open`, `poll_options`, `poll_quorum`, `poll_ranked`, `poll_share`, `poll_winner`, `public_vote`, `results`, `vote_count`, `vote_lead`, `vote_no`, `vote_tie`, `vote_timer`, `vote_yes`, `voting_closed`
@@ -398,7 +440,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## privacy_controls
 
-`consent`, `data_export`, `data_retention`, `delete_data`, `opt_out`, `private`, `pseudonymize`, `restricted_access`
+`consent`, `consent_updated`, `data_export`, `data_request_done`, `data_request_pending`, `data_retention`, `delete_data`, `device_removed`, `download_ready`, `opt_out`, `private`, `pseudonymize`, `restricted_access`, `session_expired`
 
 ## professions
 
@@ -468,6 +510,14 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `alarm`, `anti_bot`, `anti_nuke`, `backup`, `captcha`, `fingerprint`, `incognito`, `password`, `permissions`, `restore`, `scan`, `secure`, `security`, `verification`, `webhook`
 
+## server_announcements
+
+`announcement_draft`, `announcement_ready`, `important_update`, `maintenance_notice`, `new_feature`, `pinned_notice`, `read_receipt`, `scheduled_post`
+
+## server_backup
+
+`backup_complete`, `backup_failed`, `backup_ready`, `backup_running`, `export_server`, `restore_point`, `sync_complete`, `sync_started`
+
 ## server_setup
 
 `channel_layout`, `create_channel`, `create_role`, `import_config`, `language_setup`, `log_setup`, `music_setup`, `permission_setup`, `reset_config`, `role_layout`, `rules_setup`, `settings_backup`, `settings_restore`, `setup_done`, `setup_error`, `setup_preview`, `setup_progress`, `setup_template`, `setup_wizard`, `ticket_setup`, `timezone_setup`, `welcome_setup`
@@ -506,7 +556,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## streaming
 
-`clip`, `live`, `offline`, `raid`, `schedule`, `stream_chat`, `subscriber`, `viewer_count`
+`chat_slow_mode`, `clip`, `clip_saved`, `donation_alert`, `live`, `new_follower`, `offline`, `raid`, `schedule`, `stream_chat`, `stream_ending`, `stream_highlight`, `stream_starting`, `sub_goal`, `subscriber`, `viewer_count`
 
 ## study
 
@@ -550,7 +600,7 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 ## tickets
 
-`application`, `bug`, `partnership`, `priority`, `suggestion`, `support`, `ticket`, `ticket_add`, `ticket_category`, `ticket_claim`, `ticket_close`, `ticket_delete`, `ticket_feedback`, `ticket_lock`, `ticket_open`, `ticket_panel`, `ticket_queue`, `ticket_remove`, `ticket_rename`, `ticket_reopen`, `ticket_transcript`, `ticket_unclaim`
+`application`, `awaiting_staff`, `awaiting_user`, `bug`, `partnership`, `priority`, `suggestion`, `support`, `ticket`, `ticket_add`, `ticket_archived`, `ticket_category`, `ticket_claim`, `ticket_claimed`, `ticket_close`, `ticket_delete`, `ticket_escalated`, `ticket_feedback`, `ticket_lock`, `ticket_open`, `ticket_panel`, `ticket_queue`, `ticket_remove`, `ticket_rename`, `ticket_reopen`, `ticket_reopened`, `ticket_transcript`, `ticket_transferred`, `ticket_unclaim`, `transcript_saved`
 
 ## tools
 
@@ -600,9 +650,17 @@ Names are listed by folder, without file extensions. GIFs are stored in `animati
 
 `heart_empty`, `heart_full`, `heart_half`, `mana_empty`, `mana_full`, `mana_half`
 
+## voice_activity
+
+`mic_muted`, `mic_on`, `push_to_talk`, `sound_check`, `speaker_muted`, `speaker_on`, `voice_connected`, `voice_disconnected`
+
 ## voice_channels
 
-`connection`, `headphones`, `microphone`, `muted`, `streaming`, `voice_active`, `volume_high`, `volume_low`
+`audience_mode`, `connection`, `headphones`, `microphone`, `muted`, `soundboard`, `speaker_approved`, `speaker_request`, `stage_live`, `stage_starting`, `streaming`, `voice_active`, `voice_activity`, `voice_recording`, `volume_high`, `volume_low`
+
+## volunteering
+
+`community_cleanup`, `donation_box`, `helping_hand`, `impact_made`, `supply_drive`, `thank_you_volunteer`, `volunteer_joined`, `volunteer_needed`
 
 ## weather
 
