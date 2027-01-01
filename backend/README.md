@@ -4,9 +4,9 @@ The catalog stays on GitHub Pages. This Cloudflare Worker receives requests and 
 
 ## Setup
 
-1. Create a Cloudflare D1 database named `discord-emoji-requests`.
-2. Replace `database_id` in `wrangler.toml` with its ID.
-3. From the repository root, apply the schema: `npx wrangler d1 execute discord-emoji-requests --file=backend/schema.sql`.
+1. Create a Cloudflare D1 database named `discord-emoji-requests` in the Cloudflare dashboard.
+2. Replace `database_id` in `wrangler.toml` with the database ID from the dashboard.
+3. From the repository root, apply the schema to the remote database: `npx wrangler d1 execute discord-emoji-requests --remote --file=backend/schema.sql`.
 4. From the `backend` directory, set a long random admin key as a Worker secret: `npx wrangler secret put ADMIN_TOKEN`.
 5. Deploy from the `backend` directory with `npx wrangler deploy`.
 6. Set `window.REQUESTS_API` in `website/requests-config.js` to the deployed Worker URL.
